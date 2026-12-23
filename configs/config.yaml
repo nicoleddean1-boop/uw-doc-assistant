@@ -1,0 +1,30 @@
+# Central settings. Secrets never go here: API keys live in .env only.
+seed: 42
+
+paths:
+  raw_dir: data/raw          # generated PDFs and scans (git-ignored)
+  labels_dir: data/labels    # ground-truth JSON per applicant
+  reports_dir: reports
+  figures_dir: reports/figures
+  cache_dir: .cache/llm      # cached LLM responses, to keep spend small
+
+data:
+  n_documents: 15
+  n_scans: 4
+  pages_min: 2
+  pages_max: 4
+
+ocr:
+  engine: tesseract
+  dpi: 300
+  lang: eng
+
+llm:
+  provider: anthropic        # anthropic | openai
+  model: claude-sonnet-5-6   # cheap, capable default; change per provider
+  temperature: 0
+  max_tokens: 4096
+
+eval:
+  consistency_runs: 3
+  prompts: [zero_shot, few_shot, chain_of_thought]
