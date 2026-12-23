@@ -90,5 +90,23 @@ def redact() -> None:
             typer.echo(f"  {k} ({len(v)}): {v[:15]}")
 
 
+@app.command()
+def extract(prompt: str = "zero_shot", docs: str = "", repeat: int = 0) -> None:
+    """Extract structured facts from redacted docs with the configured LLM (costs money)."""
+    from uw_doc_assistant.config import ROOT
+    from uw_doc_assistant.extract.run import run_extraction
+
+    ids = [d.strip() for d in docs.split(",") if d.strip()] or None
+    logs = run_extraction(load_config(), ROOT, prompt, ids, repeat)
+    cost = sum(x["cost_usd"] for x in logs if not x["cached"])
+    for x in logs:
+        typer.echo(
+            f"{x['doc_id']} {x['stop_reason']} err={x['error']} in={x['input_tokens']} "
+            f"out={x['output_tokens']} {x['latency_s']}s ${x['cost_usd']} "
+            f"cached={x['cached']} served={x['model_served']}"
+        )
+    typer.echo(f"New spend this run: ${cost:.4f}")
+
+
 if __name__ == "__main__":
     app()
