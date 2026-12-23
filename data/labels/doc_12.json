@@ -1,0 +1,80 @@
+{
+  "doc_id": "doc_12",
+  "template": "paramed",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Devin King",
+    "dob": "1981-09-02",
+    "address": "Flat 8, Alex Forge, Whiteshire, M1W 4JQ",
+    "phone": "(0121)4960082",
+    "mrn": "MRN 63605960",
+    "policy_number": "POL-685362-B",
+    "physician_name": "Dr Brandon Fisher",
+    "clinic_phone": "+4428 9018710"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "mild persistent asthma, diagnosed 2017",
+        "source_page": 2,
+        "name": "asthma",
+        "status": "current",
+        "since": 2017
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Fluticasone 110mcg bid",
+        "source_page": 2,
+        "name": "fluticasone",
+        "dose": "110 mcg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": null,
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2013",
+      "source_page": 2,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "Reading 2 (after 5 min seated rest): 140/91",
+      "source_page": 1,
+      "systolic": 140,
+      "diastolic": 91
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: 12 May 2025",
+        "source_page": 1,
+        "value": "2025-05-12"
+      },
+      "report_date": {
+        "evidence": "Report completed 27 May 2025",
+        "source_page": 2,
+        "value": "2025-05-27"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "superseded_bp",
+      "text": "160/99",
+      "source_page": 1,
+      "note": "pre-rest"
+    },
+    {
+      "kind": "negation",
+      "text": "No - denies stroke, cancer or kidney disease",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: breast cancer, diagnosed at 62",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}

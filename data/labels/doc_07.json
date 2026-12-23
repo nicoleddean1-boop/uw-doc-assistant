@@ -1,0 +1,128 @@
+{
+  "doc_id": "doc_07",
+  "template": "soap",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Jason Greenwood",
+    "dob": "1989-02-08",
+    "address": "33 Stone View, East Peter, DG6N 1LQ",
+    "phone": "+1-785-801-4294x01965",
+    "mrn": "MRN 18404458",
+    "policy_number": "POL-603777-C",
+    "physician_name": "Dr Emma Smith",
+    "clinic_phone": "7883356159"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "GAD, diagnosed 2016",
+        "source_page": 2,
+        "name": "generalized anxiety disorder",
+        "status": "current",
+        "since": 2016
+      },
+      {
+        "evidence": "AFib (since 2013)",
+        "source_page": 2,
+        "name": "atrial fibrillation",
+        "status": "current",
+        "since": 2013
+      },
+      {
+        "evidence": "T2DM (since 2019)",
+        "source_page": 2,
+        "name": "type 2 diabetes mellitus",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "pneumonia in 2006",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past",
+        "since": 2006
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Buspirone 10 mg bid",
+        "source_page": 3,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Apixaban 5mg BID",
+        "source_page": 3,
+        "name": "apixaban",
+        "dose": "5 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Metoprolol 25mg twice daily",
+        "source_page": 3,
+        "name": "metoprolol",
+        "dose": "25 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Empagliflozin 10 mg OD",
+        "source_page": 3,
+        "name": "empagliflozin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": null,
+    "smoker_status": {
+      "evidence": "Tobacco: yes, 1 ppd x 14 yrs",
+      "source_page": 2,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "118/96",
+      "source_page": 2,
+      "systolic": 118,
+      "diastolic": 96
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "February 20, 2025",
+        "source_page": 2,
+        "value": "2025-02-20"
+      },
+      "report_date": {
+        "evidence": "Electronically signed by Dr Emma Smith on February 28, 2025",
+        "source_page": 3,
+        "value": "2025-02-28"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "superseded_bp",
+      "text": "133/108",
+      "source_page": 1,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "old_dose",
+      "text": "Continue empagliflozin 20 mg qd",
+      "source_page": 1,
+      "note": "dose changed since"
+    },
+    {
+      "kind": "negation",
+      "text": "No history of stroke, COPD or cancer.",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: breast cancer, diagnosed at 62",
+      "source_page": 3,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "doc_id": "doc_10",
+  "template": "letter",
+  "is_scan": false,
+  "n_pages": 4,
+  "pii": {
+    "patient_name": "Naomi Armstrong",
+    "dob": "1970-11-25",
+    "address": "Flat 72, Elliot Light, Phillipmouth, HR6 6LD",
+    "phone": "5802531003",
+    "mrn": "MRN 12894473",
+    "policy_number": "POL-231552-G",
+    "physician_name": "Dr Shane Jones",
+    "clinic_phone": "020 7946 0374"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "OA (since 2019)",
+        "source_page": 2,
+        "name": "osteoarthritis",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 2,
+        "name": "migraine",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "pneumonia in 2001",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past",
+        "since": 2001
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "naproxen 500mg BID",
+        "source_page": 3,
+        "name": "naproxen",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Sumatriptan 50 mg PRN",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 36.5",
+      "source_page": 3,
+      "value": 36.5
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 3,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "121/73 mmHg",
+      "source_page": 3,
+      "systolic": 121,
+      "diastolic": 73
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "on 03 Jun 2025",
+        "source_page": 2,
+        "value": "2025-06-03"
+      },
+      "report_date": {
+        "evidence": "Date: 12 Jun 2025",
+        "source_page": 2,
+        "value": "2025-06-12"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "She has no history of kidney disease, cancer or stroke.",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "planned_dose",
+      "text": "I intend to increase sumatriptan to 100 mg if control remains suboptimal at the next appointment.",
+      "source_page": 3,
+      "note": "future"
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: breast cancer, diagnosed at 62",
+      "source_page": 3,
+      "note": ""
+    }
+  ]
+}

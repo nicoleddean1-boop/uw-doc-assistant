@@ -1,0 +1,127 @@
+{
+  "doc_id": "doc_06",
+  "template": "letter",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Jean Butler",
+    "dob": "1967-12-10",
+    "address": "740 Cynthia Village Suite 005, Lake Tina, GA 97655",
+    "phone": "+1-768-401-1280",
+    "mrn": "MRN 53854531",
+    "policy_number": "POL-980993-D",
+    "physician_name": "Dr David Diaz",
+    "clinic_phone": "+44131 4960331"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "obstructive sleep apnoea (since 2010)",
+        "source_page": 1,
+        "name": "obstructive sleep apnea",
+        "status": "current",
+        "since": 2010
+      },
+      {
+        "evidence": "DM2, diagnosed 2020",
+        "source_page": 1,
+        "name": "type 2 diabetes mellitus",
+        "status": "current",
+        "since": 2020
+      },
+      {
+        "evidence": "underactive thyroid (since 2022)",
+        "source_page": 1,
+        "name": "hypothyroidism",
+        "status": "current",
+        "since": 2022
+      },
+      {
+        "evidence": "high blood pressure, diagnosed 2010",
+        "source_page": 1,
+        "name": "hypertension",
+        "status": "current",
+        "since": 2010
+      },
+      {
+        "evidence": "DVT 2008, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past",
+        "since": 2008
+      },
+      {
+        "evidence": "community-acquired pneumonia 2012, resolved",
+        "source_page": 1,
+        "name": "pneumonia",
+        "status": "past",
+        "since": 2012
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "metformin 500 mg BID",
+        "source_page": 2,
+        "name": "metformin",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "levothyroxine 50 mcg once daily",
+        "source_page": 2,
+        "name": "levothyroxine",
+        "dose": "50 mcg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "lisinopril 20 mg once daily",
+        "source_page": 2,
+        "name": "lisinopril",
+        "dose": "20 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 33.1",
+      "source_page": 2,
+      "value": 33.1
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "151/85 mmHg",
+      "source_page": 2,
+      "systolic": 151,
+      "diastolic": 85
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "on 08/28/2025",
+        "source_page": 1,
+        "value": "2025-08-28"
+      },
+      "report_date": {
+        "evidence": "Date: 09/02/2025",
+        "source_page": 1,
+        "value": "2025-09-02"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "She has no history of hepatitis, COPD or seizures.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Sister: multiple sclerosis",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}

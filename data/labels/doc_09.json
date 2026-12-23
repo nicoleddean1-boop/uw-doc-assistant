@@ -1,0 +1,139 @@
+{
+  "doc_id": "doc_09",
+  "template": "aps",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Joshua Merritt",
+    "dob": "1976-11-11",
+    "address": "487 Joshua Club, Jimmymouth, MD 71299",
+    "phone": "+44(0)1154960236",
+    "mrn": "MRN 74723940",
+    "policy_number": "POL-460445-F",
+    "physician_name": "Dr Diana Collins",
+    "clinic_phone": "787-660-3669x09670"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "AF (since 2016)",
+        "source_page": 1,
+        "name": "atrial fibrillation",
+        "status": "current",
+        "since": 2016
+      },
+      {
+        "evidence": "coronary artery disease (since 2017)",
+        "source_page": 1,
+        "name": "coronary artery disease",
+        "status": "current",
+        "since": 2017
+      },
+      {
+        "evidence": "Hyperlipidaemia, diagnosed 2021",
+        "source_page": 1,
+        "name": "hyperlipidemia",
+        "status": "current",
+        "since": 2021
+      },
+      {
+        "evidence": "OSA (since 2011)",
+        "source_page": 1,
+        "name": "obstructive sleep apnea",
+        "status": "current",
+        "since": 2011
+      },
+      {
+        "evidence": "distal radius fracture (2000)",
+        "source_page": 1,
+        "name": "wrist fracture",
+        "status": "past",
+        "since": 2000
+      },
+      {
+        "evidence": "hepatitis C, treated, SVR 2004",
+        "source_page": 1,
+        "name": "hepatitis c",
+        "status": "past",
+        "since": 2004
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Metoprolol 25 mg bid",
+        "source_page": 2,
+        "name": "metoprolol",
+        "dose": "25 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Clopidogrel 75 mg daily",
+        "source_page": 2,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "rosuvastatin 10 mg once daily",
+        "source_page": 2,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 38.1",
+      "source_page": 2,
+      "value": 38.1
+    },
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2021",
+      "source_page": 3,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "142/93",
+      "source_page": 2,
+      "systolic": 142,
+      "diastolic": 93
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 13 May 2026",
+        "source_page": 1,
+        "value": "2026-05-13"
+      },
+      "report_date": {
+        "evidence": "Date of report: 19 May 2026",
+        "source_page": 3,
+        "value": "2026-05-19"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "No history of cancer, stroke or seizures.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "planned_dose",
+      "text": "Plan: increase metoprolol to 50 mg at next review if targets not met.",
+      "source_page": 2,
+      "note": "future change, not current"
+    },
+    {
+      "kind": "superseded_bp",
+      "text": "167/102",
+      "source_page": 2,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: stroke at 70",
+      "source_page": 3,
+      "note": "relative, not applicant"
+    }
+  ]
+}

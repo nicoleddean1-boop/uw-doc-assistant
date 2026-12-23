@@ -1,0 +1,93 @@
+{
+  "doc_id": "doc_13",
+  "template": "aps",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Ashleigh Miller",
+    "dob": "1961-12-26",
+    "address": "Studio 4, Rogers River, New Nigelborough, DN4X 2JG",
+    "phone": "(0116) 4960067",
+    "mrn": "MRN 18768698",
+    "policy_number": "POL-973153-D",
+    "physician_name": "Dr Kelly Barber",
+    "clinic_phone": "001-671-434-9361x832"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "generalised anxiety disorder, diagnosed 2023",
+        "source_page": 1,
+        "name": "generalized anxiety disorder",
+        "status": "current",
+        "since": 2023
+      },
+      {
+        "evidence": "hx Hodgkin lymphoma (2020)",
+        "source_page": 1,
+        "name": "hodgkin lymphoma",
+        "status": "past",
+        "since": 2020
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Buspirone 10 mg b.i.d.",
+        "source_page": 2,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 22.6",
+      "source_page": 2,
+      "value": 22.6
+    },
+    "smoker_status": null,
+    "blood_pressure": {
+      "evidence": "124/98",
+      "source_page": 2,
+      "systolic": 124,
+      "diastolic": 98
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 09/19/2025",
+        "source_page": 1,
+        "value": "2025-09-19"
+      },
+      "report_date": {
+        "evidence": "Date of report: 09/27/2025",
+        "source_page": 3,
+        "value": "2025-09-27"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "No history of hepatitis, seizures or stroke.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "superseded_bp",
+      "text": "137/110",
+      "source_page": 2,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: stroke at 70",
+      "source_page": 3,
+      "note": "relative, not applicant"
+    },
+    {
+      "kind": "family_history",
+      "text": "Sister: multiple sclerosis",
+      "source_page": 3,
+      "note": "relative, not applicant"
+    }
+  ]
+}

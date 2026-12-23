@@ -1,0 +1,166 @@
+{
+  "doc_id": "doc_11",
+  "template": "soap",
+  "is_scan": true,
+  "n_pages": 4,
+  "pii": {
+    "patient_name": "Brenda Rowe",
+    "dob": "1962-06-12",
+    "address": "67165 Zimmerman Mews Apt. 849, Marshallshire, KY 42746",
+    "phone": "+448081570147",
+    "mrn": "MRN 56784503",
+    "policy_number": "POL-725001-G",
+    "physician_name": "Dr Gillian Rogers",
+    "clinic_phone": "327-535-4549x48083"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "high blood pressure (since 2021)",
+        "source_page": 2,
+        "name": "hypertension",
+        "status": "current",
+        "since": 2021
+      },
+      {
+        "evidence": "generalised anxiety disorder, diagnosed 2014",
+        "source_page": 2,
+        "name": "generalized anxiety disorder",
+        "status": "current",
+        "since": 2014
+      },
+      {
+        "evidence": "GERD (since 2024)",
+        "source_page": 2,
+        "name": "gastroesophageal reflux disease",
+        "status": "current",
+        "since": 2024
+      },
+      {
+        "evidence": "coronary artery disease, diagnosed 2019",
+        "source_page": 2,
+        "name": "coronary artery disease",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "distal radius fracture (2004)",
+        "source_page": 2,
+        "name": "wrist fracture",
+        "status": "past",
+        "since": 2004
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Losartan 50mg qd",
+        "source_page": 3,
+        "name": "losartan",
+        "dose": "50 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Lisinopril 10mg once daily",
+        "source_page": 3,
+        "name": "lisinopril",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Buspirone 10 mg BID",
+        "source_page": 3,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Pantoprazole 40 mg once daily",
+        "source_page": 3,
+        "name": "pantoprazole",
+        "dose": "40 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Omeprazole 20mg once daily",
+        "source_page": 3,
+        "name": "omeprazole",
+        "dose": "20 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Clopidogrel 75 mg qd",
+        "source_page": 3,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Aspirin 81 mg once daily",
+        "source_page": 3,
+        "name": "aspirin",
+        "dose": "81 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 24.1",
+      "source_page": 2,
+      "value": 24.1
+    },
+    "smoker_status": {
+      "evidence": "Never smoker",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "156/91",
+      "source_page": 2,
+      "systolic": 156,
+      "diastolic": 91
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "05/20/2025",
+        "source_page": 2,
+        "value": "2025-05-20"
+      },
+      "report_date": {
+        "evidence": "Electronically signed by Dr Gillian Rogers on 05/30/2025",
+        "source_page": 3,
+        "value": "2025-05-30"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "superseded_bp",
+      "text": "182/96",
+      "source_page": 1,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "old_dose",
+      "text": "Continue lisinopril 20 mg qd",
+      "source_page": 1,
+      "note": "dose changed since"
+    },
+    {
+      "kind": "negation",
+      "text": "No history of diabetes, cancer or kidney disease.",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Father: colon cancer at 66",
+      "source_page": 3,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Father: myocardial infarction at age 58",
+      "source_page": 3,
+      "note": ""
+    }
+  ]
+}

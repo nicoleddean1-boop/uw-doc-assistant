@@ -1,0 +1,111 @@
+{
+  "doc_id": "doc_03",
+  "template": "soap",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Shaun Jones-Griffiths",
+    "dob": "1963-12-11",
+    "address": "03911 Cabrera Trace Apt. 278, West Allison, PA 55962",
+    "phone": "+44191 496 0346",
+    "mrn": "MRN 18544814",
+    "policy_number": "POL-657557-D",
+    "physician_name": "Dr Samuel Martinez",
+    "clinic_phone": "(0114) 4960509"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "obstructive sleep apnoea, diagnosed 2017",
+        "source_page": 2,
+        "name": "obstructive sleep apnea",
+        "status": "current",
+        "since": 2017
+      },
+      {
+        "evidence": "Hyperlipidaemia, diagnosed 2022",
+        "source_page": 2,
+        "name": "hyperlipidemia",
+        "status": "current",
+        "since": 2022
+      },
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 2,
+        "name": "migraine",
+        "status": "current",
+        "since": 2019
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Rosuvastatin 10 mg daily",
+        "source_page": 3,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Sumatriptan 50 mg as needed",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 28.0",
+      "source_page": 2,
+      "value": 28.0
+    },
+    "smoker_status": {
+      "evidence": "Current smoker, 5 cigarettes/day",
+      "source_page": 2,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "116/85",
+      "source_page": 2,
+      "systolic": 116,
+      "diastolic": 85
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "20 Feb 2026",
+        "source_page": 2,
+        "value": "2026-02-20"
+      },
+      "report_date": {
+        "evidence": "Electronically signed by Dr Samuel Martinez on 28 Feb 2026",
+        "source_page": 3,
+        "value": "2026-02-28"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "superseded_bp",
+      "text": "133/90",
+      "source_page": 2,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "old_dose",
+      "text": "Continue rosuvastatin 20 mg qd",
+      "source_page": 2,
+      "note": "dose changed since"
+    },
+    {
+      "kind": "negation",
+      "text": "No history of kidney disease, diabetes or seizures.",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Brother: type 1 diabetes",
+      "source_page": 3,
+      "note": ""
+    }
+  ]
+}

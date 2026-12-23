@@ -1,0 +1,111 @@
+{
+  "doc_id": "doc_02",
+  "template": "letter",
+  "is_scan": true,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Glen Hawkins",
+    "dob": "1994-12-28",
+    "address": "7242 Julie Plain Suite 969, Coxberg, NY 65187",
+    "phone": "0306 9990012",
+    "mrn": "MRN 12468613",
+    "policy_number": "POL-433383-B",
+    "physician_name": "Dr Gail Carlson",
+    "clinic_phone": "(897)484-8018x4514"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 1,
+        "name": "migraine",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "OSA (since 2017)",
+        "source_page": 1,
+        "name": "obstructive sleep apnea",
+        "status": "current",
+        "since": 2017
+      },
+      {
+        "evidence": "fractured left wrist 2016",
+        "source_page": 1,
+        "name": "wrist fracture",
+        "status": "past",
+        "since": 2016
+      },
+      {
+        "evidence": "pneumonia in 2020",
+        "source_page": 1,
+        "name": "pneumonia",
+        "status": "past",
+        "since": 2020
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Sumatriptan 50 mg PRN",
+        "source_page": 2,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 36.6",
+      "source_page": 2,
+      "value": 36.6
+    },
+    "smoker_status": {
+      "evidence": "Never smoker",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "150/89 on repeat after five minutes of rest",
+      "source_page": 2,
+      "systolic": 150,
+      "diastolic": 89
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "on 2025-12-04",
+        "source_page": 1,
+        "value": "2025-12-04"
+      },
+      "report_date": {
+        "evidence": "Date: 2025-12-10",
+        "source_page": 1,
+        "value": "2025-12-10"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "He has no history of seizures, kidney disease or cancer.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "superseded_bp",
+      "text": "initially 174/100",
+      "source_page": 2,
+      "note": "pre-rest"
+    },
+    {
+      "kind": "superseded_bmi",
+      "text": "BMI 34.0",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: breast cancer, diagnosed at 62",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}
