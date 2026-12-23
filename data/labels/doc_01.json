@@ -119,7 +119,7 @@
     },
     {
       "kind": "planned_dose",
-      "text": "Plan: increase albuterol to 75 mcg at next review if targets not met.",
+      "text": "Plan: change albuterol to 75 mcg at next review if targets not met.",
       "source_page": 3,
       "note": "future change, not current"
     },

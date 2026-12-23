@@ -4,7 +4,7 @@
 |---|---|---|
 | 0 | Setup | done |
 | 1 | Synthetic data | done |
-| 2 | Ingest and OCR | not started |
+| 2 | Ingest and OCR | done |
 | 3 | PII redaction | not started |
 | 4 | Extraction | not started |
 | 5 | Summary and rules | not started |
