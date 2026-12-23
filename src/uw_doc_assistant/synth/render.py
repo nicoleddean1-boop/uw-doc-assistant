@@ -272,7 +272,7 @@ def tpl_aps(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
         bld.p(
             bld.distract(
                 "planned_dose",
-                f"Plan: increase {pl['name']} to {pl['to_dose']} "
+                f"Plan: change {pl['name']} to {pl['to_dose']} "
                 "at next review if targets not met.",
                 "future change, not current",
             )
@@ -359,7 +359,7 @@ def tpl_letter(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
         bld.p(
             bld.distract(
                 "planned_dose",
-                f"I intend to increase {pl['name']} to {pl['to_dose']} "
+                f"I intend to change {pl['name']} to {pl['to_dose']} "
                 "if control remains suboptimal at the next appointment.",
                 "future",
             )
@@ -549,7 +549,7 @@ def tpl_paramed(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
             "    "
             + bld.distract(
                 "planned_dose",
-                f"Applicant says doctor plans to raise {pl['name']} " f"to {pl['to_dose']}",
+                f"Applicant says doctor plans to change {pl['name']} " f"to {pl['to_dose']}",
                 "future",
             )
         )

@@ -6,6 +6,7 @@ paths:
   labels_dir: data/labels    # ground-truth JSON per applicant
   reports_dir: reports
   figures_dir: reports/figures
+  processed_dir: data/processed  # per-page text after ingest (git-ignored)
   cache_dir: .cache/llm      # cached LLM responses, to keep spend small
 
 data:
@@ -18,6 +19,7 @@ ocr:
   engine: tesseract
   dpi: 300
   lang: eng
+  preprocess: true           # median filter + Otsu binarisation before Tesseract
 
 llm:
   provider: anthropic        # anthropic | openai

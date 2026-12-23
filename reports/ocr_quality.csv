@@ -1,0 +1,60 @@
+doc_id,page,method,ocr_confidence,low_conf_words,cer,wer,n_spans,spans_exact,spans_fuzzy,missed_spans,preprocess
+doc_01,1,ocr,93.8,0,0.0021,0.0152,0,0,0,,True
+doc_01,2,ocr,94.3,0,0.0016,0.0211,7,7,7,,True
+doc_01,3,ocr,82.0,15,0.0288,0.1446,8,5,7,Albuterol inhaler 100mcg as needed,True
+doc_01,4,ocr,93.3,1,0.0044,0.0571,3,3,3,,True
+doc_02,1,ocr,94.7,0,0.0,0.0,7,7,7,,True
+doc_02,2,ocr,95.0,0,0.0,0.0,7,7,7,,True
+doc_02,3,ocr,82.7,6,0.0611,0.2131,0,0,0,,True
+doc_03,1,text,,0,0.0,0.0,0,0,0,,
+doc_03,2,text,,0,0.0,0.0,10,10,10,,
+doc_03,3,text,,0,0.0,0.0,4,4,4,,
+doc_04,1,ocr,87.2,10,0.0188,0.0909,5,5,5,,True
+doc_04,2,ocr,94.6,0,0.0011,0.0065,12,12,12,,True
+doc_05,1,text,,0,0.0,0.0,6,6,6,,
+doc_05,2,text,,0,0.0,0.0,5,5,5,,
+doc_05,3,text,,0,0.0,0.0,3,3,3,,
+doc_06,1,text,,0,0.0,0.0,9,9,9,,
+doc_06,2,text,,0,0.0,0.0,7,7,7,,
+doc_06,3,text,,0,0.0,0.0,0,0,0,,
+doc_07,1,text,,0,0.0,0.0,2,2,2,,
+doc_07,2,text,,0,0.0,0.0,8,8,8,,
+doc_07,3,text,,0,0.0,0.0,6,6,6,,
+doc_08,1,text,,0,0.0,0.0,3,3,3,,
+doc_08,2,text,,0,0.0,0.0,11,11,11,,
+doc_09,1,text,,0,0.0,0.0,8,8,8,,
+doc_09,2,text,,0,0.0,0.0,7,7,7,,
+doc_09,3,text,,0,0.0,0.0,3,3,3,,
+doc_10,1,text,,0,0.0,0.0,0,0,0,,
+doc_10,2,text,,0,0.0,0.0,6,6,6,,
+doc_10,3,text,,0,0.0,0.0,7,7,7,,
+doc_10,4,text,,0,0.0,0.0,0,0,0,,
+doc_11,1,ocr,92.0,1,0.0127,0.0667,2,2,2,,True
+doc_11,2,ocr,94.2,0,0.0023,0.0145,10,10,10,,True
+doc_11,3,ocr,93.5,1,0.0021,0.0133,10,10,10,,True
+doc_11,4,ocr,78.6,11,0.0889,0.3115,0,0,0,,True
+doc_12,1,text,,0,0.0,0.0,3,3,3,,
+doc_12,2,text,,0,0.0,0.0,6,6,6,,
+doc_12,3,text,,0,0.0,0.0,0,0,0,,
+doc_13,1,text,,0,0.0,0.0,4,4,4,,
+doc_13,2,text,,0,0.0,0.0,4,4,4,,
+doc_13,3,text,,0,0.0,0.0,3,3,3,,
+doc_14,1,text,,0,0.0,0.0,6,6,6,,
+doc_14,2,text,,0,0.0,0.0,11,11,11,,
+doc_14,3,text,,0,0.0,0.0,0,0,0,,
+doc_15,1,text,,0,0.0,0.0,9,9,9,,
+doc_15,2,text,,0,0.0,0.0,5,5,5,,
+doc_15,3,text,,0,0.0,0.0,0,0,0,,
+doc_01,1,ocr,74.2,14,0.1452,0.4091,0,0,0,,False
+doc_01,2,ocr,56.7,61,0.1956,0.6,7,6,6,"No history of hepatitis, cancer or stroke.",False
+doc_01,3,ocr,46.3,85,0.3765,0.9759,8,2,3,Omeprazole 20mg once daily | naproxen 500mg bid | Albuterol inhaler 100mcg as needed | Fluticasone 110 mcg bid | BMI 18.9,False
+doc_01,4,ocr,70.9,28,0.1223,0.3857,3,3,3,,False
+doc_02,1,ocr,66.0,50,0.1994,0.5636,7,4,4,"migraine without aura (since 2019) | Date: 2025-12-10 | He has no history of seizures, kidney disease or cancer.",False
+doc_02,2,ocr,73.9,28,0.1038,0.3267,7,4,4,Sumatriptan 50 mg PRN | 150/89 on repeat after five minutes of rest | initially 174/100,False
+doc_02,3,ocr,36.7,77,0.5194,1.3115,0,0,0,,False
+doc_04,1,ocr,51.9,69,0.5405,0.9091,5,1,3,BMI 36.5 | BMI 40.6,False
+doc_04,2,ocr,63.7,69,0.2004,0.6144,12,5,9,"generalised anxiety disorder, diagnosed 2023 | Pantoprazole 40 mg daily | Report completed December 24, 2025",False
+doc_11,1,ocr,70.2,20,0.1599,0.3833,2,1,1,Continue lisinopril 20 mg qd,False
+doc_11,2,ocr,66.6,31,0.2097,0.4493,10,9,9,"No history of diabetes, cancer or kidney disease.",False
+doc_11,3,ocr,68.1,31,0.1752,0.4667,10,3,7,Pantoprazole 40 mg once daily | Aspirin 81 mg once daily | Father: myocardial infarction at age 58,False
+doc_11,4,ocr,35.8,71,0.5472,1.1803,0,0,0,,False

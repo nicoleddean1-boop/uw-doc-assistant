@@ -1,21 +1,12 @@
 import json
 import random
 
-import pytest
 from faker import Faker
 
 from uw_doc_assistant.config import ROOT, load_config
 from uw_doc_assistant.labels import DocLabel
-from uw_doc_assistant.synth.generate import generate, norm
+from uw_doc_assistant.synth.generate import norm
 from uw_doc_assistant.synth.truth import feature_schedule, make_truth
-
-
-@pytest.fixture(scope="module")
-def small_corpus(tmp_path_factory):
-    root = tmp_path_factory.mktemp("corpus")
-    cfg = load_config()
-    cfg["data"]["n_documents"], cfg["data"]["n_scans"] = 4, 1
-    return root, generate(cfg, root=root)  # generate() raises if any span is off its page
 
 
 def test_small_corpus_builds_and_verifies(small_corpus):
