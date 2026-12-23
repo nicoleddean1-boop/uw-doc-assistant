@@ -1,0 +1,17 @@
+{
+  "_note": "Hand-written stand-in for an LLM reply, used only by tests. Not a real model output.",
+  "diagnoses": [
+    {"name": "hypertension", "status": "current", "evidence": "HTN (since 2019)", "source_page": 1},
+    {"name": "appendicitis", "status": "past", "evidence": "s/p appendectomy 2012", "source_page": 1}
+  ],
+  "medications": [
+    {"name": "lisinopril", "dose": "10 mg", "frequency": "qd", "evidence": "Lisinopril 10 mg qd", "source_page": 2}
+  ],
+  "bmi": {"value": 28.4, "evidence": "BMI 28.4", "source_page": 2},
+  "smoker_status": {"value": "never", "evidence": "Denies tobacco use", "source_page": 2},
+  "blood_pressure": {"systolic": 134, "diastolic": 82, "evidence": "134/82", "source_page": 2},
+  "dates": {
+    "exam_date": {"value": "2025-03-14", "evidence": "Most recent consultation: 03/14/2025", "source_page": 1},
+    "report_date": null
+  }
+}
