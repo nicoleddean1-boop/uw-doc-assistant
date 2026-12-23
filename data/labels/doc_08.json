@@ -11,7 +11,9 @@
     "mrn": "MRN 33419285",
     "policy_number": "POL-706771-E",
     "physician_name": "Dr Caroline Mercado",
-    "clinic_phone": "(01632) 960 676"
+    "clinic_phone": "(01632) 960 676",
+    "clinic_name": "Kennedy Family Clinic",
+    "clinic_address": "Flat 28, Parker Gateway, South Aaronmouth, NG8W 7ZW"
   },
   "facts": {
     "diagnoses": [

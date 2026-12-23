@@ -7,6 +7,7 @@ paths:
   reports_dir: reports
   figures_dir: reports/figures
   processed_dir: data/processed  # per-page text after ingest (git-ignored)
+  redacted_dir: data/redacted    # text after PII removal: the only text an LLM may see
   cache_dir: .cache/llm      # cached LLM responses, to keep spend small
 
 data:
@@ -20,6 +21,12 @@ ocr:
   dpi: 300
   lang: eng
   preprocess: true           # median filter + Otsu binarisation before Tesseract
+
+redaction:
+  score_threshold: 0.5      # Presidio confidence needed to redact a span
+  # fresh, never-inspected documents for an honest leak rate. Each seed is "spent" once we fix
+  # errors found on it: 2024 (recall 0.988, a BP lost), 2025 (recall 0.993, a date lost), then 2026.
+  holdout_seed: 2026
 
 llm:
   provider: anthropic        # anthropic | openai

@@ -11,7 +11,9 @@
     "mrn": "MRN 43724706",
     "policy_number": "POL-280146-B",
     "physician_name": "Dr Adam Morgan",
-    "clinic_phone": "+44116 496 0677"
+    "clinic_phone": "+44116 496 0677",
+    "clinic_name": "Taylor Family Clinic",
+    "clinic_address": "Flat 6, Bennett Tunnel, Hussainside, SP7E 4HB"
   },
   "facts": {
     "diagnoses": [

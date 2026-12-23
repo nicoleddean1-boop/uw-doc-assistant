@@ -11,7 +11,9 @@
     "mrn": "MRN 63605960",
     "policy_number": "POL-685362-B",
     "physician_name": "Dr Brandon Fisher",
-    "clinic_phone": "+4428 9018710"
+    "clinic_phone": "+4428 9018710",
+    "clinic_name": "Harrison Health Centre",
+    "clinic_address": "7116 Jones Roads, East Edwardshire, ME 11665"
   },
   "facts": {
     "diagnoses": [

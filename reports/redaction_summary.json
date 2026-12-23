@@ -1,0 +1,142 @@
+{
+  "pii_recall": {
+    "text": {
+      "items": 158,
+      "leaked": 0,
+      "recall": 1.0
+    },
+    "ocr": {
+      "items": 53,
+      "leaked": 0,
+      "recall": 1.0
+    },
+    "all": {
+      "items": 211,
+      "leaked": 0,
+      "recall": 1.0
+    }
+  },
+  "by_field": {
+    "patient_name": {
+      "items": 34,
+      "leaked": 0
+    },
+    "physician_name": {
+      "items": 30,
+      "leaked": 0
+    },
+    "clinic_name": {
+      "items": 15,
+      "leaked": 0
+    },
+    "dob": {
+      "items": 15,
+      "leaked": 0
+    },
+    "address": {
+      "items": 37,
+      "leaked": 0
+    },
+    "clinic_address": {
+      "items": 23,
+      "leaked": 0
+    },
+    "phone": {
+      "items": 15,
+      "leaked": 0
+    },
+    "clinic_phone": {
+      "items": 12,
+      "leaked": 0
+    },
+    "mrn": {
+      "items": 15,
+      "leaked": 0
+    },
+    "policy_number": {
+      "items": 15,
+      "leaked": 0
+    }
+  },
+  "precision": {
+    "spans_redacted": 224,
+    "not_pii": 13,
+    "precision": 0.942
+  },
+  "clinical_spans_kept": {
+    "spans": 226,
+    "lost": 0,
+    "rate": 1.0
+  },
+  "examples": {
+    "leaks": [],
+    "false_positives": [
+      [
+        "doc_01",
+        "STREET_ADDRESS",
+        "01 Page"
+      ],
+      [
+        "doc_02",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_04",
+        "LOCATION",
+        "KY"
+      ],
+      [
+        "doc_06",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_08",
+        "LOCATION",
+        "Q6"
+      ],
+      [
+        "doc_10",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_11",
+        "STREET_ADDRESS",
+        "11 Page"
+      ],
+      [
+        "doc_11",
+        "PERSON",
+        "HbAic"
+      ],
+      [
+        "doc_12",
+        "LOCATION",
+        "Tel +4428"
+      ],
+      [
+        "doc_12",
+        "LOCATION",
+        "Q6"
+      ],
+      [
+        "doc_12",
+        "PERSON",
+        "CONFIDENTIAL - DOC_12 Page 3 of"
+      ],
+      [
+        "doc_14",
+        "LOCATION",
+        "FL"
+      ],
+      [
+        "doc_14",
+        "PERSON",
+        "Practitioner"
+      ]
+    ],
+    "clinical_lost": []
+  }
+}

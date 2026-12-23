@@ -11,7 +11,9 @@
     "mrn": "MRN 12468613",
     "policy_number": "POL-433383-B",
     "physician_name": "Dr Gail Carlson",
-    "clinic_phone": "(897)484-8018x4514"
+    "clinic_phone": "(897)484-8018x4514",
+    "clinic_name": "Smith Health Centre",
+    "clinic_address": "Unit 2814 Box 8932, DPO AA 21675"
   },
   "facts": {
     "diagnoses": [

@@ -11,7 +11,9 @@
     "mrn": "MRN 18544814",
     "policy_number": "POL-657557-D",
     "physician_name": "Dr Samuel Martinez",
-    "clinic_phone": "(0114) 4960509"
+    "clinic_phone": "(0114) 4960509",
+    "clinic_name": "Fox Medical Practice",
+    "clinic_address": "1 Mohamed Cliffs, West Aimee, DN82 3US"
   },
   "facts": {
     "diagnoses": [
@@ -76,7 +78,7 @@
         "value": "2026-02-20"
       },
       "report_date": {
-        "evidence": "Electronically signed by Dr Samuel Martinez on 28 Feb 2026",
+        "evidence": "Signed on 28 Feb 2026",
         "source_page": 3,
         "value": "2026-02-28"
       }

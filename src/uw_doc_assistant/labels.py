@@ -87,6 +87,8 @@ class PII(BaseModel):
     policy_number: str
     physician_name: str
     clinic_phone: str
+    clinic_name: str
+    clinic_address: str
 
 
 class DocLabel(BaseModel):

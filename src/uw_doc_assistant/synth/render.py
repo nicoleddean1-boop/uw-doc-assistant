@@ -475,12 +475,8 @@ def tpl_soap(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
     fam = [bld.distract("family_history", FAMILY_HISTORY[k]) for k in t["family"]]
     bld.p("; ".join(fam) + ".", "FHx:")
     bld.gap(12)
-    bld.p(
-        bld.mark(
-            "report_date",
-            f"Electronically signed by {pii['physician_name']} on " f"{fmt(t['report_date'])}",
-        )
-    )
+    signed = bld.mark("report_date", f"Signed on {fmt(t['report_date'])}")
+    bld.p(f"Electronically signed by {pii['physician_name']}. {signed}.")
 
 
 def tpl_paramed(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
@@ -654,7 +650,7 @@ def build_label(t: dict, bld: Builder, n_pages: int) -> DocLabel:
         template=t["template"],
         is_scan=t["is_scan"],
         n_pages=n_pages,
-        pii=PII(**t["pii"]),
+        pii=PII(**t["pii"], clinic_name=t["clinic"], clinic_address=t["clinic_address"]),
         facts=facts,
         distractors=bld.distractors,
     )

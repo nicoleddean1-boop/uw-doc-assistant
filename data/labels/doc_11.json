@@ -11,7 +11,9 @@
     "mrn": "MRN 56784503",
     "policy_number": "POL-725001-G",
     "physician_name": "Dr Gillian Rogers",
-    "clinic_phone": "327-535-4549x48083"
+    "clinic_phone": "327-535-4549x48083",
+    "clinic_name": "Freeman Medical Practice",
+    "clinic_address": "Studio 0, Billy Forges, Marshallport, PA5R 6XP"
   },
   "facts": {
     "diagnoses": [
@@ -125,7 +127,7 @@
         "value": "2025-05-20"
       },
       "report_date": {
-        "evidence": "Electronically signed by Dr Gillian Rogers on 05/30/2025",
+        "evidence": "Signed on 05/30/2025",
         "source_page": 3,
         "value": "2025-05-30"
       }
