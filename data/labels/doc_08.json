@@ -1,0 +1,112 @@
+{
+  "doc_id": "doc_08",
+  "template": "paramed",
+  "is_scan": false,
+  "n_pages": 2,
+  "pii": {
+    "patient_name": "Jessica Lewis",
+    "dob": "1977-02-03",
+    "address": "148 Davis Terrace, Lake Lance, AS 26601",
+    "phone": "+44113 496 0037",
+    "mrn": "MRN 33419285",
+    "policy_number": "POL-706771-E",
+    "physician_name": "Dr Caroline Mercado",
+    "clinic_phone": "(01632) 960 676"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "coronary artery disease, diagnosed 2020",
+        "source_page": 2,
+        "name": "coronary artery disease",
+        "status": "current",
+        "since": 2020
+      },
+      {
+        "evidence": "Depression (since 2010)",
+        "source_page": 2,
+        "name": "major depressive disorder",
+        "status": "current",
+        "since": 2010
+      },
+      {
+        "evidence": "s/p appendectomy 2017",
+        "source_page": 2,
+        "name": "appendicitis",
+        "status": "past",
+        "since": 2017
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Clopidogrel 75 mg once daily",
+        "source_page": 2,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "sertraline 100 mg once daily",
+        "source_page": 2,
+        "name": "sertraline",
+        "dose": "100 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "escitalopram 10 mg qd",
+        "source_page": 2,
+        "name": "escitalopram",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 26.5",
+      "source_page": 1,
+      "value": 26.5
+    },
+    "smoker_status": {
+      "evidence": "Denies tobacco use",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "Blood pressure (seated): 123/89",
+      "source_page": 1,
+      "systolic": 123,
+      "diastolic": 89
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: 02 Nov 2025",
+        "source_page": 1,
+        "value": "2025-11-02"
+      },
+      "report_date": {
+        "evidence": "Report completed 20 Nov 2025",
+        "source_page": 2,
+        "value": "2025-11-20"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "No - denies hepatitis, cancer or stroke",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: stroke at 70",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Brother: type 1 diabetes",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 | Phase | What | Status |
 |---|---|---|
 | 0 | Setup | done |
-| 1 | Synthetic data | not started |
+| 1 | Synthetic data | done |
 | 2 | Ingest and OCR | not started |
 | 3 | PII redaction | not started |
 | 4 | Extraction | not started |

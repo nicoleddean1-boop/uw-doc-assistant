@@ -1,0 +1,133 @@
+{
+  "doc_id": "doc_14",
+  "template": "letter",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Mrs Hazel Perry",
+    "dob": "1980-11-03",
+    "address": "Studio 74, Fiona Mews, Morganfort, KA5 1GP",
+    "phone": "001-874-268-0715x451",
+    "mrn": "MRN 60885145",
+    "policy_number": "POL-450732-F",
+    "physician_name": "Dr Robert Joyce",
+    "clinic_phone": "+1-570-434-8247x7109"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "MDD, diagnosed 2014",
+        "source_page": 1,
+        "name": "major depressive disorder",
+        "status": "current",
+        "since": 2014
+      },
+      {
+        "evidence": "type 2 diabetes mellitus, diagnosed 2017",
+        "source_page": 1,
+        "name": "type 2 diabetes mellitus",
+        "status": "current",
+        "since": 2017
+      },
+      {
+        "evidence": "AFib (since 2024)",
+        "source_page": 1,
+        "name": "atrial fibrillation",
+        "status": "current",
+        "since": 2024
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "sertraline 100 mg OD",
+        "source_page": 2,
+        "name": "sertraline",
+        "dose": "100 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "escitalopram 10 mg qd",
+        "source_page": 2,
+        "name": "escitalopram",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Metformin 1000mg twice daily",
+        "source_page": 2,
+        "name": "metformin",
+        "dose": "1000 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Empagliflozin 10 mg once daily",
+        "source_page": 2,
+        "name": "empagliflozin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "apixaban 5 mg twice daily",
+        "source_page": 2,
+        "name": "apixaban",
+        "dose": "5 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Metoprolol 25mg BID",
+        "source_page": 2,
+        "name": "metoprolol",
+        "dose": "25 mg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 22.7",
+      "source_page": 2,
+      "value": 22.7
+    },
+    "smoker_status": {
+      "evidence": "Ex-smoker, quit 2024 (20 pack-years)",
+      "source_page": 2,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "137/78 mmHg",
+      "source_page": 2,
+      "systolic": 137,
+      "diastolic": 78
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "on 04/18/2026",
+        "source_page": 1,
+        "value": "2026-04-18"
+      },
+      "report_date": {
+        "evidence": "Date: 04/20/2026",
+        "source_page": 1,
+        "value": "2026-04-20"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "She has no history of seizures, COPD or cancer.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Sister: multiple sclerosis",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Brother: type 1 diabetes",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}

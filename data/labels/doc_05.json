@@ -1,0 +1,113 @@
+{
+  "doc_id": "doc_05",
+  "template": "aps",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Dr Matthew Parker",
+    "dob": "1963-05-17",
+    "address": "81219 Emma Freeway, Wilsonshire, IA 76381",
+    "phone": "0289018169",
+    "mrn": "MRN 49530149",
+    "policy_number": "POL-861507-A",
+    "physician_name": "Dr Sarah Davies",
+    "clinic_phone": "946.324.7510"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "HLD, diagnosed 2021",
+        "source_page": 1,
+        "name": "hyperlipidemia",
+        "status": "current",
+        "since": 2021
+      },
+      {
+        "evidence": "CAD, diagnosed 2008",
+        "source_page": 1,
+        "name": "coronary artery disease",
+        "status": "current",
+        "since": 2008
+      },
+      {
+        "evidence": "hepatitis C, treated, SVR 2010",
+        "source_page": 1,
+        "name": "hepatitis c",
+        "status": "past",
+        "since": 2010
+      },
+      {
+        "evidence": "DVT 2010, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past",
+        "since": 2010
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "rosuvastatin 10mg once daily",
+        "source_page": 2,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Atorvastatin 20 mg qhs",
+        "source_page": 2,
+        "name": "atorvastatin",
+        "dose": "20 mg",
+        "frequency": "qhs"
+      },
+      {
+        "evidence": "Aspirin 81 mg OD",
+        "source_page": 2,
+        "name": "aspirin",
+        "dose": "81 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 26.6",
+      "source_page": 2,
+      "value": 26.6
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 3,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "160/92",
+      "source_page": 2,
+      "systolic": 160,
+      "diastolic": 92
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 01/11/2025",
+        "source_page": 1,
+        "value": "2025-01-11"
+      },
+      "report_date": {
+        "evidence": "Date of report: 01/13/2025",
+        "source_page": 3,
+        "value": "2025-01-13"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "No history of COPD, cancer or stroke.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Brother: type 1 diabetes",
+      "source_page": 3,
+      "note": "relative, not applicant"
+    }
+  ]
+}

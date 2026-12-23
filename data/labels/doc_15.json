@@ -1,0 +1,110 @@
+{
+  "doc_id": "doc_15",
+  "template": "soap",
+  "is_scan": false,
+  "n_pages": 3,
+  "pii": {
+    "patient_name": "Conor Morris-Khan",
+    "dob": "1992-06-24",
+    "address": "Flat 84a, Wood Villages, Taylormouth, W5F 7PH",
+    "phone": "02074960636",
+    "mrn": "MRN 92792071",
+    "policy_number": "POL-978733-D",
+    "physician_name": "Dr Elliott Thornton",
+    "clinic_phone": "(227)402-8951x7187"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "GERD, diagnosed 2019",
+        "source_page": 1,
+        "name": "gastroesophageal reflux disease",
+        "status": "current",
+        "since": 2019
+      },
+      {
+        "evidence": "DVT 2002, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past",
+        "since": 2002
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "omeprazole 20 mg once daily",
+        "source_page": 2,
+        "name": "omeprazole",
+        "dose": "20 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Pantoprazole 40 mg qd",
+        "source_page": 2,
+        "name": "pantoprazole",
+        "dose": "40 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 24.0",
+      "source_page": 1,
+      "value": 24.0
+    },
+    "smoker_status": {
+      "evidence": "Current smoker, 5 cigarettes/day",
+      "source_page": 1,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "157/74",
+      "source_page": 1,
+      "systolic": 157,
+      "diastolic": 74
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "2025-10-10",
+        "source_page": 1,
+        "value": "2025-10-10"
+      },
+      "report_date": {
+        "evidence": "Electronically signed by Dr Elliott Thornton on 2025-10-27",
+        "source_page": 2,
+        "value": "2025-10-27"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "superseded_bmi",
+      "text": "BMI 20.6",
+      "source_page": 1,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "old_dose",
+      "text": "Continue pantoprazole 20 mg qd",
+      "source_page": 1,
+      "note": "dose changed since"
+    },
+    {
+      "kind": "negation",
+      "text": "No history of cancer, hepatitis or seizures.",
+      "source_page": 1,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: stroke at 70",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: breast cancer, diagnosed at 62",
+      "source_page": 2,
+      "note": ""
+    }
+  ]
+}

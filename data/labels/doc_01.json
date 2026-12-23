@@ -1,0 +1,139 @@
+{
+  "doc_id": "doc_01",
+  "template": "aps",
+  "is_scan": true,
+  "n_pages": 4,
+  "pii": {
+    "patient_name": "Valerie Smith",
+    "dob": "1985-06-16",
+    "address": "600 Charlie Fort, New Joeside, DT79 0GS",
+    "phone": "223-951-1615x594",
+    "mrn": "MRN 10394530",
+    "policy_number": "POL-582686-B",
+    "physician_name": "Dr Gemma Fisher",
+    "clinic_phone": "001-831-603-4131"
+  },
+  "facts": {
+    "diagnoses": [
+      {
+        "evidence": "GERD (since 2010)",
+        "source_page": 2,
+        "name": "gastroesophageal reflux disease",
+        "status": "current",
+        "since": 2010
+      },
+      {
+        "evidence": "OSA, diagnosed 2023",
+        "source_page": 2,
+        "name": "obstructive sleep apnea",
+        "status": "current",
+        "since": 2023
+      },
+      {
+        "evidence": "OA (since 2020)",
+        "source_page": 2,
+        "name": "osteoarthritis",
+        "status": "current",
+        "since": 2020
+      },
+      {
+        "evidence": "Asthma (since 2018)",
+        "source_page": 2,
+        "name": "asthma",
+        "status": "current",
+        "since": 2018
+      },
+      {
+        "evidence": "pneumonia in 2002",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past",
+        "since": 2002
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Omeprazole 20mg once daily",
+        "source_page": 3,
+        "name": "omeprazole",
+        "dose": "20 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "naproxen 500mg bid",
+        "source_page": 3,
+        "name": "naproxen",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Albuterol inhaler 100mcg as needed",
+        "source_page": 3,
+        "name": "albuterol",
+        "dose": "100 mcg",
+        "frequency": "prn"
+      },
+      {
+        "evidence": "Fluticasone 110 mcg bid",
+        "source_page": 3,
+        "name": "fluticasone",
+        "dose": "110 mcg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 22.5",
+      "source_page": 3,
+      "value": 22.5
+    },
+    "smoker_status": {
+      "evidence": "Never smoker",
+      "source_page": 4,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "142/90",
+      "source_page": 3,
+      "systolic": 142,
+      "diastolic": 90
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 08/15/2025",
+        "source_page": 2,
+        "value": "2025-08-15"
+      },
+      "report_date": {
+        "evidence": "Date of report: 08/31/2025",
+        "source_page": 4,
+        "value": "2025-08-31"
+      }
+    }
+  },
+  "distractors": [
+    {
+      "kind": "negation",
+      "text": "No history of hepatitis, cancer or stroke.",
+      "source_page": 2,
+      "note": ""
+    },
+    {
+      "kind": "planned_dose",
+      "text": "Plan: increase albuterol to 75 mcg at next review if targets not met.",
+      "source_page": 3,
+      "note": "future change, not current"
+    },
+    {
+      "kind": "superseded_bmi",
+      "text": "BMI 18.9",
+      "source_page": 3,
+      "note": "earlier visit"
+    },
+    {
+      "kind": "family_history",
+      "text": "Mother: stroke at 70",
+      "source_page": 4,
+      "note": "relative, not applicant"
+    }
+  ]
+}
