@@ -1,0 +1,188 @@
+{
+  "pii_recall": {
+    "text": {
+      "items": 427,
+      "leaked": 5,
+      "recall": 0.988
+    },
+    "ocr": {
+      "items": 0,
+      "leaked": 0,
+      "recall": 1.0
+    },
+    "all": {
+      "items": 427,
+      "leaked": 5,
+      "recall": 0.988
+    }
+  },
+  "by_field": {
+    "patient_name": {
+      "items": 64,
+      "leaked": 0
+    },
+    "physician_name": {
+      "items": 60,
+      "leaked": 4
+    },
+    "clinic_name": {
+      "items": 30,
+      "leaked": 0
+    },
+    "dob": {
+      "items": 30,
+      "leaked": 0
+    },
+    "address": {
+      "items": 76,
+      "leaked": 0
+    },
+    "clinic_address": {
+      "items": 53,
+      "leaked": 1
+    },
+    "phone": {
+      "items": 30,
+      "leaked": 0
+    },
+    "clinic_phone": {
+      "items": 24,
+      "leaked": 0
+    },
+    "mrn": {
+      "items": 30,
+      "leaked": 0
+    },
+    "policy_number": {
+      "items": 30,
+      "leaked": 0
+    }
+  },
+  "precision": {
+    "spans_redacted": 417,
+    "not_pii": 17,
+    "precision": 0.959
+  },
+  "clinical_spans_kept": {
+    "spans": 460,
+    "lost": 0,
+    "rate": 1.0
+  },
+  "examples": {
+    "leaks": [
+      [
+        "doc_09",
+        "clinic_address",
+        "USS Lopez"
+      ],
+      [
+        "doc_14",
+        "physician_name",
+        "Mitchell"
+      ],
+      [
+        "doc_14",
+        "physician_name",
+        "Jones"
+      ],
+      [
+        "doc_22",
+        "physician_name",
+        "Amber"
+      ],
+      [
+        "doc_22",
+        "physician_name",
+        "Thomas"
+      ]
+    ],
+    "false_positives": [
+      [
+        "doc_02",
+        "CLINIC",
+        "Neill Family Clinic"
+      ],
+      [
+        "doc_02",
+        "LOCATION",
+        "NY"
+      ],
+      [
+        "doc_02",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_06",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_10",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_12",
+        "PERSON",
+        "CONFIDENTIAL - DOC_12 Page 3 of"
+      ],
+      [
+        "doc_14",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_16",
+        "LOCATION",
+        "NJ"
+      ],
+      [
+        "doc_18",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_20",
+        "LOCATION",
+        "Q6"
+      ],
+      [
+        "doc_22",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_24",
+        "LOCATION",
+        "Q6"
+      ],
+      [
+        "doc_25",
+        "LOCATION",
+        "WY"
+      ],
+      [
+        "doc_26",
+        "PERSON",
+        "CONFIDENTIAL - DOC_26 Page 1 of"
+      ],
+      [
+        "doc_26",
+        "PERSON",
+        "Practitioner"
+      ],
+      [
+        "doc_28",
+        "LOCATION",
+        "Q6"
+      ],
+      [
+        "doc_30",
+        "PERSON",
+        "Practitioner"
+      ]
+    ],
+    "clinical_lost": []
+  }
+}

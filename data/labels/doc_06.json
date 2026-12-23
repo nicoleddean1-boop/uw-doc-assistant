@@ -11,7 +11,9 @@
     "mrn": "MRN 53854531",
     "policy_number": "POL-980993-D",
     "physician_name": "Dr David Diaz",
-    "clinic_phone": "+44131 4960331"
+    "clinic_phone": "+44131 4960331",
+    "clinic_name": "Deleon Family Clinic",
+    "clinic_address": "Unit 2322 Box 6025, DPO AA 88307"
   },
   "facts": {
     "diagnoses": [

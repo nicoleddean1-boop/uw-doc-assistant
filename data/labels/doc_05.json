@@ -11,7 +11,9 @@
     "mrn": "MRN 49530149",
     "policy_number": "POL-861507-A",
     "physician_name": "Dr Sarah Davies",
-    "clinic_phone": "946.324.7510"
+    "clinic_phone": "946.324.7510",
+    "clinic_name": "Powell Family Clinic",
+    "clinic_address": "35427 Carr Valley Apt. 841, West Darrell, CT 97811"
   },
   "facts": {
     "diagnoses": [

@@ -11,7 +11,9 @@
     "mrn": "MRN 18768698",
     "policy_number": "POL-973153-D",
     "physician_name": "Dr Kelly Barber",
-    "clinic_phone": "001-671-434-9361x832"
+    "clinic_phone": "001-671-434-9361x832",
+    "clinic_name": "Howard Health Centre",
+    "clinic_address": "1746 Mason Park Suite 190, Navarroview, AK 12471"
   },
   "facts": {
     "diagnoses": [

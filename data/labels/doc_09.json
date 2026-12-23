@@ -11,7 +11,9 @@
     "mrn": "MRN 74723940",
     "policy_number": "POL-460445-F",
     "physician_name": "Dr Diana Collins",
-    "clinic_phone": "787-660-3669x09670"
+    "clinic_phone": "787-660-3669x09670",
+    "clinic_name": "Castaneda Medical Practice",
+    "clinic_address": "3467 Paul Skyway, Ramseymouth, PW 17229"
   },
   "facts": {
     "diagnoses": [

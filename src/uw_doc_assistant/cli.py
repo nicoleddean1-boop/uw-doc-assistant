@@ -56,5 +56,39 @@ def ingest() -> None:
     typer.echo(json.dumps(run_ocr_study(load_config(), ROOT), indent=2))
 
 
+@app.command()
+def redact() -> None:
+    """Redact PII from every ingested document (data/redacted) and measure leaks and losses."""
+    import json
+
+    from uw_doc_assistant.config import ROOT
+    from uw_doc_assistant.ingest import load_document
+    from uw_doc_assistant.redact import redact_document
+    from uw_doc_assistant.redaction_eval import evaluate_redaction
+
+    cfg = load_config()
+    p = cfg["paths"]
+    processed, out = ROOT / p["processed_dir"], ROOT / p["redacted_dir"]
+    out.mkdir(parents=True, exist_ok=True)
+    pairs = []
+    for f in sorted(processed.glob("doc_*.json")):
+        doc = load_document(processed, f.stem)
+        red = redact_document(doc, cfg["redaction"]["score_threshold"])
+        (out / f.name).write_text(red.model_dump_json(indent=2), encoding="utf-8")
+        pairs.append((doc, red))
+    reports = ROOT / p["reports_dir"]
+    summary = evaluate_redaction(pairs, ROOT / p["labels_dir"], reports / "redaction.csv")
+    (reports / "redaction_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    from uw_doc_assistant.redaction_eval import holdout_check
+
+    hold = holdout_check(cfg, seed=cfg["redaction"]["holdout_seed"])
+    (reports / "redaction_holdout_summary.json").write_text(json.dumps(hold, indent=2) + "\n")
+    for name, s in [("main corpus (15 docs)", summary), ("held-out (30 new docs)", hold)]:
+        typer.echo(f"== {name}")
+        typer.echo(json.dumps({k: v for k, v in s.items() if k not in ("examples", "by_field")}))
+        for k, v in s["examples"].items():
+            typer.echo(f"  {k} ({len(v)}): {v[:15]}")
+
+
 if __name__ == "__main__":
     app()

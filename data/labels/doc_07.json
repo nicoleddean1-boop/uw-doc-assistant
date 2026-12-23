@@ -11,7 +11,9 @@
     "mrn": "MRN 18404458",
     "policy_number": "POL-603777-C",
     "physician_name": "Dr Emma Smith",
-    "clinic_phone": "7883356159"
+    "clinic_phone": "7883356159",
+    "clinic_name": "Hunter Health Centre",
+    "clinic_address": "236 Byrd Extensions Suite 680, Justinchester, WY 76520"
   },
   "facts": {
     "diagnoses": [
@@ -93,7 +95,7 @@
         "value": "2025-02-20"
       },
       "report_date": {
-        "evidence": "Electronically signed by Dr Emma Smith on February 28, 2025",
+        "evidence": "Signed on February 28, 2025",
         "source_page": 3,
         "value": "2025-02-28"
       }

@@ -11,7 +11,9 @@
     "mrn": "MRN 92792071",
     "policy_number": "POL-978733-D",
     "physician_name": "Dr Elliott Thornton",
-    "clinic_phone": "(227)402-8951x7187"
+    "clinic_phone": "(227)402-8951x7187",
+    "clinic_name": "Pitts Health Centre",
+    "clinic_address": "Flat 59S, Brooks Walk, Francesside, HD78 9DJ"
   },
   "facts": {
     "diagnoses": [
@@ -69,7 +71,7 @@
         "value": "2025-10-10"
       },
       "report_date": {
-        "evidence": "Electronically signed by Dr Elliott Thornton on 2025-10-27",
+        "evidence": "Signed on 2025-10-27",
         "source_page": 2,
         "value": "2025-10-27"
       }

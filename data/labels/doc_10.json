@@ -11,7 +11,9 @@
     "mrn": "MRN 12894473",
     "policy_number": "POL-231552-G",
     "physician_name": "Dr Shane Jones",
-    "clinic_phone": "020 7946 0374"
+    "clinic_phone": "020 7946 0374",
+    "clinic_name": "Jackson Family Clinic",
+    "clinic_address": "Flat 9, Graeme Ports, Frostborough, L1 9EY"
   },
   "facts": {
     "diagnoses": [

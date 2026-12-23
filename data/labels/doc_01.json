@@ -11,7 +11,9 @@
     "mrn": "MRN 10394530",
     "policy_number": "POL-582686-B",
     "physician_name": "Dr Gemma Fisher",
-    "clinic_phone": "001-831-603-4131"
+    "clinic_phone": "001-831-603-4131",
+    "clinic_name": "Reid Family Clinic",
+    "clinic_address": "41928 Frank Light Suite 835, East Lydiamouth, MO 35594"
   },
   "facts": {
     "diagnoses": [

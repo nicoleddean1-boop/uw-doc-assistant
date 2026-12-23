@@ -11,7 +11,9 @@
     "mrn": "MRN 60885145",
     "policy_number": "POL-450732-F",
     "physician_name": "Dr Robert Joyce",
-    "clinic_phone": "+1-570-434-8247x7109"
+    "clinic_phone": "+1-570-434-8247x7109",
+    "clinic_name": "Pierce Family Clinic",
+    "clinic_address": "1274 Perry Orchard, Sanchezside, FL 50778"
   },
   "facts": {
     "diagnoses": [
