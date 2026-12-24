@@ -1,0 +1,147 @@
+{
+  "doc_id": "doc_14",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 04/20/2026\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 02/22/2025 and last reviewed them in\nclinic on 04/18/2026.\nHer active problems are: MDD, diagnosed 2014; type 2 diabetes mellitus, diagnosed 2017; AFib (since 2024).\nShe has no history of seizures, COPD or cancer.\nCONFIDENTIAL - DOC_14 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Pierce Family Clinic",
+          "start": 0,
+          "end": 20,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "1274 Perry Orchard, Sanchezside, FL 50778",
+          "start": 21,
+          "end": 62,
+          "score": 0.7
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Sanchezside",
+          "start": 41,
+          "end": 52,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "FL",
+          "start": 54,
+          "end": 56,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "FL 50778",
+          "start": 54,
+          "end": 62,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+1-570-434-8247x7109",
+          "start": 69,
+          "end": 89,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Mrs Hazel Perry",
+          "start": 111,
+          "end": 126,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "11/03/1980",
+          "start": 132,
+          "end": 142,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 60885145",
+          "start": 144,
+          "end": 156,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-450732-F",
+          "start": 165,
+          "end": 177,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Studio 74, Fiona Mews, Morganfort, KA5 1GP",
+          "start": 187,
+          "end": 229,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Fiona Mews",
+          "start": 198,
+          "end": 208,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Morganfort",
+          "start": 210,
+          "end": 220,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "KA5 1GP",
+          "start": 222,
+          "end": 229,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-874-268-0715x451",
+          "start": 235,
+          "end": 255,
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "Her current medications are: sertraline 100 mg OD, escitalopram 10 mg qd, Metformin 1000mg twice daily, Empagliflozin\n10 mg once daily, apixaban 5 mg twice daily, Metoprolol 25mg BID.\nOn examination her blood pressure was 137/78 mmHg, pulse 74 regular.\nHt 164 cm, Wt 61 kg (BMI 22.7).\nSocial history: Ex-smoker, quit 2024 (20 pack-years). Alcohol: none.\nFamily history: Sister: multiple sclerosis; Brother: type 1 diabetes.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_14 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Robert Joyce",
+          "start": 615,
+          "end": 627,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Practitioner",
+          "start": 637,
+          "end": 649,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "LABORATORY RESULTS\nCollected 04/15/2026. Fasting sample.\nTest Result Reference range\nHbA1c 7.6 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_14 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    }
+  ]
+}

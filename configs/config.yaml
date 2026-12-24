@@ -36,6 +36,7 @@ llm:
   base_url: https://api.anthropic.com   # explicit, so a stray ANTHROPIC_BASE_URL is ignored
   effort: medium             # Claude thinking depth (low|medium|high); Opus 5.6 default is medium
   temperature: 0             # sent to OpenAI; current Claude models reject sampling params
+  prompt: chain_of_thought   # prompt used by `run` and the app (best F1 in phase 6)
   max_tokens: 16000
   refusal_fallback: true     # Anthropic server-side fallback if the model declines
   pricing_usd_per_mtok:      # list prices, for cost per document (OpenAI figures as known in 2025:

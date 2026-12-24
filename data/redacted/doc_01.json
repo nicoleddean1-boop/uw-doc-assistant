@@ -1,0 +1,254 @@
+{
+  "doc_id": "doc_01",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "FAX <PHONE_NUMBER> 08/31/2025 P.001/004\nFAX COVER SHEET\nFrom: <PERSON>\nTel: <PHONE_NUMBER>\nTo: Underwriting Department, Medicat Evidence Unit\nDate sent: 08/31/2025\nPages: 4 (including cover)\nRe: Medical records for <PERSON>, policy <POLICY_NUMBER>\nCONFIDENTIALITY NOTICE: This facsimile contains confidential medical information intended only for the\naddressee. If received in error, please notify the sender and destroy all copies.\nCONFIDENTIAL - DOC_01 Page 1 of 4",
+      "method": "ocr",
+      "ocr_confidence": 93.8,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 4,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 8,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Reid Family Clinic",
+          "start": 64,
+          "end": 82,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Reid Family Clinic",
+          "start": 64,
+          "end": 82,
+          "score": 0.8
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 88,
+          "end": 104,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 92,
+          "end": 104,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Valerie Smith",
+          "start": 229,
+          "end": 242,
+          "score": 0.85
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-582686-B",
+          "start": 251,
+          "end": 263,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "FAX <PHONE_NUMBER> 08/31/2025 P.002/004\nATTENDING PHYSICIAN'S STATEMENT\nLife & Health Underwriting - Medical Evidence Request\nPatient name <PERSON>\nDate of birth <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nTelephone <PHONE_NUMBER>\nMedical record no. <MRN>\nApplication / policy no. <POLICY_NUMBER>\n1. Dates of consultation\nFirst seen: 03/14/2024.\nMost recent consultation: 08/15/2025\n2. Current diagnoses\n- GERD (since 2010)\n- OSA, diagnosed 2023\n- OA (since 2020)\n- Asthma (since 2018)\n3. Past medical history\n- pneumonia in 2002\nNo history of hepatitis, cancer or stroke.\nCONFIDENTIAL - DOC <STREET_ADDRESS> 2 of 4",
+      "method": "ocr",
+      "ocr_confidence": 94.3,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 4,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 8,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Valerie Smith",
+          "start": 141,
+          "end": 154,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "06/16/1985",
+          "start": 169,
+          "end": 179,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "600 Charlie Fort, New Joeside, DT79 0GS",
+          "start": 188,
+          "end": 227,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Charlie Fort",
+          "start": 192,
+          "end": 204,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "New Joeside",
+          "start": 206,
+          "end": 217,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "DT79 0GS",
+          "start": 219,
+          "end": 227,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "223-951-1615x594",
+          "start": 238,
+          "end": 254,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 10394530",
+          "start": 274,
+          "end": 286,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-582686-B",
+          "start": 312,
+          "end": 324,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "01 Page",
+          "start": 620,
+          "end": 627,
+          "score": 0.7
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "FAX <PHONE_NUMBER> 08/31/2025 P.003/004\n4. Current medications\nMedication . Dose Frequency\nOmeprazole 20mg \"once daily\nnaproxen 500mg bid\nAlbuterol inhaler ~ 400meg as needed\nFluticasone 110 meg “bid\nPlan: change albuterol to 75 mcg at next review if targets not met.\n5. Vital signs\nDate - Height / weight BMI Blood pressure\n03/14/2024 Ht 187 cm, Wt 66 kg \"BMI 18.9 142/90 mmHg\n08/15/2025 Ht 192 cm, Wt 83 kg BMI 22.5 142/90 mmHg\nMost recent visit shown last.\nCONFIDENTIAL - DOC _01 Page 3of 4",
+      "method": "ocr",
+      "ocr_confidence": 82.0,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 4,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 8,
+          "end": 20,
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "text": "FAX <PHONE_NUMBER> 08/31/2025 P 004/004\n6. Social history\nTobacco: Never smoker.\nAlcohol: none.\n7. Family history\n- Mother: stroke at 70\n8. Remarks and prognosis\nConditions are managed in primary care and are stable on current treatment. Patient is compliant with\nfollow-up.\nSigned: Dr <PERSON>, <CLINIC>\n<STREET_ADDRESS>. Tel <PHONE_NUMBER>\nDate of report: 08/31/2025\nCONFIDENTIAL - DOC _01 Page 4 of 4",
+      "method": "ocr",
+      "ocr_confidence": 93.3,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 4,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 8,
+          "end": 20,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Gemma Fisher",
+          "start": 288,
+          "end": 300,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Reid Family Clinic",
+          "start": 302,
+          "end": 320,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "41928 Frank Light Suite 835, East Lydiamouth, MO 35594",
+          "start": 321,
+          "end": 375,
+          "score": 0.7
+        },
+        {
+          "entity": "LOCATION",
+          "text": "East Lydiamouth",
+          "start": 350,
+          "end": 365,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "MO 35594",
+          "start": 367,
+          "end": 375,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-831-603-4131",
+          "start": 381,
+          "end": 397,
+          "score": 1.0
+        },
+        {
+          "entity": "UK_NHS",
+          "text": "831-603-4131",
+          "start": 385,
+          "end": 397,
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "doc_id": "doc_11",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PROGRESS NOTES - <CLINIC>\nPatient: <PERSON> | DOB <DATE_OF_BIRTH> | <MRN> | Ph <PHONE_NUMBER>\nPolicy ref <POLICY_NUMBER>. Provider: Or <PERSON>.\nVisit: 03/16/2024 (routine review)\nS: Feels weil. No new compiaints.\nO: BP 182/96.\nA: Hypertension, generalised anxiety disorder, GORD, coronary artery disease.\nP: Continue lisinopril 20 mg qd\nCONFIDENTIAL - DOC..<STREET_ADDRESS> 1 of 4",
+      "method": "ocr",
+      "ocr_confidence": 92.0,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Freeman Medical Practice",
+          "start": 17,
+          "end": 41,
+          "score": 0.8
+        },
+        {
+          "entity": "PERSON",
+          "text": "Brenda Rowe",
+          "start": 51,
+          "end": 62,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "06/12/1962",
+          "start": 69,
+          "end": 79,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 56784503",
+          "start": 82,
+          "end": 94,
+          "score": 0.9
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+448081570147",
+          "start": 100,
+          "end": 113,
+          "score": 1.0
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-725001-G",
+          "start": 125,
+          "end": 137,
+          "score": 0.9
+        },
+        {
+          "entity": "PERSON",
+          "text": "Gillian Rogers",
+          "start": 152,
+          "end": 166,
+          "score": 0.85
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "11 Page",
+          "start": 381,
+          "end": 388,
+          "score": 0.7
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "Visit: 05/20/2025 (insurance medical review)\nS: Social: Never smoker. Reports good exercise tolerance.\nO: BP 156/91; HR 72: Ht 190 cm, Wt 87 kg, BMI 24.1.\nAssessment:\n1. high blood pressure (since 2021)\n2. generalised anxiety disorder, diagnosed 2014\n3. GERD (since 2024)\n4. coronary artery disease, diagnosed 2019\nPMH: distal radius fracture (2004).\nNo history of diabetes, cancer or kidney disease.\nCONFIDENTIAL - DOC_11 Page 2 of 4",
+      "method": "ocr",
+      "ocr_confidence": 94.2,
+      "spans": []
+    },
+    {
+      "page_no": 3,
+      "text": "Current meds: Losartan 50mg qd; Lisinopril 10mg once daily; Buspirone 10 mg BID; Pantoprazole 40 mg once\ndaily; Omeprazole 20mg once daily; Clopidogrel 75 mg qd; Aspirin 81 mg once daily.\nNote: lisinopril dose adjusted since last visit; list above is current.\nP: Continue current regimen. Annual review.\nFHx: Father: colon cancer at 66; Father: myocardial infarction at age 58.\nElectronically signed by <PERSON>. Signed on 05/30/2025.\nCONFIDENTIAL - OOC_11 Page 3 of 4",
+      "method": "ocr",
+      "ocr_confidence": 93.6,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Dr Gillian Rogers",
+          "start": 403,
+          "end": 420,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "text": "LABORATORY RESULTS\nColtected 05/17/2025. Fasting sampie.\nTest Result Reference range\n<PERSON> | 5.4% . <5.7%\nTotal cholesterol 4.6 mmovL < 5.0 mmovL\nLOL cholesterol 2.4 mMmMovL < 3.0 mmovL\neGFR 88 mUmin1.73m2 > 60\nALT 24 UA 7-56 U/L\nTSH 1.8 MIVA | 0.4-4.0 mIU/AL\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - D0C_11 Page 4 of 4",
+      "method": "ocr",
+      "ocr_confidence": 78.6,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "HbAic",
+          "start": 85,
+          "end": 90,
+          "score": 0.85
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "doc_id": "doc_12",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, <LOCATION><PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nPhone <PHONE_NUMBER>\nID <MRN>\nPolicy <POLICY_NUMBER>\nDate of exam: 12 May 2025\nSECTION A - MEASUREMENTS\nHeight/weight: applicant declined measurement.\nReading 1 (on arrival): 160/99\nReading 2 (after 5 min seated rest): 140/91\nPulse: 75 bpm, regular.\nCONFIDENTIAL - DOC_12 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Brandon Fisher",
+          "start": 44,
+          "end": 58,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Harrison Health Centre",
+          "start": 60,
+          "end": 82,
+          "score": 0.8
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Tel +4428",
+          "start": 84,
+          "end": 93,
+          "score": 0.85
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+4428 9018710",
+          "start": 88,
+          "end": 101,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Devin King",
+          "start": 112,
+          "end": 122,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "02 Sep 1981",
+          "start": 127,
+          "end": 138,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Flat 8, Alex Forge, Whiteshire, M1W 4JQ",
+          "start": 147,
+          "end": 186,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Alex Forge",
+          "start": 155,
+          "end": 165,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Whiteshire",
+          "start": 167,
+          "end": 177,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "M1W 4JQ",
+          "start": 179,
+          "end": 186,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0121)4960082",
+          "start": 193,
+          "end": 206,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 63605960",
+          "start": 210,
+          "end": 222,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-685362-B",
+          "start": 230,
+          "end": 242,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "SECTION B - MEDICAL HISTORY QUESTIONNAIRE\nQ1. Have you been diagnosed with or treated for any condition in the last 10\nyears?\nYes - mild persistent asthma, diagnosed 2017\nQ2. Any surgery, hospital stay or serious illness in the past?\nNo\nQ3. Ever had stroke, cancer or kidney disease?\nNo - denies stroke, cancer or kidney disease\nQ4. Tobacco or nicotine use?\nFormer smoker, quit in 2013\nQ5. Current medications (name, dose, frequency):\nFluticasone 110mcg bid\n<LOCATION>. Family history of heart disease, cancer or diabetes before 65?\nMother: breast cancer, diagnosed at 62\nI confirm the answers above were given by the applicant and recorded accurately.\nReport completed 27 May 2025\nCONFIDENTIAL - DOC_12 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "LOCATION",
+          "text": "Q6",
+          "start": 458,
+          "end": 460,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "LABORATORY RESULTS\nCollected 09 May 2025. Fasting sample.\nTest Result Reference range\nHbA1c 5.4 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\n<PERSON> 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "CONFIDENTIAL - DOC_12 Page 3 of",
+          "start": 328,
+          "end": 359,
+          "score": 0.85
+        }
+      ]
+    }
+  ]
+}

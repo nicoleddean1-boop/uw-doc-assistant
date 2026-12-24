@@ -1,0 +1,147 @@
+{
+  "doc_id": "doc_09",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "ATTENDING PHYSICIAN'S STATEMENT\nLife & Health Underwriting - Medical Evidence Request\nPatient name <PERSON>\nDate of birth <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nTelephone <PHONE_NUMBER>\nMedical record no. <MRN>\nApplication / policy no. <POLICY_NUMBER>\n1. Dates of consultation\nFirst seen: 28 Aug 2025.\nMost recent consultation: 13 May 2026\n2. Current diagnoses\n- AF (since 2016)\n- coronary artery disease (since 2017)\n- Hyperlipidaemia, diagnosed 2021\n- OSA (since 2011)\n3. Past medical history\n- distal radius fracture (2000)\n- hepatitis C, treated, SVR 2004\nNo history of cancer, stroke or seizures.\nCONFIDENTIAL - DOC_09 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Joshua Merritt",
+          "start": 99,
+          "end": 113,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "11 Nov 1976",
+          "start": 128,
+          "end": 139,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "487 Joshua Club, Jimmymouth, MD 71299",
+          "start": 148,
+          "end": 185,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Joshua Club",
+          "start": 152,
+          "end": 163,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Jimmymouth",
+          "start": 165,
+          "end": 175,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "MD 71299",
+          "start": 177,
+          "end": 185,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "MD 71299",
+          "start": 177,
+          "end": 185,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+44(0)1154960236",
+          "start": 196,
+          "end": 212,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 74723940",
+          "start": 232,
+          "end": 244,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-460445-F",
+          "start": 270,
+          "end": 282,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "4. Current medications\nMedication Dose Frequency\nMetoprolol 25 mg bid\nClopidogrel 75 mg daily\nrosuvastatin 10 mg once daily\nPlan: change metoprolol to 50 mg at next review if targets not met.\n5. Vital signs\nDate Height / weight BMI Blood pressure\n28 Aug 2025 - - 167/102 mmHg\n13 May 2026 Ht 191 cm, Wt 139 kg BMI 38.1 142/93 mmHg\nMost recent visit shown last.\nCONFIDENTIAL - DOC_09 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    },
+    {
+      "page_no": 3,
+      "text": "6. Social history\nTobacco: Former smoker, quit in 2021.\nAlcohol: 4-6 units/week.\n7. Family history\n- Mother: stroke at 70\n8. Remarks and prognosis\nConditions are managed in primary care and are stable on current treatment. Patient is compliant with\nfollow-up.\nSigned: Dr <PERSON>, <CLINIC>\n<STREET_ADDRESS>. Tel <PHONE_NUMBER>\nDate of report: 19 May 2026\nCONFIDENTIAL - DOC_09 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Diana Collins",
+          "start": 271,
+          "end": 284,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Castaneda Medical Practice",
+          "start": 286,
+          "end": 312,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "3467 Paul Skyway, Ramseymouth, PW 17229",
+          "start": 313,
+          "end": 352,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Paul Skyway",
+          "start": 318,
+          "end": 329,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Ramseymouth",
+          "start": 331,
+          "end": 342,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "PW 17229",
+          "start": 344,
+          "end": 352,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "787-660-3669x09670",
+          "start": 358,
+          "end": 376,
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}

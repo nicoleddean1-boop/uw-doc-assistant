@@ -1,0 +1,104 @@
+{
+  "doc_id": "doc_04",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, Tel <PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\n“Address O10 <PERSON> Union Apt. 333, <LOCATION>, <POSTCODE>\n\"Phone <PHONE_NUMBER>\n“ID | \" <MRN>\nPolicy  <POLICY_NUMBER>\nDate of exam: December 21, 2025\nSECTION A - MEASUREMENTS\nHt 6'0* (72 in), Wt 269 lb. BMI 36.5\nApplicant states prior insurer recorded BMI 40.6.\nReading 1 (on arrival): 149/94\nReading 2 (after 5 min seated rest): 125/87\nPulse: 81 bpm, regular.\nCONFIDENTIAL - DOC_04 Page 1 of 2",
+      "method": "ocr",
+      "ocr_confidence": 87.2,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Adam Morgan",
+          "start": 44,
+          "end": 55,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Taylor Family Clinic",
+          "start": 57,
+          "end": 77,
+          "score": 0.8
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+44116 496 0677",
+          "start": 83,
+          "end": 98,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Sophie Slater",
+          "start": 109,
+          "end": 122,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "May 4, 1965",
+          "start": 127,
+          "end": 138,
+          "score": 0.9
+        },
+        {
+          "entity": "PERSON",
+          "text": "Chandler",
+          "start": 152,
+          "end": 160,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Taylorburgh",
+          "start": 177,
+          "end": 188,
+          "score": 0.85
+        },
+        {
+          "entity": "LOCATION",
+          "text": "KY",
+          "start": 190,
+          "end": 192,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "KY 61138",
+          "start": 190,
+          "end": 198,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "444909 8790178",
+          "start": 206,
+          "end": 220,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 43724706",
+          "start": 229,
+          "end": 241,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-280146-B",
+          "start": 250,
+          "end": 262,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "SECTION B - MEDICAL HISTORY QUESTIONNAIRE\nQl. Have you been diagnosed with or treated for any condition in the last 10\nyears?\nYes - generalised anxiety disorder, diagnosed 2023\nYes - acid reflux (since 2022)\nYes - Hypothyroidism, diagnosed 2008\nQ2. Any surgery, hospital stay or serious illness in the past?\nNo\nQ3. Ever had stroke, hepatitis or kidney disease?\nNo - denies stroke, hepatitis or kidney disease\nQ4. Tobacco or nicotine use?\nFormer smoker, quit in 2017\nQ5. Current medications (name, dose, frequency):\nBuspirone 10 mg b.i.d.\nPantoprazole 40 mg daily\nlevothyroxine 75 mcg once daily\nApplicant says doctor plans to change buspirone to 20 mg\nQ6. Family history of heart disease, cancer or diabetes before 65?\nMother: breast cancer, diagnosed at 62\nMother: stroke at 70\nI confirm the answers above were given by the applicant and recorded accurately.\nReport completed December 24, 2025\nCONFIDENTIAL - DOC_04 Page 2 of 2",
+      "method": "ocr",
+      "ocr_confidence": 94.6,
+      "spans": []
+    }
+  ]
+}

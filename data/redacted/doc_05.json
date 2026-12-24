@@ -1,0 +1,133 @@
+{
+  "doc_id": "doc_05",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "ATTENDING PHYSICIAN'S STATEMENT\nLife & Health Underwriting - Medical Evidence Request\nPatient name Dr <PERSON>\nDate of birth <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nTelephone <PHONE_NUMBER>\nMedical record no. <MRN>\nApplication / policy no. <POLICY_NUMBER>\n1. Dates of consultation\nFirst seen: 11/09/2023.\nMost recent consultation: 01/11/2025\n2. Current diagnoses\n- HLD, diagnosed 2021\n- CAD, diagnosed 2008\n3. Past medical history\n- hepatitis C, treated, SVR 2010\n- DVT 2010, completed 6 months anticoagulation\nNo history of COPD, cancer or stroke.\nCONFIDENTIAL - DOC_05 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Matthew Parker",
+          "start": 102,
+          "end": 116,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "05/17/1963",
+          "start": 131,
+          "end": 141,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "81219 Emma Freeway, Wilsonshire, IA 76381",
+          "start": 150,
+          "end": 191,
+          "score": 0.7
+        },
+        {
+          "entity": "LOCATION",
+          "text": "Wilsonshire",
+          "start": 170,
+          "end": 181,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "IA 76381",
+          "start": 183,
+          "end": 191,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "0289018169",
+          "start": 202,
+          "end": 212,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 49530149",
+          "start": 232,
+          "end": 244,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-861507-A",
+          "start": 270,
+          "end": 282,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "4. Current medications\nMedication Dose Frequency\nrosuvastatin 10mg once daily\nAtorvastatin 20 mg qhs\nAspirin 81 mg OD\n5. Vital signs\nDate Height / weight BMI Blood pressure\n01/11/2025 Ht 181 cm, Wt 87 kg BMI 26.6 160/92 mmHg\nMost recent visit shown last.\nCONFIDENTIAL - DOC_05 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    },
+    {
+      "page_no": 3,
+      "text": "6. Social history\nTobacco: Non-smoker, never used tobacco.\nAlcohol: none.\n7. Family history\n- Brother: type 1 diabetes\n8. Remarks and prognosis\nConditions are managed in primary care and are stable on current treatment. Patient is compliant with\nfollow-up.\nSigned: Dr <PERSON>, <CLINIC>\n<STREET_ADDRESS>. <PERSON>\nDate of report: 01/13/2025\nCONFIDENTIAL - DOC_05 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Sarah Davies",
+          "start": 268,
+          "end": 280,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Powell Family Clinic",
+          "start": 282,
+          "end": 302,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "35427 Carr Valley Apt. 841, West Darrell, CT 97811",
+          "start": 303,
+          "end": 353,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "West Darrell",
+          "start": 331,
+          "end": 343,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "CT 97811",
+          "start": 345,
+          "end": 353,
+          "score": 0.6
+        },
+        {
+          "entity": "PERSON",
+          "text": "Tel 946.324.7510",
+          "start": 355,
+          "end": 371,
+          "score": 0.85
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "946.324.7510",
+          "start": 359,
+          "end": 371,
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}

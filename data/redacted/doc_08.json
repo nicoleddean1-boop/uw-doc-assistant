@@ -1,0 +1,105 @@
+{
+  "doc_id": "doc_08",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, Tel <PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nPhone <PHONE_NUMBER>\nID <MRN>\nPolicy <POLICY_NUMBER>\nDate of exam: 02 Nov 2025\nSECTION A - MEASUREMENTS\nHt 5'8\" (68 in), Wt 174 lb. BMI 26.5\nBlood pressure (seated): 123/89\nPulse: 71 bpm, regular.\nCONFIDENTIAL - DOC_08 Page 1 of 2",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Caroline Mercado",
+          "start": 44,
+          "end": 60,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Kennedy Family Clinic",
+          "start": 62,
+          "end": 83,
+          "score": 0.8
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(01632) 960 676",
+          "start": 89,
+          "end": 104,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Jessica Lewis",
+          "start": 115,
+          "end": 128,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "03 Feb 1977",
+          "start": 133,
+          "end": 144,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "148 Davis Terrace, Lake Lance, AS 26601",
+          "start": 153,
+          "end": 192,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Davis Terrace",
+          "start": 157,
+          "end": 170,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "AS 26601",
+          "start": 184,
+          "end": 192,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+44113 496 0037",
+          "start": 199,
+          "end": 214,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 33419285",
+          "start": 218,
+          "end": 230,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-706771-E",
+          "start": 238,
+          "end": 250,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "SECTION B - MEDICAL HISTORY QUESTIONNAIRE\nQ1. Have you been diagnosed with or treated for any condition in the last 10\nyears?\nYes - coronary artery disease, diagnosed 2020\nYes - Depression (since 2010)\nQ2. Any surgery, hospital stay or serious illness in the past?\nYes - s/p appendectomy 2017\nQ3. Ever had hepatitis, cancer or stroke?\nNo - denies hepatitis, cancer or stroke\nQ4. Tobacco or nicotine use?\nDenies tobacco use\nQ5. Current medications (name, dose, frequency):\nClopidogrel 75 mg once daily\nsertraline 100 mg once daily\nescitalopram 10 mg qd\n<LOCATION>. Family history of heart disease, cancer or diabetes before 65?\nMother: stroke at 70\nBrother: type 1 diabetes\nI confirm the answers above were given by the applicant and recorded accurately.\nReport completed 20 Nov 2025\nCONFIDENTIAL - DOC_08 Page 2 of 2",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "LOCATION",
+          "text": "Q6",
+          "start": 552,
+          "end": 554,
+          "score": 0.85
+        }
+      ]
+    }
+  ]
+}

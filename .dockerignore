@@ -1,0 +1,10 @@
+.venv
+.git
+.cache
+.env
+.streamlit/secrets.toml
+data/raw
+data/processed
+**/__pycache__
+.pytest_cache
+.ruff_cache
