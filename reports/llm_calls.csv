@@ -1,0 +1,17 @@
+doc_id,prompt,repeat,prompt_version,provider,model_requested,model_served,stop_reason,error,input_tokens,output_tokens,latency_s,cost_usd,temperature_sent,cached,invalid_pages
+doc_04,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1827,349,6.44,0.001289,0,False,0
+doc_01,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,2031,467,6.61,0.00156,0,False,0
+doc_02,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1898,316,4.39,0.001265,0,False,0
+doc_03,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1891,317,4.34,0.001264,0,False,0
+doc_04,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1827,349,6.44,0.001289,0,True,0
+doc_05,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1784,373,4.92,0.00131,0,False,0
+doc_06,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1910,439,5.85,0.001466,0,False,0
+doc_07,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1751,341,4.42,0.001246,0,False,0
+doc_08,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1750,336,4.07,0.001238,0,False,0
+doc_09,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1834,431,4.64,0.001423,0,False,0
+doc_10,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,2073,378,4.6,0.001434,0,False,0
+doc_11,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1976,497,6.42,0.001586,0,False,0
+doc_12,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1864,208,3.22,0.001078,0,False,0
+doc_13,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1757,227,2.85,0.001066,0,False,0
+doc_14,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1903,444,5.83,0.001472,0,False,0
+doc_15,zero_shot,0,v1,openai,gpt-4.1-mini,gpt-4.1-mini-2025-04-14,stop,,1875,316,3.75,0.001256,0,False,0

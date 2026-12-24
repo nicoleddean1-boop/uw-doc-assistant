@@ -1,0 +1,87 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "obstructive sleep apnoea, diagnosed 2017",
+        "source_page": 2,
+        "name": "obstructive sleep apnoea",
+        "status": "current"
+      },
+      {
+        "evidence": "Hyperlipidaemia, diagnosed 2022",
+        "source_page": 2,
+        "name": "hyperlipidaemia",
+        "status": "current"
+      },
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 2,
+        "name": "migraine without aura",
+        "status": "current"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Rosuvastatin 10 mg daily",
+        "source_page": 3,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Sumatriptan 50 mg as needed",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 28.0",
+      "source_page": 2,
+      "value": 28.0
+    },
+    "smoker_status": {
+      "evidence": "Current smoker, 5 cigarettes/day",
+      "source_page": 2,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "BP 116/85",
+      "source_page": 2,
+      "systolic": 116,
+      "diastolic": 85
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Visit: 20 Feb 2026 (insurance medical review)",
+        "source_page": 2,
+        "value": "2026-02-20"
+      },
+      "report_date": {
+        "evidence": "Signed on 28 Feb 2026",
+        "source_page": 3,
+        "value": "2026-02-28"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_03",
+    "prompt": "zero_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1891,
+    "output_tokens": 317,
+    "latency_s": 4.34,
+    "cost_usd": 0.001264,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

@@ -11,4 +11,3 @@ data/raw/*
 .DS_Store
 data/processed/
 data/redacted/
-data/extractions/
