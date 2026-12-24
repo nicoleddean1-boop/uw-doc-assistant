@@ -149,7 +149,7 @@ def render_result(result: dict, pdf_path: Path | None, key: str, truth: dict | N
             for f in result["flags"]:
                 pages = f" (p. {', '.join(map(str, f['pages']))})" if f["pages"] else ""
                 st.markdown(
-                    f"{SEVERITY_ICON[f['severity']]} **{f['rule_id']}**: " f"{f['message']}{pages}"
+                    f"{SEVERITY_ICON[f['severity']]} **{f['rule_id']}**: {f['message']}{pages}"
                 )
         else:
             st.markdown("No flags.")
