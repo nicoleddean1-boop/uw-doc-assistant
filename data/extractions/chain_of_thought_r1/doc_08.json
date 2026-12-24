@@ -1,0 +1,94 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "Yes - coronary artery disease, diagnosed 2020",
+        "source_page": 2,
+        "name": "coronary artery disease",
+        "status": "current"
+      },
+      {
+        "evidence": "Yes - Depression (since 2010)",
+        "source_page": 2,
+        "name": "depression",
+        "status": "current"
+      },
+      {
+        "evidence": "Yes - s/p appendectomy 2017",
+        "source_page": 2,
+        "name": "appendectomy",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Clopidogrel 75 mg once daily",
+        "source_page": 2,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "sertraline 100 mg once daily",
+        "source_page": 2,
+        "name": "sertraline",
+        "dose": "100 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "escitalopram 10 mg qd",
+        "source_page": 2,
+        "name": "escitalopram",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 26.5",
+      "source_page": 1,
+      "value": 26.5
+    },
+    "smoker_status": {
+      "evidence": "Denies tobacco use",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "Blood pressure (seated): 123/89",
+      "source_page": 1,
+      "systolic": 123,
+      "diastolic": 89
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: 02 Nov 2025",
+        "source_page": 1,
+        "value": "2025-11-02"
+      },
+      "report_date": {
+        "evidence": "Report completed 20 Nov 2025",
+        "source_page": 2,
+        "value": "2025-11-20"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_08",
+    "prompt": "chain_of_thought",
+    "repeat": 1,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1870,
+    "output_tokens": 539,
+    "latency_s": 6.14,
+    "cost_usd": 0.00161,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 123/89 (seated) on 02 Nov 2025, no repeat reading after rest mentioned, so use 123/89 from 02 Nov 2025 as most recent. BMI: 26.5 on 02 Nov 2025, use this as most recent. Medications: Clopidogrel 75 mg once daily, sertraline 100 mg once daily, escitalopram 10 mg once daily (qd). Diagnoses: coronary artery disease diagnosed 2020 (current), depression since 2010 (current), appendectomy 2017 (past). Smoking: denies tobacco use, so never smoker. Dates: exam_date 2025-11-02, report_date 2025-11-20. Negated conditions: denies hepatitis, cancer, stroke (exclude). Family history excluded. Reported doses are current as per medication list. No other blood pressure or BMI readings or dates given."
+  }
+}

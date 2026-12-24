@@ -1,0 +1,94 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "Yes - generalised anxiety disorder, diagnosed 2023",
+        "source_page": 2,
+        "name": "generalized anxiety disorder",
+        "status": "current"
+      },
+      {
+        "evidence": "Yes - acid reflux (since 2022)",
+        "source_page": 2,
+        "name": "acid reflux",
+        "status": "current"
+      },
+      {
+        "evidence": "Yes - Hypothyroidism, diagnosed 2008",
+        "source_page": 2,
+        "name": "hypothyroidism",
+        "status": "current"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Buspirone 10 mg b.i.d.",
+        "source_page": 2,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Pantoprazole 40 mg daily",
+        "source_page": 2,
+        "name": "pantoprazole",
+        "dose": "40 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "levothyroxine 75 mcg once daily",
+        "source_page": 2,
+        "name": "levothyroxine",
+        "dose": "75 mcg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 36.5",
+      "source_page": 1,
+      "value": 36.5
+    },
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2017",
+      "source_page": 2,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "Reading 2 (after 5 min seated rest): 125/87",
+      "source_page": 1,
+      "systolic": 125,
+      "diastolic": 87
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: December 21, 2025",
+        "source_page": 1,
+        "value": "2025-12-21"
+      },
+      "report_date": {
+        "evidence": "Report completed December 24, 2025",
+        "source_page": 2,
+        "value": "2025-12-24"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_04",
+    "prompt": "chain_of_thought",
+    "repeat": 2,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1947,
+    "output_tokens": 576,
+    "latency_s": 6.1,
+    "cost_usd": 0.0017,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 149/94 on arrival, 125/87 after 5 min seated rest on Dec 21, 2025. The repeat reading after rest is 125/87, so this will be reported as blood pressure. BMI is 36.5 on Dec 21, 2025; the prior insurer's BMI 40.6 is historical and not current. Medications listed with doses and frequencies: Buspirone 10 mg b.i.d., Pantoprazole 40 mg daily, Levothyroxine 75 mcg once daily. The plan to change buspirone dose is not current, so ignore. Diagnoses: generalized anxiety disorder diagnosed 2023 (current), acid reflux since 2022 (current), hypothyroidism diagnosed 2008 (current). Smoking status: former smoker, quit in 2017. Dates: exam date Dec 21, 2025; report date Dec 24, 2025. Negated conditions (stroke, hepatitis, kidney disease) and family history are excluded per rules."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "GERD (since 2010)",
+        "source_page": 2,
+        "name": "gastroesophageal reflux disease",
+        "status": "current"
+      },
+      {
+        "evidence": "OSA, diagnosed 2023",
+        "source_page": 2,
+        "name": "obstructive sleep apnea",
+        "status": "current"
+      },
+      {
+        "evidence": "OA (since 2020)",
+        "source_page": 2,
+        "name": "osteoarthritis",
+        "status": "current"
+      },
+      {
+        "evidence": "Asthma (since 2018)",
+        "source_page": 2,
+        "name": "asthma",
+        "status": "current"
+      },
+      {
+        "evidence": "pneumonia in 2002",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Omeprazole 20mg \"once daily",
+        "source_page": 3,
+        "name": "omeprazole",
+        "dose": "20mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "naproxen 500mg bid",
+        "source_page": 3,
+        "name": "naproxen",
+        "dose": "500mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Albuterol inhaler ~ 400meg as needed",
+        "source_page": 3,
+        "name": "albuterol",
+        "dose": "~ 400meg",
+        "frequency": "prn"
+      },
+      {
+        "evidence": "Fluticasone 110 meg \u201cbid",
+        "source_page": 3,
+        "name": "fluticasone",
+        "dose": "110 meg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": {
+      "evidence": "08/15/2025 Ht 192 cm, Wt 83 kg BMI 22.5",
+      "source_page": 3,
+      "value": 22.5
+    },
+    "smoker_status": {
+      "evidence": "Tobacco: Never smoker.",
+      "source_page": 4,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "08/15/2025 Ht 192 cm, Wt 83 kg BMI 22.5 142/90 mmHg",
+      "source_page": 3,
+      "systolic": 142,
+      "diastolic": 90
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 08/15/2025",
+        "source_page": 2,
+        "value": "2025-08-15"
+      },
+      "report_date": {
+        "evidence": "Date of report: 08/31/2025",
+        "source_page": 4,
+        "value": "2025-08-31"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_01",
+    "prompt": "chain_of_thought",
+    "repeat": 1,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2151,
+    "output_tokens": 719,
+    "latency_s": 8.47,
+    "cost_usd": 0.002011,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 03/14/2024 - 142/90 mmHg; 08/15/2025 - 142/90 mmHg. Both readings are the same, the most recent is 08/15/2025, so report that. BMI readings: 03/14/2024 - 18.9; 08/15/2025 - 22.5. Most recent BMI is 22.5, so report that. Medications listed with doses and frequencies: Omeprazole 20mg once daily, naproxen 500mg bid, albuterol inhaler ~400 mcg as needed, fluticasone 110 mcg bid. The plan to change albuterol dose is not current, so ignore. Diagnoses current: GERD (since 2010), OSA (diagnosed 2023), OA (since 2020), asthma (since 2018). Past medical history: pneumonia in 2002 (past). Denied conditions: hepatitis, cancer, stroke (exclude). Smoking status: never smoker. Dates: most recent consultation 08/15/2025, report date 08/31/2025."
+  }
+}

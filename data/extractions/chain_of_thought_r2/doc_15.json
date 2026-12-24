@@ -1,0 +1,81 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "GERD, diagnosed 2019",
+        "source_page": 1,
+        "name": "gastroesophageal reflux disease",
+        "status": "current"
+      },
+      {
+        "evidence": "DVT 2002, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "omeprazole 20 mg once daily",
+        "source_page": 2,
+        "name": "omeprazole",
+        "dose": "20 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Pantoprazole 40 mg qd",
+        "source_page": 2,
+        "name": "pantoprazole",
+        "dose": "40 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 24.0",
+      "source_page": 1,
+      "value": 24.0
+    },
+    "smoker_status": {
+      "evidence": "Current smoker, 5 cigarettes/day",
+      "source_page": 1,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "BP 157/74",
+      "source_page": 1,
+      "systolic": 157,
+      "diastolic": 74
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Visit: 2025-10-10 (insurance medical review)",
+        "source_page": 1,
+        "value": "2025-10-10"
+      },
+      "report_date": {
+        "evidence": "Signed on 2025-10-27",
+        "source_page": 2,
+        "value": "2025-10-27"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_15",
+    "prompt": "chain_of_thought",
+    "repeat": 2,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1995,
+    "output_tokens": 538,
+    "latency_s": 5.82,
+    "cost_usd": 0.001659,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 157/74 on 2025-10-10 (insurance medical review), no repeat reading after rest mentioned, so use this as most recent. BMI readings: 20.6 on 2024-06-08, 24.0 on 2025-10-10; use 24.0 as most recent. Medications: pantoprazole 20 mg qd on 2024-06-08, omeprazole 20 mg once daily and pantoprazole 40 mg qd on 2025-10-10; note pantoprazole dose adjusted since last visit, current list is omeprazole 20 mg once daily and pantoprazole 40 mg qd, so report these doses and frequencies. Diagnoses: acid reflux (GERD) diagnosed 2019, current; DVT 2002, completed 6 months anticoagulation, so past. Smoking: current smoker, 5 cigarettes/day on 2025-10-10. Dates: most recent exam 2025-10-10, report signed 2025-10-27. Negated conditions and family history excluded as per rules."
+  }
+}

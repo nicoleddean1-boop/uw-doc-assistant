@@ -1,0 +1,100 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "HLD, diagnosed 2021",
+        "source_page": 1,
+        "name": "hyperlipidemia",
+        "status": "current"
+      },
+      {
+        "evidence": "CAD, diagnosed 2008",
+        "source_page": 1,
+        "name": "coronary artery disease",
+        "status": "current"
+      },
+      {
+        "evidence": "hepatitis C, treated, SVR 2010",
+        "source_page": 1,
+        "name": "hepatitis C",
+        "status": "past"
+      },
+      {
+        "evidence": "DVT 2010, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "rosuvastatin 10mg once daily",
+        "source_page": 2,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Atorvastatin 20 mg qhs",
+        "source_page": 2,
+        "name": "atorvastatin",
+        "dose": "20 mg",
+        "frequency": "qhs"
+      },
+      {
+        "evidence": "Aspirin 81 mg OD",
+        "source_page": 2,
+        "name": "aspirin",
+        "dose": "81 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 26.6",
+      "source_page": 2,
+      "value": 26.6
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 3,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "160/92 mmHg",
+      "source_page": 2,
+      "systolic": 160,
+      "diastolic": 92
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 01/11/2025",
+        "source_page": 1,
+        "value": "2025-01-11"
+      },
+      "report_date": {
+        "evidence": "Date of report: 01/13/2025",
+        "source_page": 3,
+        "value": "2025-01-13"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_05",
+    "prompt": "few_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2354,
+    "output_tokens": 576,
+    "latency_s": 6.91,
+    "cost_usd": 0.001863,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

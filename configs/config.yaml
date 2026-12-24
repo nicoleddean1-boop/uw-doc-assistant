@@ -50,3 +50,5 @@ llm:
 eval:
   consistency_runs: 3
   prompts: [zero_shot, few_shot, chain_of_thought]
+  judge_model: gpt-4.1        # larger, different model than the summariser (self-preference)
+  bootstrap_samples: 10000

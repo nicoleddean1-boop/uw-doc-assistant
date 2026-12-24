@@ -1,0 +1,3 @@
+best,other,diff,ci_low,ci_high,p_le_0
+chain_of_thought,zero_shot,0.0058,0.0,0.0149,0.1164
+chain_of_thought,few_shot,0.0172,0.0,0.0389,0.0354

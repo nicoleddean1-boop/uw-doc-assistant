@@ -1,0 +1,64 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "mild persistent asthma, diagnosed 2017",
+        "source_page": 2,
+        "name": "asthma",
+        "status": "current"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Fluticasone 110mcg bid",
+        "source_page": 2,
+        "name": "fluticasone",
+        "dose": "110mcg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": null,
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2013",
+      "source_page": 2,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "Reading 2 (after 5 min seated rest): 140/91",
+      "source_page": 1,
+      "systolic": 140,
+      "diastolic": 91
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: 12 May 2025",
+        "source_page": 1,
+        "value": "2025-05-12"
+      },
+      "report_date": {
+        "evidence": "Report completed 27 May 2025",
+        "source_page": 2,
+        "value": "2025-05-27"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_12",
+    "prompt": "chain_of_thought",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1984,
+    "output_tokens": 368,
+    "latency_s": 4.22,
+    "cost_usd": 0.001382,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 160/99 on arrival, 140/91 after 5 min seated rest on 12 May 2025. The repeat reading after rest is 140/91, so this will be reported as the blood pressure. No BMI readings are available because height/weight measurement was declined. Medication: Fluticasone 110mcg bid is the current medication listed. Diagnoses: mild persistent asthma diagnosed in 2017 is current. Smoking status: former smoker, quit in 2013. No other diagnoses or medications mentioned. Dates: exam_date is 2025-05-12, report_date is 2025-05-27. Negated conditions (stroke, cancer, kidney disease) and family history are excluded as per rules."
+  }
+}

@@ -1,0 +1,21 @@
+prompt,type,doc_id,field,category,evidence,source_page,scan
+zero_shot,false_positive,doc_01,medications,grounded_but_wrong,Albuterol inhaler ~ 400meg as needed,3,True
+zero_shot,false_positive,doc_01,medications,grounded_but_wrong,Fluticasone 110 meg “bid,3,True
+zero_shot,false_positive,doc_15,medications,trap:old_dose,pantoprazole 20 mg qd,1,False
+zero_shot,false_negative,doc_01,medications,missed,Albuterol inhaler 100mcg as needed,3,True
+zero_shot,false_negative,doc_01,medications,missed,Fluticasone 110 mcg bid,3,True
+zero_shot,false_negative,doc_07,diagnoses,missed,pneumonia in 2006,2,False
+few_shot,false_positive,doc_01,medications,grounded_but_wrong,Albuterol inhaler ~ 400meg as needed,3,True
+few_shot,false_positive,doc_01,medications,grounded_but_wrong,Fluticasone 110 meg “bid,3,True
+few_shot,false_positive,doc_11,diagnoses,duplicate,high blood pressure (since 2021),2,True
+few_shot,false_positive,doc_11,diagnoses,duplicate,"generalised anxiety disorder, diagnosed 2014",2,True
+few_shot,false_positive,doc_11,diagnoses,duplicate,GERD (since 2024),2,True
+few_shot,false_positive,doc_11,diagnoses,duplicate,"coronary artery disease, diagnosed 2019",2,True
+few_shot,false_positive,doc_15,diagnoses,duplicate,"GERD, diagnosed 2019",1,False
+few_shot,false_negative,doc_01,diagnoses,missed,pneumonia in 2002,2,True
+few_shot,false_negative,doc_01,medications,missed,Albuterol inhaler 100mcg as needed,3,True
+few_shot,false_negative,doc_01,medications,missed,Fluticasone 110 mcg bid,3,True
+chain_of_thought,false_positive,doc_01,medications,grounded_but_wrong,Albuterol inhaler ~ 400meg as needed,3,True
+chain_of_thought,false_positive,doc_01,medications,grounded_but_wrong,Fluticasone 110 meg “bid,3,True
+chain_of_thought,false_negative,doc_01,medications,missed,Albuterol inhaler 100mcg as needed,3,True
+chain_of_thought,false_negative,doc_01,medications,missed,Fluticasone 110 mcg bid,3,True

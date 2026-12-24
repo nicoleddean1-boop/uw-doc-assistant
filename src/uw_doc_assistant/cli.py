@@ -119,5 +119,23 @@ def summarize() -> None:
     typer.echo(json.dumps(run_phase5(load_config(), ROOT), indent=2))
 
 
+@app.command()
+def evaluate(run_missing: bool = False, judge: bool = False) -> None:
+    """Score saved LLM outputs: A/B table, significance, consistency, judge, figures.
+
+    --run-missing makes the LLM calls that are missing (costs money); --judge adds the
+    LLM-as-judge pass on the summaries.
+    """
+    import json
+
+    from uw_doc_assistant.config import ROOT
+    from uw_doc_assistant.evaluation.pipeline import run_evaluation
+
+    out = run_evaluation(load_config(), ROOT, run_missing=run_missing, judge=judge)
+    typer.echo(json.dumps({k: v for k, v in out.items() if k != "consistency_changes"}, indent=2))
+    for ch in out.get("consistency_changes") or []:
+        typer.echo(f"changed: {ch}")
+
+
 if __name__ == "__main__":
     app()
