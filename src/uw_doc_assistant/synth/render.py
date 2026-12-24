@@ -272,8 +272,7 @@ def tpl_aps(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
         bld.p(
             bld.distract(
                 "planned_dose",
-                f"Plan: change {pl['name']} to {pl['to_dose']} "
-                "at next review if targets not met.",
+                f"Plan: change {pl['name']} to {pl['to_dose']} at next review if targets not met.",
                 "future change, not current",
             )
         )
@@ -405,8 +404,7 @@ def tpl_soap(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
     past = [d for d in t["diagnoses"] if d["status"] == "past"]
     bld.h1(f"PROGRESS NOTES - {t['clinic']}")
     bld.p(
-        f"Patient: {pii['patient_name']} | DOB {fmt(pii['dob'])} | {pii['mrn']} | "
-        f"Ph {pii['phone']}"
+        f"Patient: {pii['patient_name']} | DOB {fmt(pii['dob'])} | {pii['mrn']} | Ph {pii['phone']}"
     )
     bld.p(f"Policy ref {pii['policy_number']}. Provider: {pii['physician_name']}.")
     # earlier visit
@@ -425,7 +423,7 @@ def tpl_soap(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
         bld.p(
             bld.distract(
                 "old_dose",
-                f"Continue {od['name']} {od['dose']} " f"{FREQ_TEXT[od['frequency']][0]}",
+                f"Continue {od['name']} {od['dose']} {FREQ_TEXT[od['frequency']][0]}",
                 "dose changed since",
             ),
             "P:",
@@ -465,7 +463,7 @@ def tpl_soap(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
         bld.p(
             bld.distract(
                 "planned_dose",
-                f"Consider {pl['name']} {pl['to_dose']} if no improvement " "in 3 months",
+                f"Consider {pl['name']} {pl['to_dose']} if no improvement in 3 months",
                 "future",
             ),
             "P:",
@@ -545,7 +543,7 @@ def tpl_paramed(bld: Builder, t: dict, rng: random.Random, fmt) -> None:
             "    "
             + bld.distract(
                 "planned_dose",
-                f"Applicant says doctor plans to change {pl['name']} " f"to {pl['to_dose']}",
+                f"Applicant says doctor plans to change {pl['name']} to {pl['to_dose']}",
                 "future",
             )
         )

@@ -113,8 +113,7 @@ def errors_by_prompt(counts: dict[str, dict[str, int]], out: Path) -> None:
     _style(
         ax,
         "Errors by prompt and type",
-        "Traps = old, planned or pre-rest values; "
-        "hallucinated (ungrounded) facts: see results.csv",
+        "Traps = old, planned or pre-rest values; hallucinated (ungrounded) facts: see results.csv",
     )
     fig.tight_layout()
     fig.savefig(out, facecolor="white")
