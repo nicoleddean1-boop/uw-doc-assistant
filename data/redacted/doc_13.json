@@ -1,0 +1,119 @@
+{
+  "doc_id": "doc_13",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "ATTENDING PHYSICIAN'S STATEMENT\nLife & Health Underwriting - Medical Evidence Request\nPatient name <PERSON>\nDate of birth <DATE_OF_BIRTH>\nAddress <STREET_ADDRESS>\nTelephone <PHONE_NUMBER>\nMedical record no. <MRN>\nApplication / policy no. <POLICY_NUMBER>\n1. Dates of consultation\nFirst seen: 03/01/2025.\nMost recent consultation: 09/19/2025\n2. Current diagnoses\n- generalised anxiety disorder, diagnosed 2023\n3. Past medical history\n- hx Hodgkin lymphoma (2020)\nNo history of hepatitis, seizures or stroke.\nCONFIDENTIAL - DOC_13 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Ashleigh Miller",
+          "start": 99,
+          "end": 114,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "12/26/1961",
+          "start": 129,
+          "end": 139,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Studio 4, Rogers River, New Nigelborough, DN4X 2JG",
+          "start": 148,
+          "end": 198,
+          "score": 0.7
+        },
+        {
+          "entity": "LOCATION",
+          "text": "New Nigelborough",
+          "start": 172,
+          "end": 188,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "DN4X 2JG",
+          "start": 190,
+          "end": 198,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0116) 4960067",
+          "start": 209,
+          "end": 223,
+          "score": 1.0
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 18768698",
+          "start": 243,
+          "end": 255,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-973153-D",
+          "start": 281,
+          "end": 293,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "4. Current medications\nMedication Dose Frequency\nBuspirone 10 mg b.i.d.\n5. Vital signs\nDate Height / weight BMI Blood pressure\n03/01/2025 - - 137/110 mmHg\n09/19/2025 Ht 187 cm, Wt 79 kg BMI 22.6 124/98 mmHg\nMost recent visit shown last.\nCONFIDENTIAL - DOC_13 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    },
+    {
+      "page_no": 3,
+      "text": "6. Social history\nAlcohol: social, 2 drinks/week.\n7. Family history\n- Mother: stroke at 70\n- Sister: multiple sclerosis\n8. Remarks and prognosis\nConditions are managed in primary care and are stable on current treatment. Patient is compliant with\nfollow-up.\nSigned: Dr <PERSON>, <CLINIC>\n<STREET_ADDRESS>. Tel <PHONE_NUMBER>\nDate of report: 09/27/2025\nCONFIDENTIAL - DOC_13 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Kelly Barber",
+          "start": 269,
+          "end": 281,
+          "score": 0.85
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Howard Health Centre",
+          "start": 283,
+          "end": 303,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "1746 Mason Park Suite 190, Navarroview, AK 12471",
+          "start": 304,
+          "end": 352,
+          "score": 0.7
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "AK 12471",
+          "start": 344,
+          "end": 352,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "001-671-434-9361x832",
+          "start": 358,
+          "end": 378,
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}

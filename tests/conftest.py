@@ -11,3 +11,11 @@ def small_corpus(tmp_path_factory):
     cfg = load_config()
     cfg["data"]["n_documents"], cfg["data"]["n_scans"] = 4, 1
     return root, generate(cfg, root=root)  # generate() raises if any span is off its page
+
+
+@pytest.fixture(autouse=True)
+def no_real_llm(monkeypatch):
+    """Tests must never call a real LLM: remove every key, so a missing mock fails loudly."""
+    for var in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY"):
+        monkeypatch.delenv(var, raising=False)
+    monkeypatch.setattr("uw_doc_assistant.extract.llm.get_api_key", lambda provider: None)

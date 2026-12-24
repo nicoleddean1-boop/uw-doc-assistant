@@ -1,0 +1,84 @@
+{
+  "doc_id": "doc_07",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PROGRESS NOTES - <CLINIC>\nPatient: <PERSON> | DOB <DATE_OF_BIRTH> | <MRN> | Ph <PHONE_NUMBER>\nPolicy ref <POLICY_NUMBER>. Provider: Dr <PERSON>.\nVisit: June 5, 2024 (routine review)\nS: Feels well. No new complaints.\nO: BP 133/108.\nA: generalised anxiety disorder, AF, T2DM.\nP: Continue empagliflozin 20 mg qd\nCONFIDENTIAL - DOC_07 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Hunter Health Centre",
+          "start": 17,
+          "end": 37,
+          "score": 0.8
+        },
+        {
+          "entity": "PERSON",
+          "text": "Jason Greenwood",
+          "start": 47,
+          "end": 62,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "February 8, 1989",
+          "start": 69,
+          "end": 85,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 18404458",
+          "start": 88,
+          "end": 100,
+          "score": 0.9
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+1-785-801-4294x01965",
+          "start": 106,
+          "end": 127,
+          "score": 1.0
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-603777-C",
+          "start": 139,
+          "end": 151,
+          "score": 0.9
+        },
+        {
+          "entity": "PERSON",
+          "text": "Emma Smith",
+          "start": 166,
+          "end": 176,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "Visit: February 20, 2025 (insurance medical review)\nS: Social: Tobacco: yes, 1 ppd x 14 yrs. Reports good exercise tolerance.\nO: BP 118/96; HR 72.\nAssessment:\n1. GAD, diagnosed 2016\n2. AFib (since 2013)\n3. T2DM (since 2019)\nPMH: pneumonia in 2006.\nNo history of stroke, COPD or cancer.\nCONFIDENTIAL - DOC_07 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    },
+    {
+      "page_no": 3,
+      "text": "Current meds: Buspirone 10 mg bid; Apixaban 5mg BID; Metoprolol 25mg twice daily; Empagliflozin 10 mg\nOD.\nNote: empagliflozin dose adjusted since last visit; list above is current.\nP: Continue current regimen. Annual review.\nFHx: Mother: breast cancer, diagnosed at 62.\nElectronically signed by Dr <PERSON>. Signed on February 28, 2025.\nCONFIDENTIAL - DOC_07 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Emma Smith",
+          "start": 298,
+          "end": 308,
+          "score": 0.85
+        }
+      ]
+    }
+  ]
+}

@@ -20,7 +20,18 @@ def load_config(path: Path | str = DEFAULT_CONFIG) -> dict[str, Any]:
 
 
 def get_api_key(provider: str) -> str | None:
-    """Read the provider's API key from the environment (.env is loaded first)."""
+    """Read the provider's API key: environment first (.env is loaded), then Streamlit secrets.
+
+    The key is never written to disk, logged or returned anywhere else.
+    """
     load_dotenv(ROOT / ".env")
     var = {"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}[provider]
-    return os.environ.get(var) or None
+    if os.environ.get(var):
+        return os.environ[var]
+    try:  # Streamlit Cloud (App settings -> Secrets), only inside a running Streamlit app
+        import streamlit as st
+        from streamlit import runtime
+
+        return (st.secrets.get(var) or None) if runtime.exists() else None
+    except Exception:  # streamlit missing or no secrets file
+        return None

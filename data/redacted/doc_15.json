@@ -1,0 +1,84 @@
+{
+  "doc_id": "doc_15",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "PROGRESS NOTES - <CLINIC>\nPatient: <PERSON> | DOB <DATE_OF_BIRTH> | <MRN> | Ph <PHONE_NUMBER>\nPolicy ref <POLICY_NUMBER>. Provider: Dr <PERSON>.\nVisit: 2024-06-08 (routine review)\nS: Feels well. No new complaints.\nO: Ht 159 cm, Wt 52 kg, BMI 20.6.\nA: acid reflux.\nP: Continue pantoprazole 20 mg qd\nVisit: 2025-10-10 (insurance medical review)\nS: Social: Current smoker, 5 cigarettes/day. Reports good exercise tolerance.\nO: BP 157/74; HR 72; Ht 179 cm, Wt 77 kg, BMI 24.0.\nAssessment:\n1. GERD, diagnosed 2019\nPMH: DVT 2002, completed 6 months anticoagulation.\nNo history of cancer, hepatitis or seizures.\nCONFIDENTIAL - DOC_15 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Pitts Health Centre",
+          "start": 17,
+          "end": 36,
+          "score": 0.8
+        },
+        {
+          "entity": "PERSON",
+          "text": "Conor Morris-Khan",
+          "start": 46,
+          "end": 63,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "1992-06-24",
+          "start": 70,
+          "end": 80,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 92792071",
+          "start": 83,
+          "end": 95,
+          "score": 0.9
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "02074960636",
+          "start": 101,
+          "end": 112,
+          "score": 1.0
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-978733-D",
+          "start": 124,
+          "end": 136,
+          "score": 0.9
+        },
+        {
+          "entity": "PERSON",
+          "text": "Elliott Thornton",
+          "start": 151,
+          "end": 167,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "Current meds: omeprazole 20 mg once daily; Pantoprazole 40 mg qd.\nNote: pantoprazole dose adjusted since last visit; list above is current.\nP: Continue current regimen. Annual review.\nFHx: Mother: stroke at 70; Mother: breast cancer, diagnosed at 62.\nElectronically signed by <PERSON>. Signed on 2025-10-27.\nCONFIDENTIAL - DOC_15 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Dr Elliott Thornton",
+          "start": 276,
+          "end": 295,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "LABORATORY RESULTS\nCollected 2025-10-07. Fasting sample.\nTest Result Reference range\nHbA1c 5.4 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_15 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    }
+  ]
+}

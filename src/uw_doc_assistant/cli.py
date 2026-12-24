@@ -137,5 +137,34 @@ def evaluate(run_missing: bool = False, judge: bool = False) -> None:
         typer.echo(f"changed: {ch}")
 
 
+@app.command()
+def run(pdf: str = "", prompt: str = "", no_summary: bool = False) -> None:
+    """Full pipeline on one PDF (prints JSON), or on the whole corpus if no PDF is given.
+
+    One PDF: ingest/OCR -> redact -> extract -> rules -> summary (calls the LLM).
+    Corpus: ingest, redact, extract with the configured prompt, summarize.
+    """
+    import json
+    from pathlib import Path
+
+    from uw_doc_assistant.config import ROOT
+
+    cfg = load_config()
+    if pdf:
+        from uw_doc_assistant.pipeline import process_pdf
+
+        out = process_pdf(Path(pdf), cfg, prompt or None, with_summary=not no_summary)
+        typer.echo(json.dumps(out, indent=2))
+        return
+    from uw_doc_assistant.extract.run import run_extraction
+    from uw_doc_assistant.phase5 import run_phase5
+
+    ingest()
+    redact()
+    variant = prompt or cfg["llm"]["prompt"]
+    run_extraction(cfg, ROOT, variant)
+    typer.echo(json.dumps(run_phase5(cfg, ROOT, f"{variant}_r0")["summaries"], indent=2))
+
+
 if __name__ == "__main__":
     app()

@@ -1,0 +1,198 @@
+{
+  "doc_id": "doc_10",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.001/004\nFAX COVER SHEET\nFrom: <CLINIC>\nTel: <PHONE_NUMBER>\nTo: Underwriting Department, Medical Evidence Unit\nDate sent: 12 Jun 2025\nPages: 4 (including cover)\nRe: Medical records for <PERSON>, policy <POLICY_NUMBER>\nCONFIDENTIALITY NOTICE: This facsimile contains confidential medical information intended only for the addressee.\nIf received in error, please notify the sender and destroy all copies.\nCONFIDENTIAL - DOC_10 Page 1 of 4",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 4,
+          "end": 17,
+          "score": 1.0
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Jackson Family Clinic",
+          "start": 62,
+          "end": 83,
+          "score": 0.8
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 89,
+          "end": 102,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Naomi Armstrong",
+          "start": 228,
+          "end": 243,
+          "score": 0.85
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-231552-G",
+          "start": 252,
+          "end": 264,
+          "score": 0.9
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.002/004\n<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 12 Jun 2025\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 08 Feb 2024 and last reviewed them in\nclinic on 03 Jun 2025.\nHer active problems are: OA (since 2019); migraine without aura (since 2019).\nIn the past she has had pneumonia in 2001. These are no longer active.\nShe has no history of kidney disease, cancer or stroke.\nCONFIDENTIAL - DOC_10 Page 2 of 4",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 4,
+          "end": 17,
+          "score": 1.0
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Jackson Family Clinic",
+          "start": 40,
+          "end": 61,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Flat 9, Graeme Ports, Frostborough, L1 9EY",
+          "start": 62,
+          "end": 104,
+          "score": 0.7
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "L1 9EY",
+          "start": 98,
+          "end": 104,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 111,
+          "end": 124,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Naomi Armstrong",
+          "start": 147,
+          "end": 162,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "25 Nov 1970",
+          "start": 168,
+          "end": 179,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 12894473",
+          "start": 181,
+          "end": 193,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-231552-G",
+          "start": 202,
+          "end": 214,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Flat 72, Elliot Light, Phillipmouth, HR6 6LD",
+          "start": 224,
+          "end": 268,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Elliot Light",
+          "start": 233,
+          "end": 245,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Phillipmouth",
+          "start": 247,
+          "end": 259,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "HR6 6LD",
+          "start": 261,
+          "end": 268,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "5802531003",
+          "start": 274,
+          "end": 284,
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.003/004\nHer current medications are: naproxen 500mg BID, Sumatriptan 50 mg PRN.\nI intend to change sumatriptan to 100 mg if control remains suboptimal at the next appointment.\nOn examination her blood pressure was 121/73 mmHg, pulse 74 regular.\nHt 172 cm, Wt 108 kg (BMI 36.5).\nSocial history: Non-smoker, never used tobacco. Alcohol: social, 2 drinks/week.\nFamily history: Mother: breast cancer, diagnosed at 62.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_10 Page 3 of 4",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 4,
+          "end": 17,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Shane Jones",
+          "start": 637,
+          "end": 648,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Practitioner",
+          "start": 658,
+          "end": 670,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.004/004\nLABORATORY RESULTS\nCollected 31 May 2025. Fasting sample.\nTest Result Reference range\nHbA1c 5.4 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_10 Page 4 of 4",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "020 7946 0374",
+          "start": 4,
+          "end": 17,
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}

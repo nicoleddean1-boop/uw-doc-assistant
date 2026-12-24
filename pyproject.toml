@@ -21,6 +21,7 @@ dependencies = [
     "pyyaml>=6.0.5",
     "rapidfuzz>=4.0.1",
     "reportlab>=5.2.0",
+    "streamlit>=1.69.0",
     "typer>=0.29.5",
 ]
 

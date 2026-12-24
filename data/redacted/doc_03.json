@@ -1,0 +1,141 @@
+{
+  "doc_id": "doc_03",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "FAX <PHONE_NUMBER> 28 Feb 2026 P.001/003\nFAX COVER SHEET\nFrom: <CLINIC>\nTel: <PHONE_NUMBER>\nTo: Underwriting Department, Medical Evidence Unit\nDate sent: 28 Feb 2026\nPages: 3 (including cover)\nRe: Medical records for <PERSON>, policy <POLICY_NUMBER>\nCONFIDENTIALITY NOTICE: This facsimile contains confidential medical information intended only for the\naddressee. If received in error, please notify the sender and destroy all copies.\nCONFIDENTIAL - DOC_03 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0114) 4960509",
+          "start": 4,
+          "end": 18,
+          "score": 1.0
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Fox Medical Practice",
+          "start": 63,
+          "end": 83,
+          "score": 0.8
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0114) 4960509",
+          "start": 89,
+          "end": 103,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Shaun Jones-Griffiths",
+          "start": 229,
+          "end": 250,
+          "score": 0.85
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-657557-D",
+          "start": 259,
+          "end": 271,
+          "score": 0.9
+        },
+        {
+          "entity": "LOCATION",
+          "text": "POL-657557",
+          "start": 259,
+          "end": 269,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "FAX <PHONE_NUMBER> 28 Feb 2026 P.002/003\nPROGRESS NOTES - <CLINIC>\nPatient: <PERSON> | DOB <DATE_OF_BIRTH> | <MRN> | Ph <PHONE_NUMBER>\nPolicy ref <POLICY_NUMBER>. Provider: Dr <PERSON>.\nVisit: 04 May 2025 (routine review)\nS: Feels well. No new complaints.\nO: BP 133/90.\nA: obstructive sleep apnoea, high cholesterol, Migraine.\nP: Continue rosuvastatin 20 mg qd\nVisit: 20 Feb 2026 (insurance medical review)\nS: Social: Current smoker, 5 cigarettes/day. Reports good exercise tolerance.\nO: BP 116/85; HR 72; Ht 5'11\" (71 in), Wt 201 lb, BMI 28.0.\nAssessment:\n1. obstructive sleep apnoea, diagnosed 2017\n2. Hyperlipidaemia, diagnosed 2022\n3. migraine without aura (since 2019)\nNo history of kidney disease, diabetes or seizures.\nCONFIDENTIAL - DOC_03 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0114) 4960509",
+          "start": 4,
+          "end": 18,
+          "score": 1.0
+        },
+        {
+          "entity": "CLINIC",
+          "text": "Fox Medical Practice",
+          "start": 58,
+          "end": 78,
+          "score": 0.8
+        },
+        {
+          "entity": "PERSON",
+          "text": "Shaun Jones-Griffiths",
+          "start": 88,
+          "end": 109,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "11 Dec 1963",
+          "start": 116,
+          "end": 127,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 18544814",
+          "start": 130,
+          "end": 142,
+          "score": 0.9
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+44191 496 0346",
+          "start": 148,
+          "end": 163,
+          "score": 1.0
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-657557-D",
+          "start": 175,
+          "end": 187,
+          "score": 0.9
+        },
+        {
+          "entity": "PERSON",
+          "text": "Samuel Martinez",
+          "start": 202,
+          "end": 217,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "FAX <PHONE_NUMBER> 28 Feb 2026 P.003/003\nCurrent meds: Rosuvastatin 10 mg daily; Sumatriptan 50 mg as needed.\nNote: rosuvastatin dose adjusted since last visit; list above is current.\nP: Continue current regimen. Annual review.\nFHx: Brother: type 1 diabetes.\nElectronically signed by Dr <PERSON>. Signed on 28 Feb 2026.\nCONFIDENTIAL - DOC_03 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(0114) 4960509",
+          "start": 4,
+          "end": 18,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Samuel Martinez",
+          "start": 287,
+          "end": 302,
+          "score": 0.85
+        }
+      ]
+    }
+  ]
+}

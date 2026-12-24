@@ -1,0 +1,126 @@
+{
+  "doc_id": "doc_06",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 09/02/2025\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 05/19/2024 and last reviewed them in\nclinic on 08/28/2025.\nHer active problems are: obstructive sleep apnoea (since 2010); DM2, diagnosed 2020; underactive thyroid (since 2022);\nhigh blood pressure, diagnosed 2010.\nIn the past she has had DVT 2008, completed 6 months anticoagulation; community-acquired pneumonia 2012, resolved.\nThese are no longer active.\nShe has no history of hepatitis, COPD or seizures.\nCONFIDENTIAL - DOC_06 Page 1 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Deleon Family Clinic",
+          "start": 0,
+          "end": 20,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Unit 2322 Box 6025, DPO AA 88307",
+          "start": 21,
+          "end": 53,
+          "score": 0.8
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "AA 88307",
+          "start": 45,
+          "end": 53,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+44131 4960331",
+          "start": 60,
+          "end": 74,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Jean Butler",
+          "start": 96,
+          "end": 107,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "12/10/1967",
+          "start": 113,
+          "end": 123,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 53854531",
+          "start": 125,
+          "end": 137,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-980993-D",
+          "start": 146,
+          "end": 158,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "740 Cynthia Village Suite 005, Lake Tina, GA 97655",
+          "start": 168,
+          "end": 218,
+          "score": 0.7
+        },
+        {
+          "entity": "PERSON",
+          "text": "Lake Tina",
+          "start": 199,
+          "end": 208,
+          "score": 0.85
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "GA 97655",
+          "start": 210,
+          "end": 218,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "+1-768-401-1280",
+          "start": 224,
+          "end": 239,
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "Her current medications are: metformin 500 mg BID, levothyroxine 50 mcg once daily, lisinopril 20 mg once daily.\nOn examination her blood pressure was 151/85 mmHg, pulse 74 regular.\nHt 192 cm, Wt 122 kg (BMI 33.1).\nSocial history: Non-smoker, never used tobacco. Drinks wine occasionally.\nFamily history: Sister: multiple sclerosis.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_06 Page 2 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "David Diaz",
+          "start": 524,
+          "end": 534,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Practitioner",
+          "start": 544,
+          "end": 556,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "LABORATORY RESULTS\nCollected 08/25/2025. Fasting sample.\nTest Result Reference range\nHbA1c 7.6 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 3.1 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_06 Page 3 of 3",
+      "method": "text",
+      "ocr_confidence": null,
+      "spans": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "doc_id": "doc_02",
+  "pages": [
+    {
+      "page_no": 1,
+      "text": "<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 2025-12-10\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 2025-04-08 and last reviewed them in\nclinic on 2025-12-04.\nHis active problems are: migraine without aura (since 2019); OSA (since 2017).\nIn the past he has had fractured left wrist 2016; pneumonia in 2020. These are no longer active.\nHe has no history of seizures, kidney disease or cancer.\nCONFIDENTIAL - DOC_02 Page 1 of 3",
+      "method": "ocr",
+      "ocr_confidence": 94.7,
+      "spans": [
+        {
+          "entity": "CLINIC",
+          "text": "Smith Health Centre",
+          "start": 0,
+          "end": 19,
+          "score": 0.8
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "Unit 2814 Box 8932, DPO AA 21675",
+          "start": 20,
+          "end": 52,
+          "score": 0.8
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "AA 21675",
+          "start": 44,
+          "end": 52,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "(897)484-8018x4514",
+          "start": 59,
+          "end": 77,
+          "score": 1.0
+        },
+        {
+          "entity": "PERSON",
+          "text": "Glen Hawkins",
+          "start": 99,
+          "end": 111,
+          "score": 0.85
+        },
+        {
+          "entity": "DATE_OF_BIRTH",
+          "text": "1994-12-28",
+          "start": 117,
+          "end": 127,
+          "score": 0.9
+        },
+        {
+          "entity": "MRN",
+          "text": "MRN 12468613",
+          "start": 129,
+          "end": 141,
+          "score": 0.9
+        },
+        {
+          "entity": "POLICY_NUMBER",
+          "text": "POL-433383-B",
+          "start": 150,
+          "end": 162,
+          "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "7242 Julie Plain Suite 969, Coxberg, NY 65187",
+          "start": 172,
+          "end": 217,
+          "score": 0.7
+        },
+        {
+          "entity": "POSTCODE",
+          "text": "NY 65187",
+          "start": 209,
+          "end": 217,
+          "score": 0.6
+        },
+        {
+          "entity": "PHONE_NUMBER",
+          "text": "0306 9990012",
+          "start": 223,
+          "end": 235,
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "text": "His current medications are: Sumatriptan 50 mg PRN.\nOn examination his blood pressure was initially 174/100 but settled to 150/89 on repeat after five minutes of rest.\nHt 156 cm, Wt 89 kg (BMI 36.6).\nFor comparison, BMI 34.0 was recorded at referral on 2025-04-08.\nSocial history: Never smoker. Drinks wine occasionally.\nFamily history: Mother: breast cancer, diagnosed at 62.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_02 Page 2 of 3",
+      "method": "ocr",
+      "ocr_confidence": 95.0,
+      "spans": [
+        {
+          "entity": "PERSON",
+          "text": "Gail Carlson",
+          "start": 568,
+          "end": 580,
+          "score": 0.85
+        },
+        {
+          "entity": "PERSON",
+          "text": "Practitioner",
+          "start": 590,
+          "end": 602,
+          "score": 0.85
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "text": "LABORATORY RESULTS\nCollected 2025-12-01. Fasting sample. _\nTest Result . Reference range\nHbAIc | 5.4 % . <5.7%\nTotal cholesterol | 4.6 mmol/L < 5.0 mmoVL\nLDL cholesterol 2.4 mmoVL | < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L | 7-56 U/L\nTSH | 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_02 Page 3 of 3",
+      "method": "ocr",
+      "ocr_confidence": 82.7,
+      "spans": []
+    }
+  ]
+}
