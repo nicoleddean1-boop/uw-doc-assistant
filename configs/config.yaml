@@ -30,14 +30,17 @@ redaction:
   holdout_seed: 2026
 
 llm:
-  provider: anthropic        # anthropic | openai (key read from .env, never from this file)
-  model: claude-opus-5-6     # default Claude model; Opus 5.6 needs 30-day data retention
+  provider: openai           # anthropic | openai (key read from .env / secrets, never this file)
+  model: gpt-4.1-mini        # accepts temperature 0 + structured outputs; Claude: claude-opus-5-6
   base_url: https://api.anthropic.com   # explicit, so a stray ANTHROPIC_BASE_URL is ignored
   effort: medium             # Claude thinking depth (low|medium|high); Opus 5.6 default is medium
   temperature: 0             # sent to OpenAI; current Claude models reject sampling params
   max_tokens: 16000
   refusal_fallback: true     # Anthropic server-side fallback if the model declines
-  pricing_usd_per_mtok:      # list prices, for cost per document
+  pricing_usd_per_mtok:      # list prices, for cost per document (OpenAI figures as known in 2025:
+                             # check https://openai.com/api/pricing and your usage page)
+    gpt-4.1-mini: {input: 0.40, output: 1.60}
+    gpt-4.1: {input: 2.00, output: 8.00}
     claude-opus-5-6: {input: 4.00, output: 20.00}
     claude-sonnet-5-6: {input: 2.00, output: 10.00}
     claude-haiku-5-5: {input: 0.10, output: 0.50}

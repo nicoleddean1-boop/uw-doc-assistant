@@ -19,6 +19,12 @@ FIXTURE = json.loads((Path(__file__).parent / "fixtures" / "recorded_extraction.
 ANSWER = {k: v for k, v in FIXTURE.items() if not k.startswith("_")}
 
 
+def claude_cfg():
+    cfg = load_config()
+    cfg["llm"].update(provider="anthropic", model="claude-opus-5-6", effort="medium")
+    return cfg
+
+
 def fake_anthropic(answer: dict, stop_reason: str = "end_turn", sink: list | None = None):
     def handler(request: httpx2.Request) -> httpx2.Response:
         if sink is not None:
@@ -89,7 +95,7 @@ def test_prompts_and_page_markers():
 
 def test_anthropic_request_shape_and_parse(tmp_path, doc):
     sink = []
-    llm = StructuredLLM(load_config(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, sink=sink))
+    llm = StructuredLLM(claude_cfg(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, sink=sink))
     extraction, log = extract_document(llm, doc, "zero_shot")
     body = sink[0]["body"]
     assert sink[0]["url"].startswith("https://api.anthropic.com/v1/messages")
@@ -105,7 +111,7 @@ def test_anthropic_request_shape_and_parse(tmp_path, doc):
 
 def test_cache_prevents_second_call(tmp_path, doc):
     sink = []
-    llm = StructuredLLM(load_config(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, sink=sink))
+    llm = StructuredLLM(claude_cfg(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, sink=sink))
     extract_document(llm, doc, "zero_shot")
     _, log = extract_document(llm, doc, "zero_shot")
     assert len(sink) == 1 and log["cached"] is True
@@ -115,7 +121,7 @@ def test_cache_prevents_second_call(tmp_path, doc):
 
 @pytest.mark.parametrize("stop", ["refusal", "max_tokens", "schema_enforcement_failed"])
 def test_unusable_stop_reasons_give_no_extraction_and_are_not_cached(tmp_path, doc, stop):
-    llm = StructuredLLM(load_config(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, stop))
+    llm = StructuredLLM(claude_cfg(), cache_dir=tmp_path, client=fake_anthropic(ANSWER, stop))
     extraction, log = extract_document(llm, doc, "zero_shot")
     assert extraction is None and log["error"] == f"stop_reason={stop}"
     assert not list(tmp_path.glob("*.json"))
@@ -150,4 +156,4 @@ def test_invalid_pages_counts_out_of_range():
 def test_missing_key_is_a_clear_error(tmp_path, monkeypatch, doc):
     monkeypatch.setattr("uw_doc_assistant.extract.llm.get_api_key", lambda p: None)
     with pytest.raises(RuntimeError, match="No API key"):
-        extract_document(StructuredLLM(load_config(), tmp_path), doc, "zero_shot")
+        extract_document(StructuredLLM(claude_cfg(), tmp_path), doc, "zero_shot")
