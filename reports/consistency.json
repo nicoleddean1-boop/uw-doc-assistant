@@ -1,0 +1,40 @@
+{
+  "runs": 3,
+  "docs": 15,
+  "doc_identical": 14,
+  "field_pairs": 105,
+  "field_identical": 104,
+  "field_change_rate": 0.00952380952380949,
+  "changed": [
+    {
+      "doc_id": "doc_07",
+      "field": "diagnoses",
+      "values": [
+        [
+          "('atrial fibrillation', 'current')",
+          "('generalized anxiety disorder', 'current')",
+          "('pneumonia', 'past')",
+          "('type 2 diabetes mellitus', 'current')"
+        ],
+        [
+          "('atrial fibrillation', 'current')",
+          "('atrial fibrillation', 'current')",
+          "('generalized anxiety disorder', 'current')",
+          "('pneumonia', 'past')",
+          "('type 2 diabetes mellitus', 'current')"
+        ],
+        [
+          "('atrial fibrillation', 'current')",
+          "('generalized anxiety disorder', 'current')",
+          "('type 2 diabetes mellitus', 'current')"
+        ]
+      ]
+    }
+  ],
+  "prompt": "chain_of_thought",
+  "f1_per_run": [
+    0.9883,
+    0.9854,
+    0.9853
+  ]
+}

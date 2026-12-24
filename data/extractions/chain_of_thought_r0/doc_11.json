@@ -1,0 +1,134 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "Hypertension",
+        "source_page": 1,
+        "name": "hypertension",
+        "status": "current"
+      },
+      {
+        "evidence": "generalised anxiety disorder",
+        "source_page": 1,
+        "name": "generalised anxiety disorder",
+        "status": "current"
+      },
+      {
+        "evidence": "GORD",
+        "source_page": 1,
+        "name": "gastro-oesophageal reflux disease",
+        "status": "current"
+      },
+      {
+        "evidence": "coronary artery disease",
+        "source_page": 1,
+        "name": "coronary artery disease",
+        "status": "current"
+      },
+      {
+        "evidence": "distal radius fracture (2004)",
+        "source_page": 2,
+        "name": "distal radius fracture",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Losartan 50mg qd",
+        "source_page": 3,
+        "name": "losartan",
+        "dose": "50 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Lisinopril 10mg once daily",
+        "source_page": 3,
+        "name": "lisinopril",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Buspirone 10 mg BID",
+        "source_page": 3,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Pantoprazole 40 mg once daily",
+        "source_page": 3,
+        "name": "pantoprazole",
+        "dose": "40 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Omeprazole 20mg once daily",
+        "source_page": 3,
+        "name": "omeprazole",
+        "dose": "20 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Clopidogrel 75 mg qd",
+        "source_page": 3,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Aspirin 81 mg once daily",
+        "source_page": 3,
+        "name": "aspirin",
+        "dose": "81 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 24.1",
+      "source_page": 2,
+      "value": 24.1
+    },
+    "smoker_status": {
+      "evidence": "Never smoker",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "BP 156/91",
+      "source_page": 2,
+      "systolic": 156,
+      "diastolic": 91
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Visit: 05/20/2025",
+        "source_page": 2,
+        "value": "2025-05-20"
+      },
+      "report_date": {
+        "evidence": "Signed on 05/30/2025",
+        "source_page": 3,
+        "value": "2025-05-30"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_11",
+    "prompt": "chain_of_thought",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2096,
+    "output_tokens": 821,
+    "latency_s": 9.13,
+    "cost_usd": 0.002152,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 182/96 on 03/16/2024 (no repeat reading after rest), 156/91 on 05/20/2025 (most recent visit). Use 156/91 as most recent and after rest is implied. BMI: only one BMI stated, 24.1 on 05/20/2025, use this as most recent. Medications: lisinopril 20 mg qd on 03/16/2024, but on 05/20/2025 current meds list lisinopril 10 mg once daily (dose adjusted since last visit), so use 10 mg qd. Other meds current on 05/20/2025: losartan 50 mg qd, buspirone 10 mg bid, pantoprazole 40 mg qd, omeprazole 20 mg qd, clopidogrel 75 mg qd, aspirin 81 mg qd. Smoking: \"Never smoker\" on 05/20/2025, so never. Diagnoses current: hypertension (high blood pressure since 2021), generalised anxiety disorder (diagnosed 2014), GERD (since 2024), coronary artery disease (diagnosed 2019). Past: distal radius fracture 2004. Negated conditions: no diabetes, cancer, kidney disease (exclude). Family history excluded. Dates: exam_date 2025-05-20 (most recent visit), report_date 2025-05-30 (signed date)."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "generalised anxiety disorder",
+        "source_page": 1,
+        "name": "generalized anxiety disorder",
+        "status": "current"
+      },
+      {
+        "evidence": "AF",
+        "source_page": 1,
+        "name": "atrial fibrillation",
+        "status": "current"
+      },
+      {
+        "evidence": "T2DM",
+        "source_page": 1,
+        "name": "type 2 diabetes mellitus",
+        "status": "current"
+      },
+      {
+        "evidence": "pneumonia in 2006",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Buspirone 10 mg bid",
+        "source_page": 3,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Apixaban 5mg BID",
+        "source_page": 3,
+        "name": "apixaban",
+        "dose": "5 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Metoprolol 25mg twice daily",
+        "source_page": 3,
+        "name": "metoprolol",
+        "dose": "25 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Empagliflozin 10 mg OD",
+        "source_page": 3,
+        "name": "empagliflozin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": null,
+    "smoker_status": {
+      "evidence": "Tobacco: yes, 1 ppd x 14 yrs",
+      "source_page": 2,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "BP 118/96",
+      "source_page": 2,
+      "systolic": 118,
+      "diastolic": 96
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Visit: February 20, 2025 (insurance medical review)",
+        "source_page": 2,
+        "value": "2025-02-20"
+      },
+      "report_date": {
+        "evidence": "Signed on February 28, 2025.",
+        "source_page": 3,
+        "value": "2025-02-28"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_07",
+    "prompt": "chain_of_thought",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1871,
+    "output_tokens": 624,
+    "latency_s": 7.29,
+    "cost_usd": 0.001747,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: June 5, 2024: 133/108; February 20, 2025: 118/96 (most recent). Use 118/96 as blood pressure. BMI: no BMI mentioned. Medications: empagliflozin 20 mg qd on June 5, 2024; empagliflozin 10 mg OD (once daily) on February 28, 2025 (current). Buspirone 10 mg bid, Apixaban 5 mg BID, Metoprolol 25 mg twice daily all current as of February 28, 2025. Smoking: \"Tobacco: yes, 1 ppd x 14 yrs\" on February 20, 2025 indicates current smoker. Diagnoses: generalized anxiety disorder (GAD) current, atrial fibrillation (AFib) current, type 2 diabetes mellitus (T2DM) current. Pneumonia in 2006 is past. No negated conditions or family history to include. Dates: exam_date is February 20, 2025 (most recent visit), report_date is February 28, 2025 (signed date)."
+  }
+}
