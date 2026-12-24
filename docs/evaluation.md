@@ -58,7 +58,7 @@ Every remaining chain-of-thought error is on the scanned doc_01: OCR turned `100
 - **14 of 15 documents identical** across all 3 runs; **1 of 105** document-field pairs changed
   (doc_07 diagnoses: run 2 listed atrial fibrillation twice, run 3 missed a past pneumonia).
 - F1 per run: 0.988, 0.985, 0.985. **Temperature 0 does not make the output deterministic**
-  (server-side batching and floating-point effects); it reduces variation but does not remove it.
+  (usually attributed to server-side batching and floating-point effects); it reduces variation but does not remove it.
 
 ## Per field (chain-of-thought)
 ![F1 per field](../reports/figures/f1_by_field.png)

@@ -10,4 +10,4 @@
 | 5 | Summary and rules | done |
 | 6 | Evaluation harness | done (best: chain-of-thought F1 0.988; ~$0.17) |
 | 7 | Engineering (CLI, Streamlit, Docker, CI) | done (Dockerfile untested here: network) |
-| 8 | Presentation (README, system card, Q&A, PDFs) | not started |
+| 8 | Presentation (README, system card, Q&A, PDFs) | done |
