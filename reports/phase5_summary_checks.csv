@@ -1,0 +1,16 @@
+doc_id,summary_version,model_served,error,input_tokens,output_tokens,latency_s,cost_usd,cached,n_bullets,bullets_ok,invalid_or_missing_citations,numbers_checked,numbers_unsupported,problems
+doc_01,v1,gpt-4.1-mini-2025-04-14,,968,286,4.54,0.000845,False,5,True,0,20,0,
+doc_02,v1,gpt-4.1-mini-2025-04-14,,835,227,3.09,0.000697,False,5,True,0,16,0,
+doc_03,v1,gpt-4.1-mini-2025-04-14,,828,238,4.35,0.000712,False,5,True,0,19,1,"'4' not on cited page(s) [2, 3]: Blood pressure readings show some variation: 133/90 on 4 May 2025 and 116/85 on 20 Feb 2026; rosuvastatin dose was adjusted downward between visits; no kidney disease, diabetes, or seizures reported."
+doc_04,v1,gpt-4.1-mini-2025-04-14,,764,247,3.24,0.000701,False,5,True,0,16,0,
+doc_05,v1,gpt-4.1-mini-2025-04-14,,721,234,3.08,0.000663,False,5,True,0,14,0,
+doc_06,v1,gpt-4.1-mini-2025-04-14,,847,285,3.45,0.000795,False,5,True,0,26,0,
+doc_07,v1,gpt-4.1-mini-2025-04-14,,688,241,3.05,0.000661,False,5,True,0,16,0,
+doc_08,v1,gpt-4.1-mini-2025-04-14,,687,176,2.52,0.000556,False,5,True,0,11,0,
+doc_09,v1,gpt-4.1-mini-2025-04-14,,771,260,3.52,0.000724,False,5,True,0,22,0,
+doc_10,v1,gpt-4.1-mini-2025-04-14,,1010,254,3.04,0.00081,False,5,True,0,21,0,
+doc_11,v1,gpt-4.1-mini-2025-04-14,,913,282,3.49,0.000816,False,5,True,0,25,0,
+doc_12,v1,gpt-4.1-mini-2025-04-14,,801,166,2.21,0.000586,False,5,True,0,7,0,
+doc_13,v1,gpt-4.1-mini-2025-04-14,,694,177,3.01,0.000561,False,5,True,0,10,0,
+doc_14,v1,gpt-4.1-mini-2025-04-14,,840,277,3.42,0.000779,False,5,True,0,25,0,
+doc_15,v1,gpt-4.1-mini-2025-04-14,,812,219,3.08,0.000675,False,5,True,0,18,0,

@@ -9,6 +9,7 @@ paths:
   processed_dir: data/processed  # per-page text after ingest (git-ignored)
   redacted_dir: data/redacted    # text after PII removal: the only text an LLM may see
   extractions_dir: data/extractions  # LLM outputs per prompt variant (git-ignored)
+  summaries_dir: data/summaries      # five-bullet summaries + risk flags per doc
   cache_dir: .cache/llm      # cached LLM responses, to keep spend small
 
 data:

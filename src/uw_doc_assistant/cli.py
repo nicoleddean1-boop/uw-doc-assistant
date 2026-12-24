@@ -108,5 +108,16 @@ def extract(prompt: str = "zero_shot", docs: str = "", repeat: int = 0) -> None:
     typer.echo(f"New spend this run: ${cost:.4f}")
 
 
+@app.command()
+def summarize() -> None:
+    """Risk flags (rules, no LLM) and five-bullet cited summaries (LLM) for every document."""
+    import json
+
+    from uw_doc_assistant.config import ROOT
+    from uw_doc_assistant.phase5 import run_phase5
+
+    typer.echo(json.dumps(run_phase5(load_config(), ROOT), indent=2))
+
+
 if __name__ == "__main__":
     app()

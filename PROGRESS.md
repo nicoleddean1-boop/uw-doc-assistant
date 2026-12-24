@@ -7,7 +7,7 @@
 | 2 | Ingest and OCR | done |
 | 3 | PII redaction | done |
 | 4 | Extraction | done (gpt-4.1-mini, 15 docs, $0.02) |
-| 5 | Summary and rules | not started |
+| 5 | Summary and rules | done |
 | 6 | Evaluation harness | not started |
 | 7 | Engineering (CLI, Streamlit, Docker, CI) | not started |
 | 8 | Presentation (README, system card, Q&A, PDFs) | not started |

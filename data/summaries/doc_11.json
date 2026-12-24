@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has hypertension, generalised anxiety disorder, GERD, and coronary artery disease; lisinopril dose was reduced from 20 mg to 10 mg daily.",
+        "source_pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Past medical history includes a distal radius fracture in 2004; no history of diabetes, cancer, or kidney disease.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Current medications are losartan 50 mg once daily, lisinopril 10 mg once daily, buspirone 10 mg twice daily, pantoprazole 40 mg once daily, omeprazole 20 mg once daily, clopidogrel 75 mg once daily, and aspirin 81 mg once daily.",
+        "source_pages": [
+          3
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading after rest on 05/20/2025 was 156/91 mmHg; height 190 cm, weight 87 kg, BMI 24.1.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a never smoker; no conflicting readings noted; laboratory results from 05/17/2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL 2.4 mmol/L, eGFR 88, ALT 24, and TSH 1.8 within normal ranges.",
+        "source_pages": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 156/91 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 25,
+    "numbers_unsupported": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_11",
+    "summary_version": "v1",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 913,
+    "output_tokens": 282,
+    "latency_s": 3.49,
+    "cost_usd": 0.000816,
+    "cached": false
+  }
+}
