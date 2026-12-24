@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has obstructive sleep apnoea (since 2010), type 2 diabetes mellitus diagnosed in 2020, underactive thyroid since 2022, and high blood pressure diagnosed in 2010, all reasonably controlled with no pending investigations or referrals.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Past medical history includes deep vein thrombosis in 2008 treated with 6 months anticoagulation and community-acquired pneumonia in 2012, both resolved and no longer active.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Current medications are metformin 500 mg twice daily, levothyroxine 50 mcg once daily, and lisinopril 20 mg once daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading after rest was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Non-smoker, never used tobacco; latest lab results from 08/25/2025 show HbA1c 7.6%, total cholesterol 4.6 mmol/L, LDL 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 3.1 mIU/L with no critical values noted.",
+        "source_pages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 151/85 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "rule_id": "DIABETES_WITH_OBESITY",
+      "severity": "medium",
+      "message": "Type 2 diabetes with BMI 33.1 (\u2265 30.0).",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 26,
+    "numbers_unsupported": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_06",
+    "summary_version": "v1",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 847,
+    "output_tokens": 285,
+    "latency_s": 3.45,
+    "cost_usd": 0.000795,
+    "cached": false
+  }
+}

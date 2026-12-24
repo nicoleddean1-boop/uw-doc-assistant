@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has current conditions of generalized anxiety disorder (diagnosed 2023), acid reflux (since 2022), and hypothyroidism (diagnosed 2008), with no history of surgery, hospital stay, stroke, hepatitis, or kidney disease.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Current medications include Buspirone 10 mg twice daily (doctor plans to increase to 20 mg), Pantoprazole 40 mg daily, and Levothyroxine 75 mcg once daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure after 5 minutes seated rest is 125/87 mmHg; initial reading was 149/94 mmHg; BMI is 36.5 based on height 6'0\" and weight 269 lb, with applicant reporting prior insurer recorded BMI 40.6.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Applicant is a former smoker who quit in 2017.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Underwriter should note the planned increase in Buspirone dosage and the discrepancy between initial and rested blood pressure readings; no information on recent lab results or other vital signs is provided.",
+        "source_pages": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "BMI_OVER_35",
+      "severity": "high",
+      "message": "BMI 36.5 is above 35.0.",
+      "pages": [
+        1
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 16,
+    "numbers_unsupported": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_04",
+    "summary_version": "v1",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 764,
+    "output_tokens": 247,
+    "latency_s": 3.24,
+    "cost_usd": 0.000701,
+    "cached": false
+  }
+}

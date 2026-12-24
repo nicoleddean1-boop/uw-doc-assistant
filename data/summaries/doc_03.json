@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has obstructive sleep apnoea diagnosed in 2017, hyperlipidaemia diagnosed in 2022, and migraine without aura since 2019; currently treated with rosuvastatin and sumatriptan.",
+        "source_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Current medications are rosuvastatin 10 mg daily (dose reduced since last visit) and sumatriptan 50 mg as needed.",
+        "source_pages": [
+          3
+        ]
+      },
+      {
+        "text": "Latest blood pressure after rest on 20 Feb 2026 was 116/85 mmHg; BMI at that visit was 28.0 (Ht 5'11\", Wt 201 lb).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a current smoker, smoking 5 cigarettes per day, with reported good exercise tolerance.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Blood pressure readings show some variation: 133/90 on 4 May 2025 and 116/85 on 20 Feb 2026; rosuvastatin dose was adjusted downward between visits; no kidney disease, diabetes, or seizures reported.",
+        "source_pages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 19,
+    "numbers_unsupported": 1,
+    "problems": [
+      "'4' not on cited page(s) [2, 3]: Blood pressure readings show some variation: 133/90 on 4 May 2025 and 116/85 on 20 Feb 2026; rosuvastatin dose was adjusted downward between visits; no kidney disease, diabetes, or seizures reported."
+    ]
+  },
+  "meta": {
+    "doc_id": "doc_03",
+    "summary_version": "v1",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 828,
+    "output_tokens": 238,
+    "latency_s": 4.35,
+    "cost_usd": 0.000712,
+    "cached": false
+  }
+}
