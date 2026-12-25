@@ -35,9 +35,11 @@ summary that cites pages.
   Clinical content and dates are kept because underwriting needs them.
 - **Special-category data (Art. 9):** health data needs explicit consent or a legal condition;
   redacted text is still **pseudonymised** personal data, not anonymous.
-- **Measured:** on 30 unseen synthetic documents, 98.8% of identifiers removed, 95.9% of removed
-  spans were real identifiers, 100% of clinical text kept. Known misses: some doctors' names, one
-  unusual address format.
+- **Measured:** on 30 unseen synthetic documents including 8 scans, 99.5% of identifiers removed,
+  95.3% of removed spans were real identifiers, 100% of clinical text kept. Known misses: a town
+  name (and, on an earlier text-only set, two doctors' names and a military address). A test of
+  the live app found a partial address leak on an OCR-damaged scan line; it was fixed (the whole
+  line after an "Address" label is removed) and the leak check was made stricter.
 - **Keys and logs:** API keys only in the environment, `.env` or a secret store; never in code,
   prompts, logs or git. Saved LLM outputs contain only redacted text.
 - **Provider:** the LLM provider is a processor; production use needs a data-processing agreement,
@@ -51,7 +53,7 @@ summary that cites pages.
 | Hallucination rate (ungrounded facts) | 0.0% (0 of 171) |
 | Run-to-run consistency | 14 of 15 reports identical over 3 runs |
 | Risk flags vs truth | 18 of 18 |
-| Cost / latency per report | ≈ $0.0017 / 6.9 s (+ summary ≈ $0.0007 / 3.3 s) |
+| Cost / latency per report | ≈ $0.0017 / 6.9 s (+ summary ≈ $0.0008 / 2.6 s) |
 
 ## Known failure modes
 | Failure | Example seen | Mitigation |
@@ -61,8 +63,9 @@ summary that cites pages.
 | Duplicates across visits | condition listed from both visits (few-shot) | duplicate detection in evaluation; prompt tuning |
 | Missed past condition | "PMH: pneumonia in 2006" | recall tracked per field; underwriter reads full report |
 | Run-to-run variation at temperature 0 | 1 of 15 reports changed | consistency monitoring; cache and log every output |
-| Summary adds a detail | "after rest" added to a single reading | citation check (numbers); LLM judge + spot-check |
+| Summary adds or over-claims a detail | v1: "after rest" with no such text (9 bullets), "no conflicting readings" when there were some (3); v3: labs called "within or near range" with HbA1c 7.6% | prompt v3; rule checks for "after rest", "no conflicts" and advice; citation check; LLM judge + spot-check |
 | Redaction misses a name | 2 doctors' names on unseen docs | name dictionary from the application form; review |
+| OCR damage hides an identifier | `Address 010 <PERSON> Union Apt. 333` sent to the LLM (scan) | remove the whole labelled line; word-level leak check; held-out sets with scans |
 | Prompt injection in an uploaded document | (not observed; not red-teamed) | document wrapped as data; schema-constrained output; no tools |
 
 ## Regulation

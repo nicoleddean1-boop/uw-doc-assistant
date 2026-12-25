@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has obstructive sleep apnoea diagnosed in 2017, hyperlipidaemia diagnosed in 2022, and migraine without aura since 2019; no history of kidney disease, diabetes, or seizures (source_pages:[2]).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Current medications are rosuvastatin 10 mg daily (dose adjusted since last visit) and sumatriptan 50 mg as needed (source_pages:[3]).",
+        "source_pages": [
+          3
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading on 20 Feb 2026 was 116/85, heart rate 72, height 5'11\", weight 201 lb, BMI 28.0 (source_pages:[2]).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a current smoker, smoking 5 cigarettes per day as of 20 Feb 2026 (source_pages:[2]).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Blood pressure was 133/90 on 4 May 2025 and rosuvastatin dose was 20 mg daily at that time; dose was reduced to 10 mg daily by 28 Feb 2026 (source_pages:[2,3]).",
+        "source_pages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 29,
+    "numbers_unsupported": 1,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": [
+      "'4' not on cited page(s) [2, 3]: Blood pressure was 133/90 on 4 May 2025 and rosuvastatin dose was 20 mg daily at that time; dose was reduced to 10 mg daily by 28 Feb 2026 (source_pages:[2,3])."
+    ]
+  },
+  "meta": {
+    "doc_id": "doc_03",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 932,
+    "output_tokens": 257,
+    "latency_s": 3.07,
+    "cost_usd": 0.000784,
+    "cached": false
+  }
+}

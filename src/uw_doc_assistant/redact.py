@@ -94,6 +94,14 @@ def custom_recognizers() -> list[PatternRecognizer]:
                     r"(?:, (?:DPO|FPO|APO) [A-Z]{2} \d{5})?",
                     0.8,
                 ),
+                # Everything after an "Address" label on the same line, whatever OCR did to it
+                # (added after a live test leaked "010 <PERSON> Union Apt. 333" from a scan).
+                Pattern(
+                    "after_address_label",
+                    r"(?:(?<=Address )|(?<=Address: )|(?<=Address:)|(?<=Address\t))"
+                    r"(?=\S)[^\n|]+?(?=\.\s*Tel\b|\s*\||\s*$)",
+                    0.85,
+                ),
             ],
         ),
         PatternRecognizer(

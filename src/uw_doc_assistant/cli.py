@@ -74,14 +74,15 @@ def redact() -> None:
     for f in sorted(processed.glob("doc_*.json")):
         doc = load_document(processed, f.stem)
         red = redact_document(doc, cfg["redaction"]["score_threshold"])
-        (out / f.name).write_text(red.model_dump_json(indent=2), encoding="utf-8")
+        (out / f.name).write_text(red.model_dump_json(indent=2) + "\n", encoding="utf-8")
         pairs.append((doc, red))
     reports = ROOT / p["reports_dir"]
     summary = evaluate_redaction(pairs, ROOT / p["labels_dir"], reports / "redaction.csv")
     (reports / "redaction_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     from uw_doc_assistant.redaction_eval import holdout_check
 
-    hold = holdout_check(cfg, seed=cfg["redaction"]["holdout_seed"])
+    r = cfg["redaction"]
+    hold = holdout_check(cfg, seed=r["holdout_seed"], n_scans=r.get("holdout_scans", 0))
     (reports / "redaction_holdout_summary.json").write_text(json.dumps(hold, indent=2) + "\n")
     for name, s in [("main corpus (15 docs)", summary), ("held-out (30 new docs)", hold)]:
         typer.echo(f"== {name}")

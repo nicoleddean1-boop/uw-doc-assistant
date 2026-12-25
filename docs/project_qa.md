@@ -9,7 +9,7 @@ All numbers come from code that ran in this repository (synthetic data, 15 repor
 **See [walkthrough.md](walkthrough.md).** Short version: synthetic reports with planted traps →
 OCR → Presidio redaction → schema-constrained extraction with quote and page per fact → rules for
 flags, cited summary → evaluation. Best prompt F1 0.988, 0% hallucinated facts, 14/15 reports
-stable over 3 runs, $0.20 total spend; the remaining errors come from OCR on one scan.
+stable over 3 runs, about $0.35 total spend; the remaining errors come from OCR on one scan.
 
 ### 2. Why synthetic data, and what are its limits?
 **Because real medical reports are special-category data I may not use, and because synthetic data
@@ -38,9 +38,11 @@ insurance condition. Art. 5(1)(c) requires minimisation, Art. 25 protection by d
 LLM provider is a processor (Art. 28) with transfer rules. Redacted text is still pseudonymised
 personal data, because the insurer can re-link it, so redaction lowers risk but doesn't take the
 data out of GDPR. I kept clinical dates because underwriting needs recency. Measured on 30
-unseen documents: 98.8% of identifiers removed, 95.9% precision, 100% of clinical spans kept. Two
-earlier held-out sets showed over-redaction can hurt: a BP value and an exam date were deleted
-before I fixed the rules.
+unseen documents including 8 scans: 99.5% of identifiers removed, 95.3% precision, 100% of
+clinical spans kept. Earlier held-out sets showed over-redaction can hurt (a BP value and an exam
+date were deleted before I fixed the rules), and a test of the live app showed OCR can hide an
+address: `Address 010 <PERSON> Union Apt. 333` reached the model from a scan. I fixed it by removing
+the whole labelled line, made the leak check stricter, and added scans to the held-out set.
 
 ### 5. Why a schema with evidence and page for every field?
 **So an underwriter can verify any fact in one step, and so I can test grounding automatically.**
@@ -100,9 +102,11 @@ worse.
 ### 12. What are the biases of LLM-as-judge?
 **Self-preference, leniency, verbosity and position bias, and no ground truth of its own.** I used
 a different, larger judge (`gpt-4.1`) than the summariser, strict three-level labels and an
-explanation per verdict. It rated 70/75 bullets supported; my hand check of its 5 flags found 1
-right, 1 borderline and 3 judge errors (one complained about a BP that wasn't in the bullet). So a
-judge is useful to triage, but its numbers aren't quoted without a human spot-check.
+explanation per verdict. On the first summaries it rated 70/75 supported, but 3 of its 5 flags were
+its own errors, and it missed 11 of 12 over-claims ("after rest", "no conflicting readings") that a
+simple rule check found after I tested the live app. On the final summaries: 72/75 supported, 2 of
+its 3 flags wrong. So a judge helps to triage, but I pair it with targeted rule checks and a human
+spot-check before quoting any number.
 
 ### 13. Two blood-pressure readings conflict: what should the system return?
 **The one the business rule says to trust, with the evidence for both visible.** My rule: the
@@ -145,10 +149,12 @@ for evaluation and later fine-tuning, and the decision is always theirs.
 
 ### 18. Did you use AI tools to build it, and how did you check their output?
 **Yes: I used Claude Code as a coding assistant, and I checked everything with tests and data, not
-trust.** 80 automated tests (schema, grounding, metrics, redaction, rules, app), CI on every
+trust.** 84 automated tests (schema, grounding, metrics, redaction, rules, app), CI on every
 push, and tests that never call a real LLM. Labels are verified by construction (every quote
 searched for on its page). Redaction was tested on unseen held-out sets, which caught real bugs
-(a deleted BP and a deleted date). Bugs were found in its own code by checking numbers that didn't
+(a deleted BP and a deleted date). Testing the deployed app by hand on three samples found two more
+problems the metrics had missed: a partial address leak on a scan and summaries that over-claimed;
+both are now fixed and covered by automatic checks. Bugs were found in its own code by checking numbers that didn't
 add up (a consistency check that ignored duplicates), and in the LLM judge by hand. I spot-checked
 the documents, labels and judge verdicts myself. *(Do the spot-checks in the study plan
 before the interview, so this sentence is true.)*

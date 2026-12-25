@@ -59,7 +59,7 @@
     }
   },
   "precision": {
-    "spans_redacted": 224,
+    "spans_redacted": 225,
     "not_pii": 13,
     "precision": 0.942
   },

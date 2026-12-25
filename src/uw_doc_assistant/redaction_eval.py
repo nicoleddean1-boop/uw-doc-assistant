@@ -2,8 +2,10 @@
 
 - Leak rate (1 - recall): share of PII items still present after redaction. Names are checked
   token by token; addresses component by component; phone numbers by their last 7 digits.
-  Items of 8+ characters also count as leaked on a fuzzy match (partial_ratio >= 90), which catches
-  OCR-garbled leaks such as "O10 Chandler Union Apt. 333".
+  Items of 8+ characters also count as leaked on a fuzzy match (partial_ratio >= 90).
+  Address parts are also leaked when 2+ of their distinctive tokens (house/flat numbers, street
+  words) appear together on one line: this catches partial leaks after OCR damage, e.g.
+  "010 <PERSON> Union Apt. 333" (added after the live-app test found that leak).
 - Precision: share of redacted spans that really were PII (the rest is over-redaction).
 - Clinical content kept: share of labelled fact and trap spans that were findable before
   redaction and are still findable after it. Anything lost here hurts extraction.
@@ -57,14 +59,55 @@ def pii_items(label: DocLabel) -> list[tuple[str, str]]:
     items += [("clinic_name", p.clinic_name.split()[0])]
     items += [("dob", fmt(p.dob)) for fmt in DATE_STYLES]
     for field, addr in [("address", p.address), ("clinic_address", p.clinic_address)]:
-        items += [(field, c.strip()) for c in addr.split(",") if len(c.strip()) >= 3]
+        items += [(field, "ADDR:" + c.strip()) for c in addr.split(",") if len(c.strip()) >= 3]
     for field, ph in [("phone", p.phone), ("clinic_phone", p.clinic_phone)]:
         items.append((field, "DIGITS:" + re.sub(r"\D", "", ph.split("x")[0])[-7:]))
     items += [("mrn", p.mrn.split()[-1]), ("policy_number", p.policy_number)]
     return items
 
 
+GENERIC_ADDRESS_WORDS = {
+    "apt",
+    "suite",
+    "flat",
+    "studio",
+    "unit",
+    "box",
+    "psc",
+    "uss",
+    "usns",
+    "usnv",
+    "dpo",
+    "fpo",
+    "apo",
+    "new",
+    "east",
+    "west",
+    "north",
+    "south",
+    "lake",
+    "port",
+}
+
+
+def address_tokens(part: str) -> list[str]:
+    toks = re.findall(r"[A-Za-z0-9]+", part)  # whole words: "HR6", "6LD", "333", "Union"
+    return [t for t in toks if len(t) >= 3 and t.lower() not in GENERIC_ADDRESS_WORDS]
+
+
 def is_present(item: str, text: str) -> bool:
+    if item.startswith("ADDR:"):
+        part = item[5:]
+        if is_present(part, text):
+            return True
+        toks = address_tokens(part)
+        if len(toks) < 2:
+            return False
+        for line in text.splitlines():
+            hits = sum(bool(re.search(rf"(?<!\w){re.escape(t)}(?!\w)", line)) for t in toks)
+            if hits >= 2:
+                return True
+        return False
     if item.startswith("DIGITS:"):
         digits = item[7:]
         return any(digits in re.sub(r"\D", "", line) for line in text.splitlines())
@@ -77,6 +120,7 @@ def span_is_pii(span_text: str, items: list[tuple[str, str]]) -> bool:
     s = norm(span_text)
     digits = re.sub(r"\D", "", s)
     for _, it in items:
+        it = it.removeprefix("ADDR:")
         if it.startswith("DIGITS:"):
             if len(digits) >= 7 and it[7:] in digits:
                 return True
@@ -169,10 +213,11 @@ def evaluate_redaction(pairs, labels_dir: Path, out_csv: Path) -> dict:
     return summary
 
 
-def holdout_check(cfg: dict, seed: int, n: int = 30) -> dict:
+def holdout_check(cfg: dict, seed: int, n: int = 30, n_scans: int = 0) -> dict:
     """Redaction on documents never looked at while writing the recognizers (different seed).
 
-    Text PDFs only (no scans) so it runs in seconds; returns the same summary as above.
+    `n_scans` documents are degraded scans and go through OCR (slower), because OCR damage can
+    hide identifiers from the recognizers. Returns the same summary as evaluate_redaction.
     """
     import copy
     import tempfile
@@ -182,10 +227,13 @@ def holdout_check(cfg: dict, seed: int, n: int = 30) -> dict:
     from uw_doc_assistant.synth.generate import generate
 
     c = copy.deepcopy(cfg)
-    c["seed"], c["data"]["n_documents"], c["data"]["n_scans"] = seed, n, 0
+    c["seed"], c["data"]["n_documents"], c["data"]["n_scans"] = seed, n, n_scans
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         generate(c, root=root)
-        docs = ingest_dir(root / c["paths"]["raw_dir"], root / "processed")
+        o = c["ocr"]
+        docs = ingest_dir(
+            root / c["paths"]["raw_dir"], root / "processed", o["dpi"], o["lang"], o["preprocess"]
+        )
         pairs = [(d, redact_document(d, c["redaction"]["score_threshold"])) for d in docs]
         return evaluate_redaction(pairs, root / c["paths"]["labels_dir"], root / "holdout.csv")

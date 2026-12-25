@@ -79,3 +79,20 @@ def test_small_corpus_no_leaks_no_clinical_loss(small_corpus, tmp_path):
     s = evaluate_redaction(pairs, root / "data" / "labels", tmp_path / "r.csv")
     assert s["pii_recall"]["all"]["recall"] >= 0.95
     assert s["clinical_spans_kept"]["rate"] == 1.0
+
+
+def test_ocr_damaged_address_line_is_removed():
+    # the live-app leak: OCR turned "010" into "O10" and the street pattern missed it
+    text = '“Address O10 Chandler Union Apt. 333, Taylorburgh, KY 61138\n"Phone 444909 8790178'
+    red = redact_text(text)[0]
+    for leaked in ("O10", "Union", "Apt. 333", "Taylorburgh", "61138"):
+        assert leaked not in red
+    assert redact_text("Addressed the BP with the patient. BP 138/86.")[0].endswith("138/86.")
+
+
+def test_partial_address_leak_is_detected():
+    item = "ADDR:010 Chandler Union Apt. 333"
+    assert is_present(item, "Address 010 <PERSON> Union Apt. 333, <LOCATION>")
+    assert not is_present(item, "Address <STREET_ADDRESS>\nPage 1 of 3, BP 133/90")
+    # whole-word tokens, so a UK postcode's digits alone do not count
+    assert not is_present("ADDR:HR6 6LD", "Page 6 of 6. BMI 26.6")

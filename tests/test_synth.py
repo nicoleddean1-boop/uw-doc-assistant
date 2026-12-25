@@ -47,3 +47,9 @@ def test_committed_labels_validate_and_traps_differ_from_truth():
 
 def test_norm_collapses_whitespace():
     assert norm("a\n b\t c ") == "a b c"
+
+
+def test_schedule_can_make_more_scans_than_templates():
+    sched = feature_schedule(30, 8, random.Random(2027))
+    assert sum(f["is_scan"] for f in sched) == 8
+    assert sum(f["is_scan"] for f in feature_schedule(15, 4, random.Random(42))) == 4

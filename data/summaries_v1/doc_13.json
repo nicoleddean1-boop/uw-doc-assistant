@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has generalised anxiety disorder diagnosed in 2023, currently managed and stable on treatment.",
+        "source_pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Past medical history includes Hodgkin lymphoma diagnosed in 2020, with no history of hepatitis, seizures, or stroke.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Current medication is Buspirone 10 mg twice daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading after rest on 09/19/2025 was 124/98 mmHg; BMI at that visit was 22.6 (height 187 cm, weight 79 kg).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "No smoking status is mentioned; alcohol intake is social at 2 drinks per week; conditions are stable and managed in primary care with patient compliant to follow-up.",
+        "source_pages": [
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 124/98 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "rule_id": "MISSING_KEY_DATA",
+      "severity": "info",
+      "message": "Not in the document: smoker_status. Consider requesting this evidence.",
+      "pages": []
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 10,
+    "numbers_unsupported": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_13",
+    "summary_version": "v1",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 694,
+    "output_tokens": 177,
+    "latency_s": 3.01,
+    "cost_usd": 0.000561,
+    "cached": false
+  }
+}

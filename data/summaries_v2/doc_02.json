@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has active migraine without aura since 2019 and obstructive sleep apnea (OSA) since 2017, with no pending investigations or referrals as of 2025-12-04.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Past medical history includes fractured left wrist in 2016 and pneumonia in 2020, both no longer active.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Current medication is Sumatriptan 50 mg as needed (PRN).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure was initially 174/100 mmHg, settling to 150/89 mmHg after five minutes rest; height 156 cm, weight 89 kg, BMI 36.6 (previous BMI 34.0 on 2025-04-08).",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a never smoker and drinks wine occasionally; laboratory results from 2025-12-01 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L.",
+        "source_pages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "BMI_OVER_35",
+      "severity": "high",
+      "message": "BMI 36.6 is above 35.0.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 150/89 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 29,
+    "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_02",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 939,
+    "output_tokens": 265,
+    "latency_s": 3.15,
+    "cost_usd": 0.0008,
+    "cached": false
+  }
+}

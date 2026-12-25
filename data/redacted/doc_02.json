@@ -68,7 +68,7 @@
           "text": "7242 Julie Plain Suite 969, Coxberg, NY 65187",
           "start": 172,
           "end": 217,
-          "score": 0.7
+          "score": 0.85
         },
         {
           "entity": "POSTCODE",

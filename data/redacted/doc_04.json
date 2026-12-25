@@ -3,7 +3,7 @@
   "pages": [
     {
       "page_no": 1,
-      "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, Tel <PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\n“Address O10 <PERSON> Union Apt. 333, <LOCATION>, <POSTCODE>\n\"Phone <PHONE_NUMBER>\n“ID | \" <MRN>\nPolicy  <POLICY_NUMBER>\nDate of exam: December 21, 2025\nSECTION A - MEASUREMENTS\nHt 6'0* (72 in), Wt 269 lb. BMI 36.5\nApplicant states prior insurer recorded BMI 40.6.\nReading 1 (on arrival): 149/94\nReading 2 (after 5 min seated rest): 125/87\nPulse: 81 bpm, regular.\nCONFIDENTIAL - DOC_04 Page 1 of 2",
+      "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, Tel <PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\n“Address <STREET_ADDRESS>\n\"Phone <PHONE_NUMBER>\n“ID | \" <MRN>\nPolicy  <POLICY_NUMBER>\nDate of exam: December 21, 2025\nSECTION A - MEASUREMENTS\nHt 6'0* (72 in), Wt 269 lb. BMI 36.5\nApplicant states prior insurer recorded BMI 40.6.\nReading 1 (on arrival): 149/94\nReading 2 (after 5 min seated rest): 125/87\nPulse: 81 bpm, regular.\nCONFIDENTIAL - DOC_04 Page 1 of 2",
       "method": "ocr",
       "ocr_confidence": 87.2,
       "spans": [
@@ -41,6 +41,13 @@
           "start": 127,
           "end": 138,
           "score": 0.9
+        },
+        {
+          "entity": "STREET_ADDRESS",
+          "text": "O10 Chandler Union Apt. 333, Taylorburgh, KY 61138",
+          "start": 148,
+          "end": 198,
+          "score": 0.85
         },
         {
           "entity": "PERSON",

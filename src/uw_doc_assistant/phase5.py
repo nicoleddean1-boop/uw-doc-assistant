@@ -77,6 +77,11 @@ def run_phase5(cfg: dict, root: Path, prompt_dir: str = "zero_shot_r0") -> dict:
             "invalid_citations": sum(r.get("invalid_or_missing_citations", 0) for r in check_rows),
             "numbers_checked": sum(r.get("numbers_checked", 0) for r in check_rows),
             "numbers_unsupported": sum(r.get("numbers_unsupported", 0) for r in check_rows),
+            "rest_claims_unsupported": sum(r.get("rest_claims_unsupported", 0) for r in check_rows),
+            "no_conflict_claims_wrong": sum(
+                r.get("no_conflict_claims_wrong", 0) for r in check_rows
+            ),
+            "advice_bullets": sum(r.get("advice_bullets", 0) for r in check_rows),
             "cost_usd": round(sum(r["cost_usd"] for r in check_rows), 4),
             "mean_latency_s": round(sum(r["latency_s"] for r in check_rows) / len(check_rows), 2),
         },

@@ -33,12 +33,14 @@ make your answer to Q18 true.
 ## Numbers to know by heart
 - 15 synthetic reports, 46 pages, 4 scans, 171 true facts.
 - OCR on scans: CER 26.9% → 1.7%; facts findable 69% → 98.6%.
-- Redaction on unseen docs: 98.8% of identifiers removed, 100% of clinical text kept.
+- Redaction on unseen docs (8 of 30 scanned): 99.5% of identifiers removed, 100% of clinical
+  text kept; the live test found an OCR address leak, now fixed.
 - Best prompt (chain-of-thought): F1 0.988; zero-shot 0.983; few-shot 0.971.
 - Difference vs zero-shot: +0.006, CI includes 0 → not meaningful.
 - Hallucination rate 0%; consistency 14/15 reports identical over 3 runs.
-- Flags 18/18; judge 70/75 supported, but 3 of its 5 flags were wrong.
-- Cost ≈ $0.0017 per report; whole project $0.20.
+- Flags 18/18. Summaries: over-claims 12 bullets (v1) → 0 (v3); judge 72/75 supported, but 2 of
+  its 3 flags were wrong.
+- Cost ≈ $0.0017 per report (+ $0.0008 summary); whole project about $0.35.
 
 ## The day before
 Re-read the system card's failure-modes table and this page's numbers, then do the walkthrough

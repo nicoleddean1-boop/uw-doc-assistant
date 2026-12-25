@@ -2,19 +2,19 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has current conditions of generalized anxiety disorder (diagnosed 2023), acid reflux (since 2022), and hypothyroidism (diagnosed 2008), with no history of surgery, hospital stay, stroke, hepatitis, or kidney disease.",
+        "text": "Applicant has generalized anxiety disorder diagnosed in 2023, acid reflux since 2022, and hypothyroidism diagnosed in 2008, currently treated with buspirone, pantoprazole, and levothyroxine.",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Current medications include Buspirone 10 mg twice daily (doctor plans to increase to 20 mg), Pantoprazole 40 mg daily, and Levothyroxine 75 mcg once daily.",
+        "text": "Current medications are buspirone 10 mg twice daily (doctor plans to increase to 20 mg), pantoprazole 40 mg daily, and levothyroxine 75 mcg once daily.",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Latest blood pressure after 5 minutes seated rest is 125/87 mmHg; initial reading was 149/94 mmHg; BMI is 36.5 based on height 6'0\" and weight 269 lb, with applicant reporting prior insurer recorded BMI 40.6.",
+        "text": "Latest blood pressure readings on December 21, 2025, were 149/94 on arrival and 125/87 after 5 minutes seated rest; BMI was 36.5 at the exam, previously recorded as 40.6 by prior insurer.",
         "source_pages": [
           1
         ]
@@ -26,9 +26,8 @@
         ]
       },
       {
-        "text": "Underwriter should note the planned increase in Buspirone dosage and the discrepancy between initial and rested blood pressure readings; no information on recent lab results or other vital signs is provided.",
+        "text": "No history of surgery, hospital stay, stroke, hepatitis, or kidney disease reported.",
         "source_pages": [
-          1,
           2
         ]
       }
@@ -48,19 +47,22 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 16,
+    "numbers_checked": 15,
     "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_04",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 764,
-    "output_tokens": 247,
-    "latency_s": 3.24,
-    "cost_usd": 0.000701,
-    "cached": false
+    "input_tokens": 896,
+    "output_tokens": 215,
+    "latency_s": 2.39,
+    "cost_usd": 0.000702,
+    "cached": true
   }
 }

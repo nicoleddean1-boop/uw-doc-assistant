@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has hypertension, generalised anxiety disorder, GERD, and coronary artery disease; hypertension noted since 2021, anxiety diagnosed 2014, GERD since 2024, coronary artery disease diagnosed 2019; distal radius fracture in 2004.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Current medications include Losartan 50 mg once daily, Lisinopril 10 mg once daily (dose adjusted since last visit), Buspirone 10 mg twice daily, Pantoprazole 40 mg once daily, Omeprazole 20 mg once daily, Clopidogrel 75 mg once daily, and Aspirin 81 mg once daily.",
+        "source_pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading on 05/20/2025 is 156/91 mmHg; earlier reading on 03/16/2024 was 182/96 mmHg; height 190 cm, weight 87 kg, BMI 24.1 on 05/20/2025.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a never smoker and reports good exercise tolerance as of 05/20/2025.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Underwriter to check the reason for dual use of Lisinopril and Losartan and the rationale for two proton pump inhibitors (Pantoprazole and Omeprazole) concurrently.",
+        "source_pages": [
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 156/91 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 25,
+    "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_11",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 1017,
+    "output_tokens": 299,
+    "latency_s": 3.23,
+    "cost_usd": 0.000885,
+    "cached": false
+  }
+}

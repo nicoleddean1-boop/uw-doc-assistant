@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has coronary artery disease diagnosed in 2020 and depression since 2010; underwent appendectomy in 2017.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Current medications include Clopidogrel 75 mg once daily, sertraline 100 mg once daily, and escitalopram 10 mg once daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading is 123/89 mmHg (seated) and BMI is 26.5 as of 02 Nov 2025.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Applicant denies tobacco or nicotine use.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Underwriter to verify if concurrent use of sertraline and escitalopram is intentional and appropriate.",
+        "source_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 10,
+    "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_08",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 791,
+    "output_tokens": 162,
+    "latency_s": 2.21,
+    "cost_usd": 0.000576,
+    "cached": false
+  }
+}

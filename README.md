@@ -42,12 +42,16 @@ from and prove, with numbers, how often it is right.
   `400meg` and the model copied it. F1 on text PDFs: 1.000; on scans: 0.962.
 - **Consistency:** 14 of 15 reports identical over 3 runs. Temperature 0 is not deterministic.
 - **Risk flags** from the model's facts match those from the true labels: 18/18.
-- **Summaries:** 15/15 with five bullets, all page citations valid; LLM judge 70/75 supported, but
-  a hand check showed most of its 5 flags were the judge's own errors.
+- **Summaries:** 15/15 with five bullets and valid page citations. Testing the live app showed
+  the first prompt added "after rest" and false "no conflicts" claims (12 bullets); after two
+  revisions the final prompt has 0 of those, 0 advice and 0 invented numbers (4 bullets cite a
+  visit date's page incompletely). LLM judge: 72/75 supported, but 2 of its 3 flags were its own
+  errors on hand check.
 - **OCR:** denoising + binarisation cut character errors on scans from 26.9% to 1.7%.
-- **Redaction:** on 30 unseen documents, 98.8% of identifiers removed and 100% of clinical text
-  kept.
-- **Total LLM spend for the whole project: $0.20** (107 calls).
+- **Redaction:** on 30 unseen documents (8 scanned), 99.5% of identifiers removed and 100% of
+  clinical text kept. A live test had exposed a partial address leak on a scan; it is fixed and
+  the leak check was made stricter.
+- **Total LLM spend for the whole project: about $0.35** (167 logged calls).
 
 Figures: `reports/figures/`. Full method and numbers: [docs/evaluation.md](docs/evaluation.md).
 
@@ -58,7 +62,7 @@ uv run uw-doc generate            # synthetic PDFs + labels (seed 42)
 uv run uw-doc run                 # OCR -> redact -> extract -> rules + summary (calls the LLM)
 uv run uw-doc evaluate            # scores the saved outputs, writes reports/
 uv run streamlit run app/streamlit_app.py
-uv run pytest                     # 80 tests; never calls a real LLM
+uv run pytest                     # 84 tests; never calls a real LLM
 ```
 API key: put `OPENAI_API_KEY` (or `ANTHROPIC_API_KEY` with `provider: anthropic` in
 `configs/config.yaml`) in `.env`, the environment or Streamlit secrets, never in code.
@@ -87,6 +91,9 @@ Deployment to Streamlit Community Cloud and Docker: [docs/deploy.md](docs/deploy
   values); those need the comparison with labels or a human.
 - **Thresholds in the rules** are illustrative, not an underwriting manual.
 - **The Dockerfile** was not fully built in the development environment (network limits).
+- **Lesson from the live demo:** metrics on saved outputs missed real problems (a partial address
+  leak on a scan, over-claiming summaries) that a few manual tests of the deployed app found
+  within minutes. Both are now covered by automatic checks.
 
 Built with Claude Code as the coding assistant; every number above comes from code that ran in this
 repository, and the checks used are described in [docs/project_qa.md](docs/project_qa.md) (Q18).

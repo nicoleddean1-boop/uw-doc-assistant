@@ -121,9 +121,9 @@
   "judge": {
     "judge_model": "gpt-4.1",
     "bullets": 75,
-    "supported": 70,
-    "partially_supported": 5,
+    "supported": 72,
+    "partially_supported": 3,
     "unsupported": 0,
-    "new_cost_usd": 0.0
+    "new_cost_usd": 0.0619
   }
 }

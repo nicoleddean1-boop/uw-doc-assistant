@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has obstructive sleep apnoea (since 2010), type 2 diabetes mellitus diagnosed in 2020, underactive thyroid since 2022, and high blood pressure diagnosed in 2010, currently treated with metformin 500 mg BID, levothyroxine 50 mcg once daily, and lisinopril 20 mg once daily.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Past medical history includes deep vein thrombosis in 2008 treated with 6 months anticoagulation and community-acquired pneumonia in 2012, both resolved and no longer active.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a non-smoker, never used tobacco, and drinks wine occasionally.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Underwriter to check the diabetes control given HbA1c of 7.6% on 08/25/2025 and blood pressure reading above 150/85 mmHg.",
+        "source_pages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 151/85 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "rule_id": "DIABETES_WITH_OBESITY",
+      "severity": "medium",
+      "message": "Type 2 diabetes with BMI 33.1 (\u2265 30.0).",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 22,
+    "numbers_unsupported": 3,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": [
+      "'08/28' not on cited page(s) [2]: Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
+      "'2025' not on cited page(s) [2]: Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
+      "'150/85' not on cited page(s) [2, 3]: Underwriter to check the diabetes control given HbA1c of 7.6% on 08/25/2025 and blood pressure reading above 150/85 mmHg."
+    ]
+  },
+  "meta": {
+    "doc_id": "doc_06",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 951,
+    "output_tokens": 251,
+    "latency_s": 3.5,
+    "cost_usd": 0.000782,
+    "cached": false
+  }
+}

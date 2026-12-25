@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has mild persistent asthma diagnosed in 2017, currently treated with Fluticasone 110 mcg twice daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a former smoker who quit in 2013.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Blood pressure readings were 160/99 on arrival and 140/91 after 5 minutes seated rest on 12 May 2025; height and weight were declined so BMI is not available.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "No history of surgery, hospital stay, serious illness, stroke, cancer, or kidney disease reported.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest laboratory results from 9 May 2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L; no critical values noted.",
+        "source_pages": [
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 140/91 is at or above 140/90.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "rule_id": "MISSING_KEY_DATA",
+      "severity": "info",
+      "message": "Not in the document: bmi. Consider requesting this evidence.",
+      "pages": []
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 19,
+    "numbers_unsupported": 1,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": [
+      "'9' not on cited page(s) [3]: Latest laboratory results from 9 May 2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L; no critical values noted."
+    ]
+  },
+  "meta": {
+    "doc_id": "doc_12",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 905,
+    "output_tokens": 217,
+    "latency_s": 3.36,
+    "cost_usd": 0.000709,
+    "cached": false
+  }
+}

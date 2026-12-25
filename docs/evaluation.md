@@ -69,15 +69,24 @@ two-visit notes the model sometimes cites the earlier visit's mention of a condi
 valid quote but not the page the label chose.
 
 ## LLM-as-judge for summary faithfulness (optional)
-`gpt-4.1` judged the 75 summary bullets: 70 supported, 5 partially supported, 0 unsupported
-($0.06). A check of the 5 flags (`docs/judge_spotcheck.md`) found **1 right, 1 borderline, 3
-judge errors**, and 5 random "supported" bullets were all correct. Biases to keep in mind:
-self-preference (mitigated by a different, larger judge, but the same vendor), leniency,
-verbosity and position bias, and no ground truth of its own. Use it to rank and triage, and
-spot-check it by hand.
+`gpt-4.1` judged the 75 bullets of the **current (v3) summaries**: 72 supported, 3 partially
+supported, 0 unsupported ($0.06 per run). A hand check of the 3 flags found **1 right, 2 judge
+errors**, and 5 random "supported" bullets were all correct (`docs/judge_spotcheck.md`).
 
-## Total spend for phase 6
-A/B runs $0.054, consistency runs $0.052, judge $0.062: **about $0.17**.
+On the **original (v1) summaries** the judge said 70/75 supported, and its 5 flags were 1 right,
+1 borderline, 3 wrong. Worse, a simple rule-based check added after testing the live app found
+**12 problem bullets** in v1 (9 that said "after rest" when the report never does, 3 that claimed
+"no conflicting readings" when there were some), and the judge had flagged only one of them.
+These findings led to two prompt revisions (details in `docs/summary_rules.md`).
+
+Biases to keep in mind: self-preference (mitigated by a different, larger judge, but the same
+vendor), leniency, verbosity and position bias, and no ground truth of its own. Use it to triage,
+pair it with targeted rule-based checks for known failure modes, and spot-check it by hand.
+
+## Spend
+Phase 6: A/B runs $0.054, consistency runs $0.052, first judge run $0.062 (about $0.17). The
+whole project, including the later summary revisions and two more judge runs, used **about $0.35**
+in 167 logged calls; the live tests on Streamlit Cloud cost a few cents more on the same key.
 
 ## Limits
 Synthetic documents written from the same vocabulary the normaliser knows, so name matching is
