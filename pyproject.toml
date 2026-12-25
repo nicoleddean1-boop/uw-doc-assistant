@@ -11,6 +11,7 @@ dependencies = [
     "faker>=40.83.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "openai>=3.76.1",
     "pdfplumber>=0.11.11",
     "pillow>=13.0.0",
     "presidio-analyzer>=2.2.362",
@@ -27,11 +28,6 @@ dependencies = [
 
 [project.scripts]
 uw-doc = "uw_doc_assistant.cli:app"
-
-[project.optional-dependencies]
-openai = [
-    "openai>=3.76.1",
-]
 
 [build-system]
 requires = ["uv_build>=0.11.32,<0.12.0"]
