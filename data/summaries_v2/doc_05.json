@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Current diagnoses include hyperlipidemia (HLD) diagnosed in 2021 and coronary artery disease (CAD) diagnosed in 2008, with conditions managed in primary care and stable on current treatment.",
+        "source_pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Past medical history includes hepatitis C treated with sustained virologic response (SVR) in 2010 and deep vein thrombosis (DVT) in 2010 with completed 6 months anticoagulation; no history of COPD, cancer, or stroke.",
+        "source_pages": [
+          1
+        ]
+      },
+      {
+        "text": "Current medications are rosuvastatin 10 mg once daily, atorvastatin 20 mg at bedtime, and aspirin 81 mg once daily.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest vital signs on 01/11/2025: height 181 cm, weight 87 kg, BMI 26.6, blood pressure 160/92 mmHg.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a non-smoker with no tobacco use history and no alcohol consumption.",
+        "source_pages": [
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 160/92 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 14,
+    "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_05",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 825,
+    "output_tokens": 224,
+    "latency_s": 2.69,
+    "cost_usd": 0.000688,
+    "cached": false
+  }
+}

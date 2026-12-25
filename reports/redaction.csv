@@ -87,7 +87,7 @@ doc_04,ocr,phone,1,0
 doc_04,ocr,clinic_phone,1,0
 doc_04,ocr,mrn,1,0
 doc_04,ocr,policy_number,1,0
-doc_04,ocr,_spans_redacted,12,1
+doc_04,ocr,_spans_redacted,13,1
 doc_04,ocr,_clinical_span,1,0
 doc_04,ocr,_clinical_span,1,0
 doc_04,ocr,_clinical_span,1,0

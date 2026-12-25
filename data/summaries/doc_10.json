@@ -2,32 +2,31 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has osteoarthritis since 2019 and migraine without aura since 2019, both reasonably controlled with no pending investigations or referrals.",
+        "text": "Applicant has active osteoarthritis since 2019 and migraine without aura since 2019, with past pneumonia in 2001 no longer active.",
         "source_pages": [
-          2,
-          3
+          2
         ]
       },
       {
-        "text": "Current medications are naproxen 500 mg twice daily and sumatriptan 50 mg as needed, with a planned increase of sumatriptan to 100 mg if migraine control remains suboptimal.",
-        "source_pages": [
-          3
-        ]
-      },
-      {
-        "text": "Latest blood pressure reading after rest is 121/73 mmHg; height 172 cm, weight 108 kg, BMI 36.5 indicating obesity.",
+        "text": "Current medications are naproxen 500 mg twice daily and sumatriptan 50 mg as needed; sumatriptan dose may be increased to 100 mg if control remains suboptimal at next appointment.",
         "source_pages": [
           3
         ]
       },
       {
-        "text": "Applicant is a non-smoker with no history of tobacco use; social alcohol consumption of 2 drinks per week.",
+        "text": "Latest blood pressure on 03 Jun 2025 was 121/73 mmHg, pulse 74 regular; height 172 cm, weight 108 kg, BMI 36.5.",
         "source_pages": [
           3
         ]
       },
       {
-        "text": "Laboratory results from 31 May 2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L, all within normal ranges; no conflicting readings or missing information noted.",
+        "text": "Applicant is a non-smoker, never used tobacco; consumes alcohol socially, about 2 drinks per week.",
+        "source_pages": [
+          3
+        ]
+      },
+      {
+        "text": "Laboratory results from 31 May 2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, TSH 1.8 mIU/L; no critical values noted.",
         "source_pages": [
           4
         ]
@@ -48,19 +47,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 21,
-    "numbers_unsupported": 0,
-    "problems": []
+    "numbers_checked": 25,
+    "numbers_unsupported": 1,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
+    "problems": [
+      "'03' not on cited page(s) [3]: Latest blood pressure on 03 Jun 2025 was 121/73 mmHg, pulse 74 regular; height 172 cm, weight 108 kg, BMI 36.5."
+    ]
   },
   "meta": {
     "doc_id": "doc_10",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 1010,
-    "output_tokens": 254,
-    "latency_s": 3.04,
-    "cost_usd": 0.00081,
+    "input_tokens": 1155,
+    "output_tokens": 252,
+    "latency_s": 2.89,
+    "cost_usd": 0.000865,
     "cached": false
   }
 }

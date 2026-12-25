@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has major depressive disorder diagnosed in 2014, type 2 diabetes mellitus diagnosed in 2017, and atrial fibrillation diagnosed in 2024, with no pending investigations or referrals as of 04/18/2026.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Current medications include sertraline 100 mg once daily, escitalopram 10 mg once daily, metformin 1000 mg twice daily, empagliflozin 10 mg once daily, apixaban 5 mg twice daily, and metoprolol 25 mg twice daily as of 04/18/2026.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest blood pressure reading on 04/18/2026 was 137/78 mmHg with pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Applicant is an ex-smoker who quit in 2024 after 20 pack-years; no alcohol consumption reported.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Latest laboratory results from 04/15/2026 show HbA1c 7.6%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L; no critical values noted.",
+        "source_pages": [
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 34,
+    "numbers_unsupported": 4,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": [
+      "'04/18' not on cited page(s) [2]: Current medications include sertraline 100 mg once daily, escitalopram 10 mg once daily, metformin 1000 mg twice daily, empagliflozin 10 mg once daily, apixaban 5 mg twice daily, and metoprolol 25 mg twice daily as of 04/18/2026.",
+      "'2026' not on cited page(s) [2]: Current medications include sertraline 100 mg once daily, escitalopram 10 mg once daily, metformin 1000 mg twice daily, empagliflozin 10 mg once daily, apixaban 5 mg twice daily, and metoprolol 25 mg twice daily as of 04/18/2026.",
+      "'04/18' not on cited page(s) [2]: Latest blood pressure reading on 04/18/2026 was 137/78 mmHg with pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7.",
+      "'2026' not on cited page(s) [2]: Latest blood pressure reading on 04/18/2026 was 137/78 mmHg with pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7."
+    ]
+  },
+  "meta": {
+    "doc_id": "doc_14",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 944,
+    "output_tokens": 307,
+    "latency_s": 3.06,
+    "cost_usd": 0.000869,
+    "cached": false
+  }
+}

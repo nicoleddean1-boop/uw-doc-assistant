@@ -145,3 +145,33 @@ def test_summarize_with_mocked_llm(tmp_path, doc):
     fake = SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(parse=parse)))
     summary, log = summarize(StructuredLLM(cfg, tmp_path, client=fake), doc)
     assert len(summary["bullets"]) == 5 and log["error"] is None
+
+
+def test_summary_overclaim_checks(doc):
+    from uw_doc_assistant.summary import document_has_conflicts
+
+    conflict_doc = RedactedDocument(
+        doc_id="c",
+        pages=[
+            RedactedPage(
+                page_no=1,
+                text="FAX P.001/002 Visit 1: BP 150/95. Visit 2: BP 132/84. 04 May 2025",
+                method="text",
+            )
+        ],
+    )
+    assert document_has_conflicts(conflict_doc)
+    assert not document_has_conflicts(doc)  # one BP only; 'P.001/002' is not a reading
+    summary = {
+        "bullets": [
+            {"text": "Latest BP after rest 132/84 on 4 May 2025", "source_pages": [1]},
+            {"text": "No conflicting readings noted", "source_pages": [1]},
+            {"text": "Underwriter should verify the dose", "source_pages": [1]},
+            {"text": "Earlier BP 150/95", "source_pages": [1]},
+            {"text": "Fact", "source_pages": [1]},
+        ]
+    }
+    c = check_citations(summary, conflict_doc)
+    assert c["rest_claims_unsupported"] == 1 and c["no_conflict_claims_wrong"] == 1
+    assert c["advice_bullets"] == 1
+    assert c["numbers_unsupported"] == 0  # '4 May' matches '04 May' on the page

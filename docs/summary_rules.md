@@ -32,12 +32,27 @@ Condition names are matched through `normalize.py` (e.g. `HTN`, `high blood pres
   in phase 4 (an OCR dose, an old dose, a missed past pneumonia) did not touch any rule input.
 - `SMOKER_WITH_HYPERTENSION` never fired: no synthetic applicant is both a current smoker and
   hypertensive. It is covered by unit tests only; a larger synthetic set should include it.
-- **Summaries:** 15/15 have exactly five bullets; 0 invalid page citations; 266 numbers checked
-  against their cited pages, 1 flagged. That one is a false alarm of the checker ("4 May 2025" in
-  the summary vs "04 May 2025" on the page), so no unsupported number was found.
-- Cost $0.011 for all 15 summaries, 3.3 s each.
+- **Summaries, three prompt versions.** Testing the live app showed two habits the first checks
+  missed: the summary said a blood pressure was taken "after rest" when the report never says so,
+  and claimed "no conflicting readings" when there were some. Two automatic checks were added
+  (plus an "advice" check after v2), and the prompt was revised twice:
+
+| Summary prompt | "after rest" not in report | false "no conflicts" | advice ("verify…") | invented number | date's page not cited | LLM judge: supported / partly / unsupported |
+|---|---|---|---|---|---|---|
+| v1 (original) | 9 | 3 | – | 0 | 0 | 70 / 5 / 0 |
+| v2 (no added details; list conflicts) | 0 | 0 | 2 | 1 ("above 150/85") | 3 bullets | 72 / 2 / 1 |
+| **v3 (final: facts only, cite all pages)** | **0** | **0** | **0** | **0** | **4 bullets** | **72 / 3 / 0** |
+
+  All versions: 15/15 with exactly five bullets, no invalid page numbers. v3 also: 358 numbers
+  checked against cited pages; the only misses are visit dates printed on another page than the
+  one cited (values correct). The judge's 3 v3 flags were checked by hand: 1 right (doc_06 calls
+  labs "within or near" range although HbA1c is 7.6% vs < 5.7%), 2 judge errors
+  (`docs/judge_spotcheck.md`). I stopped at v3: more tuning on the same 15 documents would
+  overfit the prompt. Earlier versions are kept in `data/summaries_v1/` and `data/summaries_v2/`.
+- Cost about $0.012 per 15 summaries (≈ $0.0008 each), 2.6-3.3 s each.
 
 ## What the citation check does not do
-It checks pages and numbers, not meaning. A bullet could cite the right page and still
+It checks pages, numbers and three known over-claims ("after rest", "no conflicts", advice), not
+meaning in general. A bullet could cite the right page and still
 misstate a fact in words (for example, call a planned dose the current one). Phase 6 adds an
 LLM-as-judge for faithfulness, spot-checked by hand.

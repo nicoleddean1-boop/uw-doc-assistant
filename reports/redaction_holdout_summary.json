@@ -1,29 +1,29 @@
 {
   "pii_recall": {
     "text": {
-      "items": 427,
-      "leaked": 5,
-      "recall": 0.988
+      "items": 315,
+      "leaked": 1,
+      "recall": 0.997
     },
     "ocr": {
-      "items": 0,
-      "leaked": 0,
-      "recall": 1.0
+      "items": 111,
+      "leaked": 1,
+      "recall": 0.991
     },
     "all": {
-      "items": 427,
-      "leaked": 5,
-      "recall": 0.988
+      "items": 426,
+      "leaked": 2,
+      "recall": 0.995
     }
   },
   "by_field": {
     "patient_name": {
-      "items": 64,
-      "leaked": 0
+      "items": 66,
+      "leaked": 1
     },
     "physician_name": {
       "items": 60,
-      "leaked": 4
+      "leaked": 0
     },
     "clinic_name": {
       "items": 30,
@@ -34,11 +34,11 @@
       "leaked": 0
     },
     "address": {
-      "items": 76,
+      "items": 75,
       "leaked": 0
     },
     "clinic_address": {
-      "items": 53,
+      "items": 49,
       "leaked": 1
     },
     "phone": {
@@ -46,7 +46,7 @@
       "leaked": 0
     },
     "clinic_phone": {
-      "items": 24,
+      "items": 26,
       "leaked": 0
     },
     "mrn": {
@@ -59,58 +59,53 @@
     }
   },
   "precision": {
-    "spans_redacted": 417,
-    "not_pii": 17,
-    "precision": 0.959
+    "spans_redacted": 426,
+    "not_pii": 20,
+    "precision": 0.953
   },
   "clinical_spans_kept": {
-    "spans": 460,
+    "spans": 436,
     "lost": 0,
     "rate": 1.0
   },
   "examples": {
     "leaks": [
       [
-        "doc_09",
+        "doc_10",
         "clinic_address",
-        "USS Lopez"
+        "ADDR:Cooperburgh"
       ],
       [
-        "doc_14",
-        "physician_name",
-        "Mitchell"
-      ],
-      [
-        "doc_14",
-        "physician_name",
-        "Jones"
-      ],
-      [
-        "doc_22",
-        "physician_name",
-        "Amber"
-      ],
-      [
-        "doc_22",
-        "physician_name",
-        "Thomas"
+        "doc_26",
+        "patient_name",
+        "Page"
       ]
     ],
     "false_positives": [
       [
         "doc_02",
-        "CLINIC",
-        "Neill Family Clinic"
-      ],
-      [
-        "doc_02",
-        "LOCATION",
-        "NY"
-      ],
-      [
-        "doc_02",
         "PERSON",
         "Practitioner"
+      ],
+      [
+        "doc_03",
+        "STREET_ADDRESS",
+        "03 Page"
+      ],
+      [
+        "doc_03",
+        "STREET_ADDRESS",
+        "03 Page"
+      ],
+      [
+        "doc_03",
+        "STREET_ADDRESS",
+        "03 Page"
+      ],
+      [
+        "doc_05",
+        "STREET_ADDRESS",
+        "05 Page"
       ],
       [
         "doc_06",
@@ -118,9 +113,14 @@
         "Practitioner"
       ],
       [
-        "doc_10",
-        "PERSON",
-        "Practitioner"
+        "doc_09",
+        "LOCATION",
+        "TN"
+      ],
+      [
+        "doc_12",
+        "LOCATION",
+        "Q6"
       ],
       [
         "doc_12",
@@ -129,13 +129,13 @@
       ],
       [
         "doc_14",
-        "PERSON",
-        "Practitioner"
+        "LOCATION",
+        "SC"
       ],
       [
-        "doc_16",
-        "LOCATION",
-        "NJ"
+        "doc_14",
+        "PERSON",
+        "Practitioner"
       ],
       [
         "doc_18",
@@ -143,9 +143,9 @@
         "Practitioner"
       ],
       [
-        "doc_20",
+        "doc_21",
         "LOCATION",
-        "Q6"
+        "FL"
       ],
       [
         "doc_22",
@@ -153,19 +153,14 @@
         "Practitioner"
       ],
       [
-        "doc_24",
-        "LOCATION",
-        "Q6"
-      ],
-      [
         "doc_25",
-        "LOCATION",
-        "WY"
+        "STREET_ADDRESS",
+        "25 Page"
       ],
       [
         "doc_26",
-        "PERSON",
-        "CONFIDENTIAL - DOC_26 Page 1 of"
+        "LOCATION",
+        "NY"
       ],
       [
         "doc_26",
@@ -176,6 +171,11 @@
         "doc_28",
         "LOCATION",
         "Q6"
+      ],
+      [
+        "doc_29",
+        "LOCATION",
+        "NC"
       ],
       [
         "doc_30",

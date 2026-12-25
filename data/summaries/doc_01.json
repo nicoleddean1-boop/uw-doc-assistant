@@ -2,7 +2,7 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has current diagnoses of GERD (since 2010), obstructive sleep apnea (OSA, diagnosed 2023), osteoarthritis (OA, since 2020), and asthma (since 2018), all managed and stable on current treatment as of 08/31/2025.",
+        "text": "Current diagnoses include GERD since 2010, OSA diagnosed in 2023, osteoarthritis since 2020, and asthma since 2018, managed in primary care with stable conditions as of 08/31/2025.",
         "source_pages": [
           2,
           4
@@ -15,21 +15,20 @@
         ]
       },
       {
-        "text": "Current medications are omeprazole 20 mg once daily, naproxen 500 mg twice daily, albuterol inhaler approximately 400 mcg as needed (planned change to 75 mcg at next review if targets not met), and fluticasone 110 mcg twice daily.",
+        "text": "Current medications are omeprazole 20mg once daily, naproxen 500mg twice daily, albuterol inhaler approximately 400 mcg as needed, and fluticasone 110 mcg twice daily; plan to change albuterol to 75 mcg at next review if targets not met.",
         "source_pages": [
           3
         ]
       },
       {
-        "text": "Latest vital signs on 08/15/2025 show height 192 cm, weight 83 kg, BMI 22.5, and blood pressure 142/90 mmHg; identical blood pressure reading was recorded on 03/14/2024.",
+        "text": "Latest vital signs on 08/15/2025: height 192 cm, weight 83 kg, BMI 22.5, blood pressure 142/90 mmHg; earlier on 03/14/2024 height 187 cm, weight 66 kg, BMI 18.9, blood pressure 142/90 mmHg.",
         "source_pages": [
           3
         ]
       },
       {
-        "text": "Applicant is a never smoker and does not consume alcohol; conditions are managed in primary care with compliance to follow-up; underwriter may note the planned change in albuterol dosage and the unchanged blood pressure readings over time.",
+        "text": "Patient is a never smoker and does not consume alcohol as of 08/31/2025.",
         "source_pages": [
-          3,
           4
         ]
       }
@@ -49,19 +48,22 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 20,
+    "numbers_checked": 26,
     "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_01",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 968,
-    "output_tokens": 286,
-    "latency_s": 4.54,
-    "cost_usd": 0.000845,
-    "cached": false
+    "input_tokens": 1113,
+    "output_tokens": 271,
+    "latency_s": 3.32,
+    "cost_usd": 0.000879,
+    "cached": true
   }
 }

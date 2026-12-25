@@ -8,28 +8,27 @@
         ]
       },
       {
-        "text": "No history of surgery, hospital stay, stroke, cancer, or kidney disease reported.",
+        "text": "Applicant is a former smoker who quit in 2013.",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Current medication is Fluticasone 110mcg twice daily; no other medications listed.",
-        "source_pages": [
-          2
-        ]
-      },
-      {
-        "text": "Latest blood pressure after 5 minutes seated rest is 140/91 mmHg; pulse 75 bpm; height and weight were declined so BMI is unavailable.",
+        "text": "Blood pressure readings on 12 May 2025 were 160/99 on arrival and 140/91 after 5 minutes seated rest; pulse was 75 bpm, regular.",
         "source_pages": [
           1
         ]
       },
       {
-        "text": "Applicant is a former smoker who quit in 2013; no conflicting readings or planned changes noted; missing height and weight measurements.",
+        "text": "Height and weight were declined by the applicant; no BMI available.",
         "source_pages": [
-          1,
-          2
+          1
+        ]
+      },
+      {
+        "text": "Laboratory results from 09 May 2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L, all within reference ranges.",
+        "source_pages": [
+          3
         ]
       }
     ]
@@ -54,19 +53,22 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 7,
+    "numbers_checked": 20,
     "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_12",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 801,
-    "output_tokens": 166,
-    "latency_s": 2.21,
-    "cost_usd": 0.000586,
+    "input_tokens": 946,
+    "output_tokens": 207,
+    "latency_s": 2.11,
+    "cost_usd": 0.00071,
     "cached": false
   }
 }

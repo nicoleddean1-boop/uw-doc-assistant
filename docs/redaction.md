@@ -37,7 +37,8 @@ clinical dates.
 - **spaCy NER** (`en_core_web_lg`) finds names and places.
 - **Regex recognizers** for MRN, policy number, UK postcodes, US state + ZIP, street and military
   addresses, phone numbers (9+ digits, never a date or a `120/80` reading), the date next to "DOB"
-  or "Date of birth", and clinic names.
+  or "Date of birth", clinic names, and **everything after an "Address" label on the same line**
+  (added after the live-app test below, so OCR damage cannot hide an address).
 - **Allow-list** of drug and condition names, so `Lisinopril` is never taken for a person.
 - **Guards:** a NER span that is only a date, or only clinical words (e.g. "hx Hodgkin"), is kept.
   A NER span never crosses a line break.
@@ -45,7 +46,9 @@ clinical dates.
 ## How it is measured (`reports/redaction*.json`, `reports/redaction.csv`)
 - **PII recall** = 1 − leak rate. Each name token, address part, phone number (last 7 digits), ID
   and date of birth from the label is searched for after redaction. Long items also count as leaked
-  on a fuzzy match, to catch OCR-garbled leaks.
+  on a fuzzy match. An address part also counts as leaked when two or more of its distinctive
+  words (house or flat number, street word) appear together on one line, which catches partial
+  leaks after OCR damage (stricter check added after the live-app test).
 - **Precision** = share of removed spans that really were PII.
 - **Clinical spans kept** = share of labelled facts and traps that survive redaction.
 
@@ -55,7 +58,23 @@ clinical dates.
 | Main corpus (15 docs, 4 scans; rules written while looking at it) | 211 | 0 | 1.000 | 0.942 | 226/226 |
 | Held-out seed 2024 (30 new docs, first try) | 424 | 5 | 0.988 | 0.964 | 446/447 (**a BP reading deleted**) |
 | Held-out seed 2025 (after fixing those) | 421 | 3 | 0.993 | 0.958 | 455/457 (**an exam date deleted**) |
-| **Held-out seed 2026 (final, not tuned on)** | **427** | **5** | **0.988** | **0.959** | **460/460** |
+| Held-out seed 2026 (text PDFs only) | 427 | 5 | 0.988 | 0.959 | 460/460 |
+| Main corpus, stricter check, **before** the address fix | 211 | 1 (doc_04 scan) | 0.995 | 0.942 | 226/226 |
+| Main corpus, after the address fix | 211 | 0 | 1.000 | 0.942 | 226/226 |
+| **Held-out seed 2027 (final: 30 new docs, 8 scanned, not tuned on)** | **426** | **2** | **0.995** | **0.953** | **436/436** |
+
+Seed 2027 by type: text pages 314/315 removed, OCR pages 110/111. Of the 2 flagged items, one is a
+real miss (a clinic's town name, "Cooperburgh") and one is an artefact of the check (a synthetic
+surname "Page" matches the word "Page" in every footer), so 0.995 is a conservative figure.
+
+### What the live app revealed (and why the held-out sets had to change)
+Testing the deployed app on the scanned sample doc_04 showed the redacted text
+`Address 010 <PERSON> Union Apt. 333`: OCR had damaged the house number, so the street pattern
+did not fire, and part of the address reached the LLM. The original leak check missed it, because
+it only looked for near-exact matches, and the held-out sets so far had **no scans**. Fixes:
+(1) remove everything after an "Address" label on the line; (2) a stricter, word-level leak check;
+(3) a new held-out set that includes scans. Lesson: test on the same kind of input that production
+will see, and look at real outputs, not only at summary metrics.
 
 What the held-out sets taught us:
 - The main-corpus score of 100% was too optimistic: the rules had been written while looking at it.
@@ -63,7 +82,8 @@ What the held-out sets taught us:
 - **Over-redaction can be a safety problem too.** On seed 2024 the phone pattern swallowed a
   blood-pressure value; on seed 2025 spaCy labelled an exam date as a place. Both are now
   prevented by rules, and are covered by tests.
-- Remaining leaks (seed 2026): spaCy missed two doctors' names and one ship-style military address.
+- Remaining leaks: seed 2026 (text only): spaCy missed two doctors' names and one ship-style
+  military address; seed 2027 (with scans): one town name.
   Names are the hardest PII for rules and NER; a production system would add a dictionary of the
   names already known from the application form and route low-confidence pages to a human.
 - Remaining false positives are harmless words: "Practitioner", state codes, question numbers ("Q6").

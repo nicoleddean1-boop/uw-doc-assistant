@@ -27,8 +27,11 @@ def feature_schedule(n: int, n_scans: int, rng: random.Random) -> list[dict]:
     by_template: dict[str, list[int]] = {t: [] for t in TEMPLATES}
     for i in range(n):
         by_template[TEMPLATES[i % 4]].append(i)
-    for t in TEMPLATES[:n_scans]:  # one scan per template
-        scans.add(rng.choice(by_template[t]))
+    for k in range(n_scans):  # spread scans over the templates, one per template per round
+        t = TEMPLATES[k % len(TEMPLATES)]
+        candidates = [i for i in by_template[t] if i not in scans]
+        if candidates:
+            scans.add(rng.choice(candidates))
 
     bp_conflict = pick(round(n * 0.55))
     bmi_conflict = pick(round(n * 0.27))

@@ -27,8 +27,11 @@ ocr:
 redaction:
   score_threshold: 0.5      # Presidio confidence needed to redact a span
   # fresh, never-inspected documents for an honest leak rate. Each seed is "spent" once we fix
-  # errors found on it: 2024 (recall 0.988, a BP lost), 2025 (recall 0.993, a date lost), then 2026.
-  holdout_seed: 2026
+  # errors found on it: 2024 (recall 0.988, a BP lost), 2025 (recall 0.993, a date lost), 2026
+  # (recall 0.988, text only). A live-app test then found an OCR-garbled address leak, so the
+  # next set includes scans: seed 2027, 8 of 30 scanned.
+  holdout_seed: 2027
+  holdout_scans: 8
 
 llm:
   provider: openai           # anthropic | openai (key read from .env / secrets, never this file)

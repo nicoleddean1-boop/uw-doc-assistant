@@ -1,0 +1,77 @@
+{
+  "summary": {
+    "bullets": [
+      {
+        "text": "Applicant has generalized anxiety disorder (diagnosed 2016), atrial fibrillation (since 2013), and type 2 diabetes mellitus (since 2019); currently treated with empagliflozin 10 mg OD, buspirone 10 mg BID, apixaban 5 mg BID, and metoprolol 25 mg BID.",
+        "source_pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Latest blood pressure readings were 118/96 on February 20, 2025, and 133/108 on June 5, 2024.",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Applicant is a current smoker, smoking 1 pack per day for 14 years as of February 20, 2025.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Past medical history includes pneumonia in 2006; no history of stroke, COPD, or cancer.",
+        "source_pages": [
+          2
+        ]
+      },
+      {
+        "text": "Empagliflozin dose was 20 mg daily on June 5, 2024, adjusted to 10 mg once daily by February 20, 2025; underwriter to verify medication dosing and any clinical rationale.",
+        "source_pages": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "rule_id": "UNCONTROLLED_BP",
+      "severity": "high",
+      "message": "Blood pressure 118/96 is at or above 140/90.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "rule_id": "MISSING_KEY_DATA",
+      "severity": "info",
+      "message": "Not in the document: bmi. Consider requesting this evidence.",
+      "pages": []
+    }
+  ],
+  "citation_check": {
+    "n_bullets": 5,
+    "bullets_ok": true,
+    "invalid_or_missing_citations": 0,
+    "numbers_checked": 25,
+    "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "problems": []
+  },
+  "meta": {
+    "doc_id": "doc_07",
+    "summary_version": "v2",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "error": null,
+    "input_tokens": 792,
+    "output_tokens": 251,
+    "latency_s": 3.4,
+    "cost_usd": 0.000718,
+    "cached": false
+  }
+}

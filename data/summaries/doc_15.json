@@ -2,7 +2,7 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has GERD diagnosed in 2019, currently treated with pantoprazole 40 mg daily and omeprazole 20 mg daily, with dose adjustment noted since last visit.",
+        "text": "Applicant has GERD diagnosed in 2019, currently treated with pantoprazole 40 mg daily and omeprazole 20 mg daily, with pantoprazole dose adjusted since last visit.",
         "source_pages": [
           1,
           2
@@ -15,19 +15,19 @@
         ]
       },
       {
-        "text": "Latest blood pressure reading on 2025-10-10 was 157/74 mmHg; BMI at that visit was 24.0 (height 179 cm, weight 77 kg).",
+        "text": "Latest blood pressure reading on 2025-10-10 was 157/74 mmHg; BMI on the same date was 24.0 (Ht 179 cm, Wt 77 kg).",
         "source_pages": [
           1
         ]
       },
       {
-        "text": "Applicant is a current smoker, smoking 5 cigarettes per day, with reported good exercise tolerance.",
+        "text": "Applicant is a current smoker, smoking 5 cigarettes per day as of 2025-10-10, with reported good exercise tolerance.",
         "source_pages": [
           1
         ]
       },
       {
-        "text": "Laboratory results from 2025-10-07 show normal HbA1c (5.4%), cholesterol, eGFR, ALT, and TSH; no conflicting readings or planned changes noted.",
+        "text": "Laboratory results from 2025-10-07 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L; no critical values noted.",
         "source_pages": [
           3
         ]
@@ -48,19 +48,22 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 18,
+    "numbers_checked": 28,
     "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_15",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 812,
-    "output_tokens": 219,
-    "latency_s": 3.08,
-    "cost_usd": 0.000675,
+    "input_tokens": 957,
+    "output_tokens": 267,
+    "latency_s": 2.71,
+    "cost_usd": 0.00081,
     "cached": false
   }
 }

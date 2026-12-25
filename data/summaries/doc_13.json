@@ -2,32 +2,32 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has generalised anxiety disorder diagnosed in 2023, currently managed and stable on treatment.",
+        "text": "Applicant currently diagnosed with generalised anxiety disorder since 2023, treated with Buspirone 10 mg twice daily.",
         "source_pages": [
           1,
-          3
+          2
         ]
       },
       {
-        "text": "Past medical history includes Hodgkin lymphoma diagnosed in 2020, with no history of hepatitis, seizures, or stroke.",
+        "text": "Past medical history includes Hodgkin lymphoma diagnosed in 2020; no history of hepatitis, seizures, or stroke.",
         "source_pages": [
           1
         ]
       },
       {
-        "text": "Current medication is Buspirone 10 mg twice daily.",
+        "text": "Latest blood pressure readings were 137/110 mmHg on 03/01/2025 and 124/98 mmHg on 09/19/2025; BMI was 22.6 on 09/19/2025 with height 187 cm and weight 79 kg.",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Latest blood pressure reading after rest on 09/19/2025 was 124/98 mmHg; BMI at that visit was 22.6 (height 187 cm, weight 79 kg).",
+        "text": "Applicant consumes alcohol socially, approximately 2 drinks per week; no smoking status mentioned.",
         "source_pages": [
-          2
+          3
         ]
       },
       {
-        "text": "No smoking status is mentioned; alcohol intake is social at 2 drinks per week; conditions are stable and managed in primary care with patient compliant to follow-up.",
+        "text": "Physician notes conditions are managed in primary care and stable on current treatment; patient compliant with follow-up as of 09/27/2025.",
         "source_pages": [
           3
         ]
@@ -54,19 +54,22 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 10,
+    "numbers_checked": 17,
     "numbers_unsupported": 0,
+    "rest_claims_unsupported": 0,
+    "no_conflict_claims_wrong": 0,
+    "advice_bullets": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_13",
-    "summary_version": "v1",
+    "summary_version": "v3",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 694,
-    "output_tokens": 177,
-    "latency_s": 3.01,
-    "cost_usd": 0.000561,
+    "input_tokens": 839,
+    "output_tokens": 201,
+    "latency_s": 2.11,
+    "cost_usd": 0.000657,
     "cached": false
   }
 }
