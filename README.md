@@ -53,7 +53,7 @@ Figures: `reports/figures/`. Full method and numbers: [docs/evaluation.md](docs/
 
 ## Run it
 ```bash
-uv sync --extra openai            # Python 3.12; also needs `tesseract-ocr` installed
+uv sync                          # Python 3.12; also needs `tesseract-ocr` installed
 uv run uw-doc generate            # synthetic PDFs + labels (seed 42)
 uv run uw-doc run                 # OCR -> redact -> extract -> rules + summary (calls the LLM)
 uv run uw-doc evaluate            # scores the saved outputs, writes reports/

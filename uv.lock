@@ -1616,6 +1616,7 @@ dependencies = [
     { name = "faker" },
     { name = "matplotlib" },
     { name = "numpy" },
+    { name = "openai" },
     { name = "pdfplumber" },
     { name = "pillow" },
     { name = "presidio-analyzer" },
@@ -1628,11 +1629,6 @@ dependencies = [
     { name = "reportlab" },
     { name = "streamlit" },
     { name = "typer" },
-]
-
-[package.optional-dependencies]
-openai = [
-    { name = "openai" },
 ]
 
 [package.dev-dependencies]
@@ -1650,7 +1646,7 @@ requires-dist = [
     { name = "faker", specifier = ">=40.83.0" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2.5.5" },
-    { name = "openai", marker = "extra == 'openai'", specifier = ">=3.76.1" },
+    { name = "openai", specifier = ">=3.76.1" },
     { name = "pdfplumber", specifier = ">=0.11.11" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "presidio-analyzer", specifier = ">=2.2.362" },
@@ -1664,7 +1660,6 @@ requires-dist = [
     { name = "streamlit", specifier = ">=1.69.0" },
     { name = "typer", specifier = ">=0.29.5" },
 ]
-provides-extras = ["openai"]
 
 [package.metadata.requires-dev]
 dev = [

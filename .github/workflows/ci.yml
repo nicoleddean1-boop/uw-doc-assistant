@@ -20,7 +20,7 @@ jobs:
         with:
           enable-cache: true
       - name: Install Python and dependencies
-        run: uv sync --frozen --extra openai
+        run: uv sync --frozen
       - name: Ruff
         run: |
           uv run ruff check .
