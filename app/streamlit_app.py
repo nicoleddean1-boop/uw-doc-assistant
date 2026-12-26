@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import re
 import sys
 import tempfile
@@ -237,12 +238,18 @@ with tab_live:
         c.download_button(
             f"Download sample {f.stem}", f.read_bytes(), f.name, mime="application/pdf"
         )
-    try:
-        app_password = st.secrets.get("APP_PASSWORD")
-    except Exception:
-        app_password = None
+    # Docker or local: APP_PASSWORD environment variable; Streamlit Cloud: App settings -> Secrets
+    app_password = os.environ.get("APP_PASSWORD")
     if not app_password:
-        st.info("Live mode is off: set APP_PASSWORD and OPENAI_API_KEY in the app's secrets.")
+        try:
+            app_password = st.secrets.get("APP_PASSWORD")
+        except Exception:  # no secrets file
+            app_password = None
+    if not app_password:
+        st.info(
+            "Live mode is off: set APP_PASSWORD and OPENAI_API_KEY in the app's secrets "
+            "(or as environment variables)."
+        )
     else:
         pw = st.text_input("Password for live mode", type="password")
         up = st.file_uploader("Synthetic report (PDF)", type=["pdf"])
