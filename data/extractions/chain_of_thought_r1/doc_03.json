@@ -80,7 +80,7 @@
     "latency_s": 7.04,
     "cost_usd": 0.001776,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 133/90 on 04 May 2025 (no mention if repeated after rest), 116/85 on 20 Feb 2026 (most recent, presumably after rest). Report the 116/85 from 20 Feb 2026 as most recent and after rest. BMI: only one BMI stated, 28.0 on 20 Feb 2026, use this as most recent. Medications: Rosuvastatin 20 mg qd on 04 May 2025, but on 28 Feb 2026 note says rosuvastatin dose adjusted and current meds list rosuvastatin 10 mg daily; Sumatriptan 50 mg as needed. So current rosuvastatin dose is 10 mg qd, sumatriptan 50 mg prn. Smoking: \"Current smoker, 5 cigarettes/day\" on 20 Feb 2026, so smoking status is current. Diagnoses: obstructive sleep apnoea (diagnosed 2017, no indication of resolution, so current), hyperlipidaemia (diagnosed 2022, current), migraine without aura (since 2019, current). Negations: no history of kidney disease, diabetes or seizures - exclude these. Family history excluded. Dates: most recent exam date is 20 Feb 2026, report date is 28 Feb 2026."
   }

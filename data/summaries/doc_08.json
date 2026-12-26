@@ -14,7 +14,7 @@
         ]
       },
       {
-        "text": "Latest blood pressure on 02 Nov 2025 is 123/89 mmHg; BMI is 26.5 based on height 5'8\" and weight 174 lb.",
+        "text": "Latest blood pressure reading on 02 Nov 2025 is 123/89 mmHg; BMI is 26.5 based on height 5'8\" and weight 174 lb.",
         "source_pages": [
           1
         ]
@@ -43,17 +43,19 @@
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
+    "lab_judgements": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_08",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 832,
-    "output_tokens": 165,
-    "latency_s": 1.7,
-    "cost_usd": 0.000597,
-    "cached": false
+    "input_tokens": 861,
+    "output_tokens": 166,
+    "latency_s": 2.43,
+    "cost_usd": 0.00061,
+    "cached": true,
+    "citations_added": 0
   }
 }

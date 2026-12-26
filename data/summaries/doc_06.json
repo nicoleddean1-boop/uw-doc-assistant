@@ -2,14 +2,13 @@
   "summary": {
     "bullets": [
       {
-        "text": "Current conditions include obstructive sleep apnoea (since 2010), type 2 diabetes mellitus diagnosed in 2020, underactive thyroid since 2022, and high blood pressure diagnosed in 2010; no pending investigations or referrals noted.",
+        "text": "Applicant has obstructive sleep apnoea (since 2010), type 2 diabetes mellitus (diagnosed 2020), underactive thyroid (since 2022), and high blood pressure (diagnosed 2010).",
         "source_pages": [
-          1,
-          2
+          1
         ]
       },
       {
-        "text": "Past conditions include deep vein thrombosis in 2008 treated with 6 months anticoagulation, and community-acquired pneumonia in 2012, both resolved and no longer active.",
+        "text": "Past conditions include deep vein thrombosis in 2008 treated with 6 months anticoagulation, and community-acquired pneumonia in 2012, both resolved.",
         "source_pages": [
           1
         ]
@@ -21,13 +20,14 @@
         ]
       },
       {
-        "text": "Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
+        "text": "Latest blood pressure on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
         "source_pages": [
+          1,
           2
         ]
       },
       {
-        "text": "Non-smoker with no tobacco use history; occasional wine consumption; latest lab results on 08/25/2025 show HbA1c 7.6%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 3.1 mIU/L, all within or near reference ranges.",
+        "text": "Laboratory results from 08/25/2025: HbA1c 7.6%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, TSH 3.1 mIU/L; applicant is a non-smoker and drinks wine occasionally.",
         "source_pages": [
           2,
           3
@@ -58,25 +58,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 28,
-    "numbers_unsupported": 2,
+    "numbers_checked": 26,
+    "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
-    "problems": [
-      "'08/28' not on cited page(s) [2]: Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1.",
-      "'2025' not on cited page(s) [2]: Latest blood pressure reading on 08/28/2025 was 151/85 mmHg; height 192 cm, weight 122 kg, BMI 33.1."
-    ]
+    "lab_judgements": 0,
+    "problems": []
   },
   "meta": {
     "doc_id": "doc_06",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 992,
-    "output_tokens": 297,
-    "latency_s": 3.66,
-    "cost_usd": 0.000872,
-    "cached": false
+    "input_tokens": 1021,
+    "output_tokens": 276,
+    "latency_s": 3.95,
+    "cost_usd": 0.00085,
+    "cached": true,
+    "citations_added": 1
   }
 }

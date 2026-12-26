@@ -14,7 +14,7 @@
         ]
       },
       {
-        "text": "Latest blood pressure readings on December 21, 2025, were 149/94 on arrival and 125/87 after 5 minutes seated rest; BMI was 36.5 at the exam, previously recorded as 40.6 by prior insurer.",
+        "text": "Latest blood pressure readings on December 21, 2025, were 149/94 on arrival and 125/87 after 5 minutes seated rest; BMI was 36.5 at exam, previously recorded as 40.6.",
         "source_pages": [
           1
         ]
@@ -26,7 +26,7 @@
         ]
       },
       {
-        "text": "No history of surgery, hospital stay, stroke, hepatitis, or kidney disease reported.",
+        "text": "Applicant denies any surgery, hospital stay, serious illness, stroke, hepatitis, or kidney disease in the past 10 years.",
         "source_pages": [
           2
         ]
@@ -47,22 +47,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 15,
+    "numbers_checked": 16,
     "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
+    "lab_judgements": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_04",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 896,
-    "output_tokens": 215,
-    "latency_s": 2.39,
-    "cost_usd": 0.000702,
-    "cached": true
+    "input_tokens": 925,
+    "output_tokens": 219,
+    "latency_s": 3.1,
+    "cost_usd": 0.00072,
+    "cached": true,
+    "citations_added": 0
   }
 }

@@ -1,0 +1,112 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "AF (since 2016)",
+        "source_page": 1,
+        "name": "atrial fibrillation",
+        "status": "current"
+      },
+      {
+        "evidence": "coronary artery disease (since 2017)",
+        "source_page": 1,
+        "name": "coronary artery disease",
+        "status": "current"
+      },
+      {
+        "evidence": "Hyperlipidaemia, diagnosed 2021",
+        "source_page": 1,
+        "name": "hyperlipidemia",
+        "status": "current"
+      },
+      {
+        "evidence": "OSA (since 2011)",
+        "source_page": 1,
+        "name": "obstructive sleep apnea",
+        "status": "current"
+      },
+      {
+        "evidence": "distal radius fracture (2000)",
+        "source_page": 1,
+        "name": "distal radius fracture",
+        "status": "past"
+      },
+      {
+        "evidence": "hepatitis C, treated, SVR 2004",
+        "source_page": 1,
+        "name": "hepatitis C",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Metoprolol 25 mg bid",
+        "source_page": 2,
+        "name": "metoprolol",
+        "dose": "25 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Clopidogrel 75 mg daily",
+        "source_page": 2,
+        "name": "clopidogrel",
+        "dose": "75 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "rosuvastatin 10 mg once daily",
+        "source_page": 2,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 38.1",
+      "source_page": 2,
+      "value": 38.1
+    },
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2021.",
+      "source_page": 3,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "142/93 mmHg",
+      "source_page": 2,
+      "systolic": 142,
+      "diastolic": 93
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 13 May 2026",
+        "source_page": 1,
+        "value": "2026-05-13"
+      },
+      "report_date": {
+        "evidence": "Date of report: 19 May 2026",
+        "source_page": 3,
+        "value": "2026-05-19"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_09",
+    "prompt": "chain_of_thought",
+    "repeat": 1,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1954,
+    "output_tokens": 642,
+    "latency_s": 6.27,
+    "cost_usd": 0.001809,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 28 Aug 2025: 167/102 mmHg; 13 May 2026: 142/93 mmHg (most recent, after rest). BMI: only given on 13 May 2026 as 38.1. Medications: Metoprolol 25 mg bid (current dose), Clopidogrel 75 mg daily (current), Rosuvastatin 10 mg once daily (current). Plan to change metoprolol to 50 mg is not current. Diagnoses current: AF since 2016, coronary artery disease since 2017, hyperlipidemia diagnosed 2021, OSA since 2011. Past diagnoses: distal radius fracture 2000, hepatitis C treated SVR 2004 (past). Smoking: former, quit 2021. Dates: exam_date 2026-05-13 (most recent consultation), report_date 2026-05-19. Negations and family history excluded as per rules."
+  }
+}

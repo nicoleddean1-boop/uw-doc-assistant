@@ -6,6 +6,15 @@
       "text": "PARAMEDICAL EXAMINATION REPORT\nExaminer: Dr <PERSON>, <CLINIC>, Tel <PHONE_NUMBER>\nApplicant <PERSON>\nDOB <DATE_OF_BIRTH>\n“Address <STREET_ADDRESS>\n\"Phone <PHONE_NUMBER>\n“ID | \" <MRN>\nPolicy  <POLICY_NUMBER>\nDate of exam: December 21, 2025\nSECTION A - MEASUREMENTS\nHt 6'0* (72 in), Wt 269 lb. BMI 36.5\nApplicant states prior insurer recorded BMI 40.6.\nReading 1 (on arrival): 149/94\nReading 2 (after 5 min seated rest): 125/87\nPulse: 81 bpm, regular.\nCONFIDENTIAL - DOC_04 Page 1 of 2",
       "method": "ocr",
       "ocr_confidence": 87.2,
+      "low_conf_tokens": [
+        "DOB",
+        "“Address",
+        "\"Phone",
+        "|",
+        "\"",
+        "MRN",
+        "6'0*"
+      ],
       "spans": [
         {
           "entity": "PERSON",
@@ -105,6 +114,7 @@
       "text": "SECTION B - MEDICAL HISTORY QUESTIONNAIRE\nQl. Have you been diagnosed with or treated for any condition in the last 10\nyears?\nYes - generalised anxiety disorder, diagnosed 2023\nYes - acid reflux (since 2022)\nYes - Hypothyroidism, diagnosed 2008\nQ2. Any surgery, hospital stay or serious illness in the past?\nNo\nQ3. Ever had stroke, hepatitis or kidney disease?\nNo - denies stroke, hepatitis or kidney disease\nQ4. Tobacco or nicotine use?\nFormer smoker, quit in 2017\nQ5. Current medications (name, dose, frequency):\nBuspirone 10 mg b.i.d.\nPantoprazole 40 mg daily\nlevothyroxine 75 mcg once daily\nApplicant says doctor plans to change buspirone to 20 mg\nQ6. Family history of heart disease, cancer or diabetes before 65?\nMother: breast cancer, diagnosed at 62\nMother: stroke at 70\nI confirm the answers above were given by the applicant and recorded accurately.\nReport completed December 24, 2025\nCONFIDENTIAL - DOC_04 Page 2 of 2",
       "method": "ocr",
       "ocr_confidence": 94.6,
+      "low_conf_tokens": [],
       "spans": []
     }
   ]

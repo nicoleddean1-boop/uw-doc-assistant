@@ -79,7 +79,7 @@
     "latency_s": 7.0,
     "cost_usd": 0.001726,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: initially 174/100, then settled to 150/89 after five minutes rest on 2025-12-04 (most recent visit). BMI readings: 36.6 at 2025-12-04 (most recent), 34.0 at 2025-04-08 (earlier). Medication: Sumatriptan 50 mg PRN (current). Diagnoses: migraine without aura (since 2019, current), obstructive sleep apnea (OSA) since 2017, current; fractured left wrist 2016 (past), pneumonia 2020 (past). Smoking: never smoker. Dates: exam_date 2025-12-04, report_date 2025-12-10. Negated conditions: no seizures, kidney disease, cancer (excluded). Family history excluded. Reporting the most recent BP and BMI, current medications and diagnoses as stated."
   }

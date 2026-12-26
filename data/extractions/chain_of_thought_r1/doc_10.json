@@ -80,7 +80,7 @@
     "latency_s": 6.33,
     "cost_usd": 0.001704,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure reading: 121/73 mmHg on 03 Jun 2025 (most recent visit), no other readings given. BMI: 36.5 on 03 Jun 2025 (most recent visit), no other BMI values given. Medications: naproxen 500 mg BID (current), sumatriptan 50 mg PRN (current), proposed change to 100 mg sumatriptan not current so ignored. Diagnoses: osteoarthritis (OA) since 2019 current, migraine without aura since 2019 current, pneumonia in 2001 past. Negated conditions: no history of kidney disease, cancer, stroke (excluded). Smoking: non-smoker, never used tobacco = never. Dates: exam_date 2025-06-03 (last reviewed), report_date 2025-06-12 (date of report)."
   }

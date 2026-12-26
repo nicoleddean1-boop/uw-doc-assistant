@@ -8,8 +8,9 @@ All numbers come from code that ran in this repository (synthetic data, 15 repor
 ### 1. Walk me through the project in three minutes.
 **See [walkthrough.md](walkthrough.md).** Short version: synthetic reports with planted traps →
 OCR → Presidio redaction → schema-constrained extraction with quote and page per fact → rules for
-flags, cited summary → evaluation. Best prompt F1 0.988, 0% hallucinated facts, 14/15 reports
-stable over 3 runs, about $0.35 total spend; the remaining errors come from OCR on one scan.
+flags, cited summary → evaluation. Best prompt F1 0.994, 0% hallucinated facts, 14/15 reports
+stable over 3 runs, about $0.44 total spend; the one remaining error is an OCR misread on a scan,
+and the system flags it for a human.
 
 ### 2. Why synthetic data, and what are its limits?
 **Because real medical reports are special-category data I may not use, and because synthetic data
@@ -25,10 +26,13 @@ sample under proper governance.
 **OCR sets the ceiling: what is garbled cannot be extracted correctly.** Each scan was made from a
 clean PDF, so I measured character and word error rates against it, and, more usefully, how many
 labelled facts were still findable on their page. Raw Tesseract: CER 26.9%, 69% of facts findable.
-After a median filter and Otsu binarisation: CER 1.7%, 98.6% findable, mean confidence 60 → 90.
+After a median filter and Otsu binarisation: CER 1.7%, 98.6% findable, mean confidence 60 → 90;
+adding a rule that turns OCR's "meg" into "mcg" after a number brought that to 100%.
 Page confidence correlated with error rate (r = −0.91), so it can route pages to humans. In
-extraction, all of the best prompt's errors were on one scan: `100mcg` read as `400meg`, copied by
-the model. F1 on text PDFs 1.000 vs 0.962 on scans. (Caveat: I chose the preprocessing on 3 of the
+extraction, the best prompt's only error is on one scan: `100mcg` read as `400mcg`, copied by the
+model. Tesseract scored that word 23/100, so the system flags the fact for a human (1 of 1 caught).
+I also tried 400-dpi OCR: it fixed that page but made other scans worse, so I rejected it as
+overfitting. F1 on text PDFs 1.000 vs 0.981 on scans. (Caveat: I chose the preprocessing on 3 of the
 same 13 pages, so the OCR numbers are slightly optimistic.)
 
 ### 4. Why redact before the LLM call; what does GDPR say about health data?
@@ -54,7 +58,7 @@ describes, and they let me compute a hallucination rate.
 ### 6. Why temperature 0, and is the output then deterministic?
 **Temperature 0 makes the model pick the most likely token, which reduces variation, but it is
 not deterministic.** I ran the best prompt three times: 14 of 15 reports were identical; one
-changed (a duplicate in one run, a missed past condition in another); F1 0.988 / 0.985 / 0.985.
+changed (a duplicate in one run, a missed past condition in another); F1 0.994 / 0.991 / 0.991.
 Such variation is usually attributed to server-side batching and floating-point effects. Note also that current Claude
 models reject the temperature parameter entirely, so the honest control is to measure
 consistency, cache and log every output, and keep a human check.
@@ -72,22 +76,22 @@ hypertension), one-to-one; status scored separately. Medications match strictly 
 frequency after normalising spacing; a garbled dose counts as wrong. Single values must be exact
 (BMI within 0.05). A wrong value is a false positive and a false negative; a value where the truth
 is null is a false positive; a null where the truth has a value is a false negative; duplicates are
-false positives. Best prompt: 169 TP, 2 FP, 2 FN → precision = recall = F1 = 0.988.
+false positives. Best prompt: 170 TP, 1 FP, 1 FN → precision = recall = F1 = 0.994.
 
 ### 9. How does your grounding check work, and what can it miss?
 **A fact is grounded if its quote appears word for word in the redacted text sent to the model, and
 the value can be read from that quote.** Otherwise it is counted as a hallucination; I also check
 the quote is on the cited page. Results: 0% ungrounded for zero-shot and chain-of-thought; few-shot
 had 1 (correct value, quote reworded to match its example). It misses wrong values that really are
-in the text: OCR errors (`400meg`), superseded readings, old doses. Those need comparison with the
+in the text: OCR errors (`400mcg` for `100mcg`), superseded readings, old doses. Those need comparison with the
 truth, or a human. It is also strict: a correct value with a paraphrased quote is flagged.
 
 ### 10. Which prompt won the A/B test, by how much, and is the difference meaningful with 15 documents?
-**Chain-of-thought: F1 0.988 vs zero-shot 0.983 and few-shot 0.971, but the main gap isn't
+**Chain-of-thought: F1 0.994 vs zero-shot 0.988 and few-shot 0.980, but the gaps aren't
 meaningful.** Paired bootstrap over documents: vs zero-shot +0.006, 95% CI [0.000, 0.015],
-P(no gain) = 0.12, which is one fewer error (an old-dose trap). Vs few-shot +0.017, CI [0.000,
-0.039], P = 0.035, weak evidence, driven by few-shot's 5 duplicates. With ~170 facts, one error is
-~0.006 F1. Chain-of-thought also costs ~30% more and is ~40% slower. I'd only decide with a larger,
+P(no gain) = 0.12, which is one fewer error (an old-dose trap). Vs few-shot +0.014, CI [0.000,
+0.037], P = 0.11, driven by few-shot's 5 duplicates. With ~170 facts, one error is ~0.006 F1.
+Chain-of-thought also costs ~30% more and is ~45% slower. I'd only decide with a larger,
 representative set, and weigh cost and latency.
 
 ### 11. When would you move from prompting to RAG or fine-tuning?
@@ -104,8 +108,8 @@ worse.
 a different, larger judge (`gpt-4.1`) than the summariser, strict three-level labels and an
 explanation per verdict. On the first summaries it rated 70/75 supported, but 3 of its 5 flags were
 its own errors, and it missed 11 of 12 over-claims ("after rest", "no conflicting readings") that a
-simple rule check found after I tested the live app. On the final summaries: 72/75 supported, 2 of
-its 3 flags wrong. So a judge helps to triage, but I pair it with targeted rule checks and a human
+simple rule check found after I tested the live app. On the final summaries: 74/75 supported, and its
+one flag was wrong. So a judge helps to triage, but I pair it with targeted rule checks and a human
 spot-check before quoting any number.
 
 ### 13. Two blood-pressure readings conflict: what should the system return?

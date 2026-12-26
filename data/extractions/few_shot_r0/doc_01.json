@@ -24,6 +24,12 @@
         "source_page": 2,
         "name": "asthma",
         "status": "current"
+      },
+      {
+        "evidence": "pneumonia in 2002",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past"
       }
     ],
     "medications": [
@@ -42,17 +48,17 @@
         "frequency": "bid"
       },
       {
-        "evidence": "Albuterol inhaler ~ 400meg as needed",
+        "evidence": "Albuterol inhaler ~ 400mcg as needed",
         "source_page": 3,
         "name": "albuterol",
-        "dose": "400 meg",
+        "dose": "400 mcg",
         "frequency": "prn"
       },
       {
-        "evidence": "Fluticasone 110 meg \u201cbid",
+        "evidence": "Fluticasone 110 mcg \u201cbid",
         "source_page": 3,
         "name": "fluticasone",
-        "dose": "110 meg",
+        "dose": "110 mcg",
         "frequency": "bid"
       }
     ],
@@ -62,7 +68,7 @@
       "value": 22.5
     },
     "smoker_status": {
-      "evidence": "Tobacco: Never smoker.",
+      "evidence": "Never smoker.",
       "source_page": 4,
       "value": "never"
     },
@@ -95,10 +101,10 @@
     "model_served": "gpt-4.1-mini-2025-04-14",
     "stop_reason": "stop",
     "error": null,
-    "input_tokens": 2601,
-    "output_tokens": 618,
-    "latency_s": 8.02,
-    "cost_usd": 0.002029,
+    "input_tokens": 2603,
+    "output_tokens": 662,
+    "latency_s": 7.49,
+    "cost_usd": 0.0021,
     "temperature_sent": 0,
     "cached": false,
     "invalid_pages": 0,

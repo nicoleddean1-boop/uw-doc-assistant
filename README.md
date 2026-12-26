@@ -32,26 +32,29 @@ from and prove, with numbers, how often it is right.
 ## Results (15 synthetic reports, 171 true facts, `gpt-4.1-mini`, temperature 0)
 | Prompt | Precision | Recall | **F1** [95% CI] | Hallucination rate | Cost / report | Latency |
 |---|---|---|---|---|---|---|
-| zero-shot | 0.983 | 0.983 | 0.983 [0.958, 1.000] | 0.0% | $0.0013 | 4.8 s |
-| few-shot | 0.960 | 0.983 | 0.971 [0.937, 1.000] | 0.6% (1 reworded quote) | $0.0019 | 6.6 s |
-| **chain-of-thought** | **0.988** | **0.988** | **0.988** [0.964, 1.000] | **0.0%** | $0.0017 | 6.9 s |
+| zero-shot | 0.988 | 0.988 | 0.988 [0.975, 1.000] | 0.0% | $0.0013 | 4.7 s |
+| few-shot | 0.966 | 0.994 | 0.980 [0.957, 1.000] | 0.6% (1 reworded quote) | $0.0019 | 6.5 s |
+| **chain-of-thought** | **0.994** | **0.994** | **0.994** [0.982, 1.000] | **0.0%** | $0.0017 | 6.8 s |
 
 - **The winner's margin is not convincing:** chain-of-thought vs zero-shot is +0.006 F1 (paired
   bootstrap 95% CI [0.000, 0.015]), i.e. one error out of 171 facts.
-- **All remaining errors of the best prompt come from one scanned report:** OCR read `100mcg` as
-  `400meg` and the model copied it. F1 on text PDFs: 1.000; on scans: 0.962.
+- **One error left, and it is flagged:** on a scanned report OCR read `100mcg` as `400mcg` and the
+  model copied it. Tesseract scored that word 23/100, so the app marks the fact "OCR uncertain:
+  check the page image" (it catches 1 of 1 such errors). F1 on text PDFs: 1.000; on scans: 0.981.
+  A unit rule (`meg` → `mcg`) fixed a second OCR error; 400-dpi OCR was tried and rejected because
+  it made other scans worse.
 - **Consistency:** 14 of 15 reports identical over 3 runs. Temperature 0 is not deterministic.
 - **Risk flags** from the model's facts match those from the true labels: 18/18.
 - **Summaries:** 15/15 with five bullets and valid page citations. Testing the live app showed
-  the first prompt added "after rest" and false "no conflicts" claims (12 bullets); after two
-  revisions the final prompt has 0 of those, 0 advice and 0 invented numbers (4 bullets cite a
-  visit date's page incompletely). LLM judge: 72/75 supported, but 2 of its 3 flags were its own
-  errors on hand check.
+  the first prompt added "after rest" and false "no conflicts" claims (12 bullets); after three
+  revisions the final summaries pass every automatic check (0 over-claims, 0 advice, 0 lab
+  judgements, 0 unsupported numbers). LLM judge: 74/75 supported; its one flag was its own error
+  on hand check.
 - **OCR:** denoising + binarisation cut character errors on scans from 26.9% to 1.7%.
 - **Redaction:** on 30 unseen documents (8 scanned), 99.5% of identifiers removed and 100% of
   clinical text kept. A live test had exposed a partial address leak on a scan; it is fixed and
   the leak check was made stricter.
-- **Total LLM spend for the whole project: about $0.35** (167 logged calls).
+- **Total LLM spend for the whole project: about $0.44** (207 logged calls).
 
 Figures: `reports/figures/`. Full method and numbers: [docs/evaluation.md](docs/evaluation.md).
 

@@ -93,7 +93,7 @@
     "latency_s": 6.67,
     "cost_usd": 0.001672,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 160/92 mmHg on 01/11/2025 (most recent visit). BMI: 26.6 on 01/11/2025 (most recent visit). Medications listed as current: rosuvastatin 10mg once daily, atorvastatin 20 mg qhs, aspirin 81 mg OD. Diagnoses current: hyperlipidemia (HLD) diagnosed 2021, coronary artery disease (CAD) diagnosed 2008. Past diagnoses: hepatitis C treated with sustained virologic response (SVR) 2010, deep vein thrombosis (DVT) 2010 completed 6 months anticoagulation. Smoking status: non-smoker, never used tobacco. Dates: most recent consultation 01/11/2025, report date 01/13/2025. Negated conditions (COPD, cancer, stroke) and family history excluded as per rules."
   }

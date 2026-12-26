@@ -64,7 +64,7 @@
     "precision": 0.942
   },
   "clinical_spans_kept": {
-    "spans": 226,
+    "spans": 227,
     "lost": 0,
     "rate": 1.0
   },

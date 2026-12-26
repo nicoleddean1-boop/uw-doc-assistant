@@ -105,7 +105,7 @@
     "latency_s": 6.95,
     "cost_usd": 0.001841,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 151/85 mmHg on 08/28/2025 (most recent visit). No other BP readings given. Report this BP. BMI: 33.1 at height 192 cm and weight 122 kg on 08/28/2025 (most recent visit). Report this BMI. Medications: metformin 500 mg BID, levothyroxine 50 mcg once daily, lisinopril 20 mg once daily (all current). Diagnoses: obstructive sleep apnoea (current), type 2 diabetes mellitus (current), underactive thyroid (current), hypertension (current), deep vein thrombosis (past, 2008), community-acquired pneumonia (past, 2012). Negated conditions: no hepatitis, no COPD, no seizures (exclude). Smoking: non-smoker, never used tobacco (never). Dates: exam_date 2025-08-28, report_date 2025-09-02."
   }

@@ -175,3 +175,31 @@ def test_summary_overclaim_checks(doc):
     assert c["rest_claims_unsupported"] == 1 and c["no_conflict_claims_wrong"] == 1
     assert c["advice_bullets"] == 1
     assert c["numbers_unsupported"] == 0  # '4 May' matches '04 May' on the page
+
+
+def test_lab_judgement_check_and_citation_completion():
+    from uw_doc_assistant.summary import complete_citations
+
+    d = RedactedDocument(
+        doc_id="x",
+        pages=[
+            RedactedPage(page_no=1, text="Visit 2025-12-04. BP 150/89.", method="text"),
+            RedactedPage(
+                page_no=2, text="HbA1c 7.6 % (< 5.7 %). Exam 2025-12-04 report.", method="text"
+            ),
+            RedactedPage(page_no=3, text="Signed 2025-12-10.", method="text"),
+        ],
+    )
+    s = {
+        "bullets": [
+            {"text": "BP 150/89 on 2025-12-04", "source_pages": [1]},
+            {"text": "HbA1c 7.6%, within normal range", "source_pages": [2]},
+            {"text": "Signed 2025-12-10", "source_pages": [1]},
+            {"text": "x", "source_pages": [1]},
+            {"text": "y", "source_pages": [1]},
+        ]
+    }
+    assert check_citations(s, d)["lab_judgements"] == 1
+    assert complete_citations(s, d) == 1  # 2025-12-10 is only on page 3; added
+    assert s["bullets"][2]["source_pages"] == [1, 3]
+    assert check_citations(s, d)["numbers_unsupported"] == 0

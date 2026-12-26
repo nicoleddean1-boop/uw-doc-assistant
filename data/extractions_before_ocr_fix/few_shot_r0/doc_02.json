@@ -1,0 +1,86 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 1,
+        "name": "migraine without aura",
+        "status": "current"
+      },
+      {
+        "evidence": "OSA (since 2017)",
+        "source_page": 1,
+        "name": "obstructive sleep apnea",
+        "status": "current"
+      },
+      {
+        "evidence": "fractured left wrist 2016",
+        "source_page": 1,
+        "name": "fractured left wrist",
+        "status": "past"
+      },
+      {
+        "evidence": "pneumonia in 2020",
+        "source_page": 1,
+        "name": "pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Sumatriptan 50 mg PRN",
+        "source_page": 2,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 36.6",
+      "source_page": 2,
+      "value": 36.6
+    },
+    "smoker_status": {
+      "evidence": "Never smoker",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "settled to 150/89 on repeat after five minutes of rest",
+      "source_page": 2,
+      "systolic": 150,
+      "diastolic": 89
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "last reviewed them in clinic on 2025-12-04",
+        "source_page": 1,
+        "value": "2025-12-04"
+      },
+      "report_date": {
+        "evidence": "Date: 2025-12-10",
+        "source_page": 1,
+        "value": "2025-12-10"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_02",
+    "prompt": "few_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2468,
+    "output_tokens": 471,
+    "latency_s": 5.66,
+    "cost_usd": 0.001741,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

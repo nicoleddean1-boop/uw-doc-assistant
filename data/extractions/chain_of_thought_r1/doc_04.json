@@ -4,7 +4,7 @@
       {
         "evidence": "Yes - generalised anxiety disorder, diagnosed 2023",
         "source_page": 2,
-        "name": "generalized anxiety disorder",
+        "name": "generalised anxiety disorder",
         "status": "current"
       },
       {
@@ -82,13 +82,13 @@
     "model_served": "gpt-4.1-mini-2025-04-14",
     "stop_reason": "stop",
     "error": null,
-    "input_tokens": 1947,
-    "output_tokens": 589,
-    "latency_s": 6.63,
-    "cost_usd": 0.001721,
+    "input_tokens": 1934,
+    "output_tokens": 580,
+    "latency_s": 6.08,
+    "cost_usd": 0.001702,
     "temperature_sent": 0,
     "cached": false,
     "invalid_pages": 0,
-    "reasoning": "Blood pressure readings: 149/94 on arrival, then 125/87 after 5 min seated rest on exam date 2025-12-21. The repeat reading after rest is 125/87, so this will be reported as the blood pressure. BMI is 36.5 on the same exam date, which is the most recent and only BMI stated, so report 36.5. Diagnoses stated as current: generalized anxiety disorder (diagnosed 2023), acid reflux (since 2022), hypothyroidism (diagnosed 2008). No past resolved conditions mentioned. Medications currently taken with doses and frequency: buspirone 10 mg b.i.d., pantoprazole 40 mg daily, levothyroxine 75 mcg once daily. The plan to change buspirone dose is not current, so ignore. Smoking status is former smoker, quit in 2017. Dates: exam date 2025-12-21, report date 2025-12-24. Negated conditions (stroke, hepatitis, kidney disease) and family history are ignored as per rules."
+    "reasoning": "Blood pressure readings: 149/94 on arrival, then 125/87 after 5 min seated rest on Dec 21, 2025. The repeat reading after rest is 125/87, so this is the value to report. BMI is 36.5 on Dec 21, 2025; a prior insurer recorded BMI 40.6 but that is historical, so report 36.5. Medications listed with current doses: Buspirone 10 mg b.i.d., Pantoprazole 40 mg daily, Levothyroxine 75 mcg once daily. The plan to change buspirone dose is not current, so ignore. Diagnoses: Generalised anxiety disorder diagnosed 2023 (current), acid reflux since 2022 (current), hypothyroidism diagnosed 2008 (current). Smoking status: Former smoker, quit in 2017. Negated conditions (stroke, hepatitis, kidney disease) and family history are excluded per rules. Exam date Dec 21, 2025; report date Dec 24, 2025."
   }
 }

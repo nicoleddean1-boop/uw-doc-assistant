@@ -6,6 +6,7 @@
       "text": "<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 09/02/2025\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 05/19/2024 and last reviewed them in\nclinic on 08/28/2025.\nHer active problems are: obstructive sleep apnoea (since 2010); DM2, diagnosed 2020; underactive thyroid (since 2022);\nhigh blood pressure, diagnosed 2010.\nIn the past she has had DVT 2008, completed 6 months anticoagulation; community-acquired pneumonia 2012, resolved.\nThese are no longer active.\nShe has no history of hepatitis, COPD or seizures.\nCONFIDENTIAL - DOC_06 Page 1 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "CLINIC",
@@ -98,6 +99,7 @@
       "text": "Her current medications are: metformin 500 mg BID, levothyroxine 50 mcg once daily, lisinopril 20 mg once daily.\nOn examination her blood pressure was 151/85 mmHg, pulse 74 regular.\nHt 192 cm, Wt 122 kg (BMI 33.1).\nSocial history: Non-smoker, never used tobacco. Drinks wine occasionally.\nFamily history: Sister: multiple sclerosis.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_06 Page 2 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PERSON",
@@ -120,6 +122,7 @@
       "text": "LABORATORY RESULTS\nCollected 08/25/2025. Fasting sample.\nTest Result Reference range\nHbA1c 7.6 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 3.1 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_06 Page 3 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": []
     }
   ]

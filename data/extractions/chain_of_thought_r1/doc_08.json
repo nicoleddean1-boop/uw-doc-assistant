@@ -87,7 +87,7 @@
     "latency_s": 6.14,
     "cost_usd": 0.00161,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 123/89 (seated) on 02 Nov 2025, no repeat reading after rest mentioned, so use 123/89 from 02 Nov 2025 as most recent. BMI: 26.5 on 02 Nov 2025, use this as most recent. Medications: Clopidogrel 75 mg once daily, sertraline 100 mg once daily, escitalopram 10 mg once daily (qd). Diagnoses: coronary artery disease diagnosed 2020 (current), depression since 2010 (current), appendectomy 2017 (past). Smoking: denies tobacco use, so never smoker. Dates: exam_date 2025-11-02, report_date 2025-11-20. Negated conditions: denies hepatitis, cancer, stroke (exclude). Family history excluded. Reported doses are current as per medication list. No other blood pressure or BMI readings or dates given."
   }

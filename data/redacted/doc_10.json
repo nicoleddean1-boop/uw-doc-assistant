@@ -6,6 +6,7 @@
       "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.001/004\nFAX COVER SHEET\nFrom: <CLINIC>\nTel: <PHONE_NUMBER>\nTo: Underwriting Department, Medical Evidence Unit\nDate sent: 12 Jun 2025\nPages: 4 (including cover)\nRe: Medical records for <PERSON>, policy <POLICY_NUMBER>\nCONFIDENTIALITY NOTICE: This facsimile contains confidential medical information intended only for the addressee.\nIf received in error, please notify the sender and destroy all copies.\nCONFIDENTIAL - DOC_10 Page 1 of 4",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PHONE_NUMBER",
@@ -49,6 +50,7 @@
       "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.002/004\n<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 12 Jun 2025\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 08 Feb 2024 and last reviewed them in\nclinic on 03 Jun 2025.\nHer active problems are: OA (since 2019); migraine without aura (since 2019).\nIn the past she has had pneumonia in 2001. These are no longer active.\nShe has no history of kidney disease, cancer or stroke.\nCONFIDENTIAL - DOC_10 Page 2 of 4",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PHONE_NUMBER",
@@ -155,6 +157,7 @@
       "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.003/004\nHer current medications are: naproxen 500mg BID, Sumatriptan 50 mg PRN.\nI intend to change sumatriptan to 100 mg if control remains suboptimal at the next appointment.\nOn examination her blood pressure was 121/73 mmHg, pulse 74 regular.\nHt 172 cm, Wt 108 kg (BMI 36.5).\nSocial history: Non-smoker, never used tobacco. Alcohol: social, 2 drinks/week.\nFamily history: Mother: breast cancer, diagnosed at 62.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_10 Page 3 of 4",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PHONE_NUMBER",
@@ -184,6 +187,7 @@
       "text": "FAX <PHONE_NUMBER> 12 Jun 2025 P.004/004\nLABORATORY RESULTS\nCollected 31 May 2025. Fasting sample.\nTest Result Reference range\nHbA1c 5.4 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_10 Page 4 of 4",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PHONE_NUMBER",

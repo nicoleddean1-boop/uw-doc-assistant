@@ -48,17 +48,17 @@
         "frequency": "bid"
       },
       {
-        "evidence": "Albuterol inhaler ~ 400meg as needed",
+        "evidence": "Albuterol inhaler ~ 400mcg as needed",
         "source_page": 3,
         "name": "albuterol",
-        "dose": "~ 400meg",
+        "dose": "~ 400mcg",
         "frequency": "prn"
       },
       {
-        "evidence": "Fluticasone 110 meg \u201cbid",
+        "evidence": "Fluticasone 110 mcg \u201cbid",
         "source_page": 3,
         "name": "fluticasone",
-        "dose": "110 meg",
+        "dose": "110 mcg",
         "frequency": "bid"
       }
     ],
@@ -101,13 +101,13 @@
     "model_served": "gpt-4.1-mini-2025-04-14",
     "stop_reason": "stop",
     "error": null,
-    "input_tokens": 2151,
-    "output_tokens": 715,
-    "latency_s": 9.17,
-    "cost_usd": 0.002004,
+    "input_tokens": 2153,
+    "output_tokens": 741,
+    "latency_s": 7.6,
+    "cost_usd": 0.002047,
     "temperature_sent": 0,
     "cached": false,
     "invalid_pages": 0,
-    "reasoning": "Blood pressure readings: 03/14/2024 - 142/90 mmHg; 08/15/2025 - 142/90 mmHg. Both readings are the same, the most recent is 08/15/2025, so report that. BMI readings: 03/14/2024 - 18.9; 08/15/2025 - 22.5. Report the most recent BMI 22.5. Medications listed with doses and frequencies: Omeprazole 20mg once daily, naproxen 500mg bid, albuterol inhaler ~400 mcg as needed, fluticasone 110 mcg bid. The plan to change albuterol dose is not current, so ignore. Diagnoses current: GERD (since 2010), OSA (diagnosed 2023), OA (since 2020), asthma (since 2018). Past medical history: pneumonia in 2002 (past). Smoking status: never smoker. No mention of hypertension, diabetes, or other conditions. Dates: most recent consultation 08/15/2025, report date 08/31/2025."
+    "reasoning": "Blood pressure readings: 03/14/2024 - 142/90 mmHg; 08/15/2025 - 142/90 mmHg. Both readings are the same, the most recent is 08/15/2025, so report that. BMI readings: 03/14/2024 - 18.9; 08/15/2025 - 22.5. Use the most recent BMI 22.5 from 08/15/2025. Medications listed with doses and frequencies: Omeprazole 20mg once daily, naproxen 500mg bid, albuterol inhaler ~400mcg as needed, fluticasone 110 mcg bid. The plan to change albuterol dose is not current, so ignore. Smoking status: never smoker. Diagnoses current: GERD (since 2010), OSA (diagnosed 2023), OA (since 2020), asthma (since 2018). Past medical history: pneumonia in 2002 (past). Negated conditions: no hepatitis, cancer, stroke (exclude). Family history excluded. Dates: exam_date 08/15/2025 (most recent consultation), report_date 08/31/2025 (date of report)."
   }
 }

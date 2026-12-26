@@ -2,7 +2,7 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has major depressive disorder diagnosed 2014, type 2 diabetes mellitus diagnosed 2017, and atrial fibrillation diagnosed 2024, with no history of seizures, COPD, or cancer.",
+        "text": "The applicant has major depressive disorder diagnosed in 2014, type 2 diabetes mellitus diagnosed in 2017, and atrial fibrillation diagnosed in 2024, with no history of seizures, COPD, or cancer.",
         "source_pages": [
           1,
           2
@@ -17,6 +17,7 @@
       {
         "text": "Latest blood pressure on 04/18/2026 was 137/78 mmHg, pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7.",
         "source_pages": [
+          1,
           2
         ]
       },
@@ -27,7 +28,7 @@
         ]
       },
       {
-        "text": "Applicant is an ex-smoker who quit in 2024 after 20 pack-years; no alcohol consumption reported.",
+        "text": "The applicant is an ex-smoker who quit in 2024 after 20 pack-years and does not consume alcohol.",
         "source_pages": [
           2
         ]
@@ -39,25 +40,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 30,
-    "numbers_unsupported": 2,
+    "numbers_checked": 28,
+    "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
-    "problems": [
-      "'04/18' not on cited page(s) [2]: Latest blood pressure on 04/18/2026 was 137/78 mmHg, pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7.",
-      "'2026' not on cited page(s) [2]: Latest blood pressure on 04/18/2026 was 137/78 mmHg, pulse 74 regular; height 164 cm, weight 61 kg, BMI 22.7."
-    ]
+    "lab_judgements": 0,
+    "problems": []
   },
   "meta": {
     "doc_id": "doc_14",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 985,
-    "output_tokens": 284,
-    "latency_s": 2.76,
-    "cost_usd": 0.000848,
-    "cached": false
+    "input_tokens": 1014,
+    "output_tokens": 289,
+    "latency_s": 3.66,
+    "cost_usd": 0.000868,
+    "cached": true,
+    "citations_added": 1
   }
 }

@@ -1,0 +1,87 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "OA (since 2019)",
+        "source_page": 2,
+        "name": "osteoarthritis",
+        "status": "current"
+      },
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 2,
+        "name": "migraine without aura",
+        "status": "current"
+      },
+      {
+        "evidence": "pneumonia in 2001",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "naproxen 500mg BID",
+        "source_page": 3,
+        "name": "naproxen",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Sumatriptan 50 mg PRN",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 36.5",
+      "source_page": 3,
+      "value": 36.5
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 3,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "blood pressure was 121/73 mmHg",
+      "source_page": 3,
+      "systolic": 121,
+      "diastolic": 73
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "last reviewed them in clinic on 03 Jun 2025",
+        "source_page": 2,
+        "value": "2025-06-03"
+      },
+      "report_date": {
+        "evidence": "Date: 12 Jun 2025",
+        "source_page": 2,
+        "value": "2025-06-12"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_10",
+    "prompt": "few_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2643,
+    "output_tokens": 474,
+    "latency_s": 6.25,
+    "cost_usd": 0.001816,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

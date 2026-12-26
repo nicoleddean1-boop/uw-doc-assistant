@@ -96,10 +96,11 @@ def canonical_drug(name: str) -> str:
 
 
 def canonical_dose(dose: str | None) -> str | None:
-    """'20mg' -> '20 mg', '110 meg' stays wrong on purpose (OCR errors must still count)."""
+    """'20mg' -> '20 mg', '~ 400mcg' -> '400 mcg' (OCR marks dropped); a wrong number stays
+    wrong on purpose, so OCR errors still count."""
     if not dose:
         return None
-    m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*([a-zA-Z]+)\s*", dose)
+    m = re.fullmatch(r"[\s~\-|'\"“”]*(\d+(?:\.\d+)?)\s*([a-zA-Z]+)[\s.]*", dose)
     if not m:
         return dose.strip().lower()
     num = m.group(1).rstrip("0").rstrip(".") if "." in m.group(1) else m.group(1)

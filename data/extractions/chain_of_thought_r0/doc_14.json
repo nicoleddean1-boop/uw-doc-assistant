@@ -108,7 +108,7 @@
     "latency_s": 8.43,
     "cost_usd": 0.001996,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure reading: 137/78 mmHg on 04/18/2026 (most recent visit). BMI: 22.7 on 04/18/2026 (most recent measurement). Medications listed with doses and frequencies: sertraline 100 mg OD, escitalopram 10 mg qd, metformin 1000 mg twice daily, empagliflozin 10 mg once daily, apixaban 5 mg twice daily, metoprolol 25 mg BID. Smoking status: ex-smoker, quit 2024. Diagnoses current: major depressive disorder (MDD) diagnosed 2014, type 2 diabetes mellitus diagnosed 2017, atrial fibrillation (AFib) since 2024. Negated conditions (seizures, COPD, cancer) and family history are excluded per rules. Dates: exam_date 2026-04-18, report_date 2026-04-20."
   }

@@ -22,7 +22,7 @@ import pypdfium2 as pdfium
 import streamlit as st
 
 from uw_doc_assistant.config import ROOT, load_config
-from uw_doc_assistant.evaluation.grounding import ground_extraction
+from uw_doc_assistant.evaluation.grounding import ground_extraction, mark_ocr_uncertain
 from uw_doc_assistant.evaluation.metrics import score_document
 from uw_doc_assistant.labels import DocLabel
 from uw_doc_assistant.rules import evaluate_rules, flags_as_dicts
@@ -62,6 +62,8 @@ def demo_result(doc_id: str) -> dict:
     summ = load_json(ROOT / P["summaries_dir"] / f"{doc_id}.json")
     extraction = ext["extraction"]
     pages = [p["text"] for p in red["pages"]]
+    grounding = ground_extraction(extraction, pages)
+    mark_ocr_uncertain(grounding, [p.get("low_conf_tokens", []) for p in red["pages"]])
     return {
         "doc_id": doc_id,
         "pages": [
@@ -76,7 +78,7 @@ def demo_result(doc_id: str) -> dict:
         ],
         "extraction": extraction,
         "extraction_meta": ext["meta"],
-        "grounding": ground_extraction(extraction, pages),
+        "grounding": grounding,
         "flags": flags_as_dicts(evaluate_rules(extraction)),
         "summary": summ["summary"],
         "summary_meta": summ["meta"],
@@ -98,6 +100,7 @@ def fact_rows(extraction: dict, grounding: list[dict]) -> list[dict]:
                 "page": fact["source_page"],
                 "evidence (quote)": fact["evidence"],
                 "grounded": "✅" if r.get("grounded") else "⚠️ check",
+                "OCR": "⚠️ uncertain: check page image" if r.get("ocr_uncertain") else "",
             }
         )
 

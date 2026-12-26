@@ -2,34 +2,34 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has generalized anxiety disorder (diagnosed 2016), atrial fibrillation (since 2013), and type 2 diabetes mellitus (since 2019).",
+        "text": "The applicant has generalized anxiety disorder (diagnosed 2016), atrial fibrillation (since 2013), and type 2 diabetes mellitus (since 2019), with no new complaints as of June 5, 2024 and February 20, 2025.",
         "source_pages": [
           1,
           2
         ]
       },
       {
-        "text": "Current medications include Buspirone 10 mg twice daily, Apixaban 5 mg twice daily, Metoprolol 25 mg twice daily, and Empagliflozin 10 mg once daily; Empagliflozin dose was reduced from 20 mg once daily noted in June 2024 to 10 mg once daily by February 2025.",
+        "text": "Current medications as of February 28, 2025 are Buspirone 10 mg twice daily, Apixaban 5 mg twice daily, Metoprolol 25 mg twice daily, and Empagliflozin 10 mg once daily, with Empagliflozin dose adjusted since the last visit (previously 20 mg once daily on June 5, 2024).",
         "source_pages": [
           1,
           3
         ]
       },
       {
-        "text": "Blood pressure readings were 133/108 on June 5, 2024, and 118/96 on February 20, 2025.",
+        "text": "Blood pressure readings were 133/108 on June 5, 2024 and 118/96 on February 20, 2025; heart rate was 72 on February 20, 2025.",
         "source_pages": [
           1,
           2
         ]
       },
       {
-        "text": "Applicant is a current smoker, smoking 1 pack per day for 14 years, and reports good exercise tolerance.",
+        "text": "The applicant smokes tobacco, 1 pack per day for 14 years, as reported on February 20, 2025.",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Past medical history includes pneumonia in 2006; no history of stroke, COPD, or cancer reported.",
+        "text": "Past medical history includes pneumonia in 2006; no history of stroke, COPD, or cancer was reported on February 20, 2025.",
         "source_pages": [
           2
         ]
@@ -56,22 +56,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 21,
+    "numbers_checked": 33,
     "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
+    "lab_judgements": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_07",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 833,
-    "output_tokens": 236,
-    "latency_s": 2.19,
-    "cost_usd": 0.000711,
-    "cached": false
+    "input_tokens": 862,
+    "output_tokens": 291,
+    "latency_s": 3.8,
+    "cost_usd": 0.00081,
+    "cached": true,
+    "citations_added": 0
   }
 }

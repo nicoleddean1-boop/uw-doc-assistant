@@ -105,7 +105,7 @@
     "latency_s": 7.33,
     "cost_usd": 0.001807,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 28 Aug 2025: 167/102 mmHg; 13 May 2026: 142/93 mmHg (most recent, after rest). BMI: only given on 13 May 2026 as 38.1. Medications current doses and frequencies: Metoprolol 25 mg bid (plan to increase to 50 mg but not yet changed, so report 25 mg bid), Clopidogrel 75 mg daily, Rosuvastatin 10 mg once daily. Smoking status: Former smoker, quit in 2021. Negated conditions: no history of cancer, stroke or seizures (exclude). Family history excluded. Dates: exam_date 2026-05-13 (most recent consultation), report_date 2026-05-19. Diagnoses current: atrial fibrillation, coronary artery disease, hyperlipidemia, obstructive sleep apnea. Past diagnoses: distal radius fracture (past), hepatitis C treated SVR (past)."
   }

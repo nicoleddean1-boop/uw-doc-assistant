@@ -26,15 +26,15 @@ Risk flags like BMI over thirty-five come from plain rules, not from the model, 
 transparent and testable.
 
 **Evaluation.** I compared three prompts on the same documents. Chain-of-thought scored best, F1
-point nine eight eight, with no hallucinated facts; zero-shot was point nine eight three. / But
+point nine nine four, with no hallucinated facts; zero-shot was point nine eight eight. / But
 that gap is one error out of a hundred and seventy-one facts, and the bootstrap interval includes
-zero, so I would not choose a prompt on it. The interesting errors were elsewhere: the OCR turned
+zero, so I would not choose a prompt on it. The one error left is more interesting: the OCR turned
 "100 micrograms" into "400", and the model copied it faithfully. My grounding check cannot catch
-that, because the wrong text really is on the page. That is exactly why the underwriter stays in
-the loop, with the quote right in front of them. / I also ran the best prompt three times: one
+that, because the wrong text really is on the page, but the OCR was unsure of that word, so the
+system now flags it for the underwriter to check against the page image. / I also ran the best prompt three times: one
 report in fifteen changed, so temperature zero is not deterministic.
 
 **What I'd do next.** Test on a larger, representative set, route low-confidence OCR pages to
 people, and treat it as a high-risk system under the EU AI Act, with logging, oversight and
-monitoring. / The whole project cost about thirty-five cents in API calls, and every number I quoted
+monitoring. / The whole project cost about forty-four cents in API calls, and every number I quoted
 comes from code that ran.

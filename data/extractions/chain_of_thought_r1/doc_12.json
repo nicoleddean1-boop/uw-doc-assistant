@@ -57,7 +57,7 @@
     "latency_s": 4.35,
     "cost_usd": 0.001384,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 160/99 on arrival and 140/91 after 5 min seated rest on 12 May 2025. The repeat reading after rest is 140/91, so this will be reported as the blood pressure. No BMI reported as height/weight measurement was declined. Medication: Fluticasone 110mcg bid is the current medication listed. Diagnoses: mild persistent asthma diagnosed in 2017 is current. Smoking status: former smoker, quit in 2013. Dates: exam_date is 2025-05-12 from the date of exam, report_date is 2025-05-27 from the report completion date. Negated conditions (stroke, cancer, kidney disease) and family history are excluded as per rules."
   }

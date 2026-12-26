@@ -15,7 +15,7 @@
         ]
       },
       {
-        "text": "Latest blood pressure reading on 2025-10-10 was 157/74 mmHg; BMI on the same date was 24.0 (Ht 179 cm, Wt 77 kg).",
+        "text": "Latest blood pressure recorded on 2025-10-10 is 157/74 mmHg; BMI on the same date is 24.0 (Ht 179 cm, Wt 77 kg).",
         "source_pages": [
           1
         ]
@@ -27,7 +27,7 @@
         ]
       },
       {
-        "text": "Laboratory results from 2025-10-07 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L; no critical values noted.",
+        "text": "Laboratory results from 2025-10-07 include HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L.",
         "source_pages": [
           3
         ]
@@ -48,22 +48,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 28,
+    "numbers_checked": 22,
     "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
+    "lab_judgements": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_15",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 957,
-    "output_tokens": 267,
-    "latency_s": 2.71,
-    "cost_usd": 0.00081,
-    "cached": false
+    "input_tokens": 986,
+    "output_tokens": 262,
+    "latency_s": 3.52,
+    "cost_usd": 0.000814,
+    "cached": true,
+    "citations_added": 0
   }
 }

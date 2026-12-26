@@ -2,33 +2,33 @@
   "summary": {
     "bullets": [
       {
-        "text": "Applicant has hypertension with blood pressure readings of 182/96 on 03/16/2024 and 156/91 on 05/20/2025, and a BMI of 24.1 on 05/20/2025.",
+        "text": "Current conditions include hypertension, generalised anxiety disorder, gastroesophageal reflux disease (GORD), and coronary artery disease; hypertension noted since 2021, anxiety diagnosed 2014, GORD since 2024, coronary artery disease diagnosed 2019 (pages 1,2).",
         "source_pages": [
           1,
           2
         ]
       },
       {
-        "text": "Current conditions include hypertension, generalized anxiety disorder diagnosed in 2014, gastroesophageal reflux disease (GORD) since 2024, and coronary artery disease diagnosed in 2019.",
-        "source_pages": [
-          1,
-          2
-        ]
-      },
-      {
-        "text": "Current medications as of 05/30/2025 are losartan 50 mg once daily, lisinopril 10 mg once daily (dose adjusted since last visit), buspirone 10 mg twice daily, pantoprazole 40 mg once daily, omeprazole 20 mg once daily, clopidogrel 75 mg once daily, and aspirin 81 mg once daily.",
+        "text": "Current medications are Losartan 50 mg once daily, Lisinopril 10 mg once daily (dose adjusted since last visit), Buspirone 10 mg twice daily, Pantoprazole 40 mg once daily, Omeprazole 20 mg once daily, Clopidogrel 75 mg once daily, and Aspirin 81 mg once daily (page 3).",
         "source_pages": [
           3
         ]
       },
       {
-        "text": "Applicant is a never smoker and reports good exercise tolerance as of 05/20/2025.",
+        "text": "Latest blood pressure readings are 182/96 on 03/16/2024 and 156/91 on 05/20/2025; latest BMI is 24.1 based on height 190 cm and weight 87 kg on 05/20/2025 (pages 1,2).",
+        "source_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "Patient is a never smoker and reports good exercise tolerance (page 2).",
         "source_pages": [
           2
         ]
       },
       {
-        "text": "Laboratory results from 05/17/2025 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L, all within reference ranges.",
+        "text": "Laboratory results from 05/17/2025 include HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L (page 4).",
         "source_pages": [
           4
         ]
@@ -49,22 +49,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 34,
+    "numbers_checked": 36,
     "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
+    "lab_judgements": 0,
     "problems": []
   },
   "meta": {
     "doc_id": "doc_11",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 1058,
-    "output_tokens": 317,
-    "latency_s": 2.86,
-    "cost_usd": 0.00093,
-    "cached": false
+    "input_tokens": 1087,
+    "output_tokens": 345,
+    "latency_s": 4.36,
+    "cost_usd": 0.000987,
+    "cached": true,
+    "citations_added": 0
   }
 }

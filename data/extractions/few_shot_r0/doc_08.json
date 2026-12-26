@@ -87,7 +87,7 @@
     "latency_s": 5.53,
     "cost_usd": 0.001763,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": null
   }

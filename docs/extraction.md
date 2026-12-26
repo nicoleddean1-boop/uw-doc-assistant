@@ -23,6 +23,9 @@ Every call is logged in `reports/llm_calls.csv` (tokens, latency, cost, served m
   Claude it is not sent; phase 6 measures run-to-run consistency either way.
 
 ## First real run (zero-shot, `gpt-4.1-mini-2025-04-14`, 15 documents)
+
+*This is the historical first run. Later fixes (OCR unit rule, OCR-uncertainty flag) and the
+current numbers are in [evaluation.md](evaluation.md).*
 | | Result |
 |---|---|
 | Valid structured output | 15/15 (no refusals, no truncation, 0 cited pages out of range) |

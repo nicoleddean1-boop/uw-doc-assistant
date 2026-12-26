@@ -8,7 +8,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from uw_doc_assistant.config import ROOT
-from uw_doc_assistant.evaluation.grounding import ground_extraction
+from uw_doc_assistant.evaluation.grounding import ground_extraction, mark_ocr_uncertain
 from uw_doc_assistant.extract.llm import StructuredLLM
 from uw_doc_assistant.extract.run import extract_document
 from uw_doc_assistant.ingest import ingest_pdf
@@ -58,6 +58,7 @@ def process_pdf(
         result["summary"] = summary
         result["summary_meta"] = sum_log
         result["citation_check"] = check_citations(summary, red) if summary else None
+    mark_ocr_uncertain(result["grounding"], [p.low_conf_tokens for p in red.pages])
     cost = ext_log["cost_usd"] + (result.get("summary_meta") or {}).get("cost_usd", 0.0)
     result["cost_usd"] = round(cost, 6)
     return result

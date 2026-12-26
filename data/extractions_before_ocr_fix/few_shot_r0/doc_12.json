@@ -1,0 +1,64 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "mild persistent asthma, diagnosed 2017",
+        "source_page": 2,
+        "name": "asthma",
+        "status": "current"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Fluticasone 110mcg bid",
+        "source_page": 2,
+        "name": "fluticasone",
+        "dose": "110 mcg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": null,
+    "smoker_status": {
+      "evidence": "Former smoker, quit in 2013",
+      "source_page": 2,
+      "value": "former"
+    },
+    "blood_pressure": {
+      "evidence": "140/91",
+      "source_page": 1,
+      "systolic": 140,
+      "diastolic": 91
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Date of exam: 12 May 2025",
+        "source_page": 1,
+        "value": "2025-05-12"
+      },
+      "report_date": {
+        "evidence": "Report completed 27 May 2025",
+        "source_page": 2,
+        "value": "2025-05-27"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_12",
+    "prompt": "few_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2434,
+    "output_tokens": 301,
+    "latency_s": 3.8,
+    "cost_usd": 0.001455,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

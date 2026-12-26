@@ -29,7 +29,7 @@ def test_ocr_reads_clean_image():
     ImageDraw.Draw(img).text(
         (20, 40), "Metformin 500 mg bid", fill=0, font=ImageFont.load_default(size=48)
     )
-    text, conf, _ = ocr_image(preprocess(img))
+    text, conf, _, _ = ocr_image(preprocess(img))
     assert "Metformin" in text and "500" in text
     assert conf > 70
 
@@ -46,3 +46,12 @@ def test_ingest_uses_text_layer_or_ocr(small_corpus):
             page = doc.pages[bp.source_page - 1]
             assert page.ocr_confidence and page.ocr_confidence > 60
             assert f"{bp.systolic}/{bp.diastolic}" in page.text
+
+
+def test_fix_ocr_units_only_after_numbers():
+    from uw_doc_assistant.ingest import fix_ocr_units
+
+    assert fix_ocr_units("Albuterol 100meg prn; Fluticasone 110 meg bid") == (
+        "Albuterol 100mcg prn; Fluticasone 110 mcg bid"
+    )
+    assert fix_ocr_units("We will meg about it") == "We will meg about it"

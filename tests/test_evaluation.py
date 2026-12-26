@@ -161,3 +161,22 @@ def test_consistency_counts_duplicates(tmp_path):
         runs.append(d)
     c = consistency(runs)
     assert c["doc_identical"] == 0 and c["field_pairs"] - c["field_identical"] == 1
+
+
+def test_ocr_uncertain_flag_uses_numeric_low_confidence_words():
+    from uw_doc_assistant.evaluation.grounding import mark_ocr_uncertain
+
+    rows = [
+        {"evidence": "Albuterol inhaler ~ 400mcg as needed", "source_page": 1},
+        {"evidence": "Fluticasone 110 mcg “bid", "source_page": 1},
+        {"evidence": "BMI 22.5", "source_page": 2},
+    ]
+    mark_ocr_uncertain(rows, [["400mcg", "“bid", "~"], []])
+    assert [r["ocr_uncertain"] for r in rows] == [True, False, False]
+
+
+def test_canonical_dose_drops_ocr_marks_but_keeps_wrong_numbers():
+    from uw_doc_assistant.normalize import canonical_dose
+
+    assert canonical_dose("~ 400mcg") == canonical_dose("~400mcg") == "400 mcg"
+    assert canonical_dose("400mcg") != canonical_dose("100 mcg")

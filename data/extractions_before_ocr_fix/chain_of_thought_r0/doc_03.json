@@ -1,0 +1,87 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "obstructive sleep apnoea, diagnosed 2017",
+        "source_page": 2,
+        "name": "obstructive sleep apnoea",
+        "status": "current"
+      },
+      {
+        "evidence": "Hyperlipidaemia, diagnosed 2022",
+        "source_page": 2,
+        "name": "hyperlipidaemia",
+        "status": "current"
+      },
+      {
+        "evidence": "migraine without aura (since 2019)",
+        "source_page": 2,
+        "name": "migraine without aura",
+        "status": "current"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Rosuvastatin 10 mg daily",
+        "source_page": 3,
+        "name": "rosuvastatin",
+        "dose": "10 mg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "Sumatriptan 50 mg as needed",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 28.0",
+      "source_page": 2,
+      "value": 28.0
+    },
+    "smoker_status": {
+      "evidence": "Current smoker, 5 cigarettes/day",
+      "source_page": 2,
+      "value": "current"
+    },
+    "blood_pressure": {
+      "evidence": "BP 116/85",
+      "source_page": 2,
+      "systolic": 116,
+      "diastolic": 85
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Visit: 20 Feb 2026 (insurance medical review)",
+        "source_page": 2,
+        "value": "2026-02-20"
+      },
+      "report_date": {
+        "evidence": "Signed on 28 Feb 2026",
+        "source_page": 3,
+        "value": "2026-02-28"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_03",
+    "prompt": "chain_of_thought",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2011,
+    "output_tokens": 576,
+    "latency_s": 6.62,
+    "cost_usd": 0.001726,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure readings: 133/90 on 04 May 2025 (no mention if repeated after rest), 116/85 on 20 Feb 2026 (most recent, presumably after rest). Report the 116/85 from 20 Feb 2026 as most recent and likely after rest. BMI: only one value given, 28.0 on 20 Feb 2026, use this as most recent. Medications: rosuvastatin 20 mg qd on 04 May 2025, rosuvastatin 10 mg daily on 28 Feb 2026 (current), sumatriptan 50 mg as needed (current). Smoking: current smoker, 5 cigarettes/day on 20 Feb 2026. Diagnoses: obstructive sleep apnoea (diagnosed 2017, no indication of resolution, so current), hyperlipidaemia (diagnosed 2022, current), migraine without aura (since 2019, current). Negated conditions: no history of kidney disease, diabetes or seizures (exclude). Family history excluded. Dates: exam_date 2026-02-20 (most recent visit), report_date 2026-02-28 (fax date and signature date)."
+  }
+}

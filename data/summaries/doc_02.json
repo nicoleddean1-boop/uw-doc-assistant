@@ -2,7 +2,7 @@
   "summary": {
     "bullets": [
       {
-        "text": "The applicant has active migraine without aura since 2019 and obstructive sleep apnea (OSA) since 2017, with no pending investigations or referrals as of 2025-12-04.",
+        "text": "The applicant has active migraine without aura since 2019 and obstructive sleep apnea (OSA) since 2017, treated with Sumatriptan 50 mg PRN.",
         "source_pages": [
           1,
           2
@@ -15,22 +15,22 @@
         ]
       },
       {
-        "text": "Current medication is Sumatriptan 50 mg as needed (PRN).",
+        "text": "Blood pressure was initially 174/100 mmHg, settling to 150/89 mmHg after five minutes of rest on 2025-12-04; height 156 cm, weight 89 kg, BMI 36.6 (increased from BMI 34.0 on 2025-04-08).",
         "source_pages": [
+          1,
           2
         ]
       },
       {
-        "text": "Latest blood pressure on 2025-12-04 was initially 174/100 mmHg, settling to 150/89 mmHg after five minutes rest; height 156 cm, weight 89 kg, BMI 36.6 (previous BMI 34.0 on 2025-04-08).",
+        "text": "Laboratory results from 2025-12-01 include HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L.",
         "source_pages": [
-          2
-        ]
-      },
-      {
-        "text": "The applicant is a never smoker and drinks wine occasionally; laboratory results on 2025-12-01 show HbA1c 5.4%, total cholesterol 4.6 mmol/L, LDL cholesterol 2.4 mmol/L, eGFR 88 mL/min/1.73m2, ALT 24 U/L, and TSH 1.8 mIU/L, all within reference ranges.",
-        "source_pages": [
-          2,
           3
+        ]
+      },
+      {
+        "text": "The applicant is a never smoker and drinks wine occasionally.",
+        "source_pages": [
+          2
         ]
       }
     ]
@@ -57,24 +57,24 @@
     "n_bullets": 5,
     "bullets_ok": true,
     "invalid_or_missing_citations": 0,
-    "numbers_checked": 32,
-    "numbers_unsupported": 1,
+    "numbers_checked": 23,
+    "numbers_unsupported": 0,
     "rest_claims_unsupported": 0,
     "no_conflict_claims_wrong": 0,
     "advice_bullets": 0,
-    "problems": [
-      "'12' not on cited page(s) [2]: Latest blood pressure on 2025-12-04 was initially 174/100 mmHg, settling to 150/89 mmHg after five minutes rest; height 156 cm, weight 89 kg, BMI 36.6 (previous BMI 34.0 on 2025-04-08)."
-    ]
+    "lab_judgements": 0,
+    "problems": []
   },
   "meta": {
     "doc_id": "doc_02",
-    "summary_version": "v3",
+    "summary_version": "v4",
     "model_served": "gpt-4.1-mini-2025-04-14",
     "error": null,
-    "input_tokens": 980,
-    "output_tokens": 280,
-    "latency_s": 3.14,
-    "cost_usd": 0.00084,
-    "cached": true
+    "input_tokens": 1009,
+    "output_tokens": 255,
+    "latency_s": 2.98,
+    "cost_usd": 0.000812,
+    "cached": true,
+    "citations_added": 1
   }
 }

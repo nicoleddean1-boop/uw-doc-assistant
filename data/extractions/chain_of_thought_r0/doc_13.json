@@ -63,7 +63,7 @@
     "latency_s": 4.87,
     "cost_usd": 0.001424,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 03/01/2025: 137/110 mmHg (no mention if repeated after rest); 09/19/2025: 124/98 mmHg (most recent, presumably after rest). Report the most recent BP 124/98 mmHg from 09/19/2025. BMI: only one stated, 22.6 on 09/19/2025, report this as most recent. Medication: Buspirone 10 mg b.i.d. is current as per section 4. Diagnoses: current generalised anxiety disorder diagnosed 2023; past Hodgkin lymphoma 2020 (historical). Smoking: no mention, so null. Dates: exam_date 2025-09-19 (most recent consultation), report_date 2025-09-27. Negated conditions (hepatitis, seizures, stroke) and family history excluded as per rules."
   }

@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from statistics import mean
 from typing import Literal
@@ -29,6 +30,7 @@ class Page(BaseModel):
     method: Literal["text", "ocr"]
     ocr_confidence: float | None = None  # mean word confidence 0-100; None for text pages
     low_conf_words: int = 0  # words Tesseract scored below 60
+    low_conf_tokens: list[str] = []  # those words, so facts quoting them can be flagged
 
 
 class Document(BaseModel):
@@ -57,8 +59,17 @@ def preprocess(img: Image.Image) -> Image.Image:
     return Image.fromarray(((a > otsu_threshold(a)) * 255).astype(np.uint8))
 
 
-def ocr_image(img: Image.Image, lang: str = "eng") -> tuple[str, float, int]:
-    """Return (text, mean word confidence, number of low-confidence words) for one image."""
+LOW_CONF = 60
+_UNIT_FIX = re.compile(r"(?<=\d)(\s?)meg\b")  # "100meg" -> "100mcg": 'meg' is not a unit
+
+
+def fix_ocr_units(text: str) -> str:
+    """OCR often reads 'mcg' as 'meg'; after a number it can only mean micrograms."""
+    return _UNIT_FIX.sub(r"\1mcg", text)
+
+
+def ocr_image(img: Image.Image, lang: str = "eng") -> tuple[str, float, int, list[str]]:
+    """Return (text, mean word confidence, number and list of low-confidence words)."""
     data = pytesseract.image_to_data(
         img, lang=lang, config="--psm 3", output_type=pytesseract.Output.DICT
     )
@@ -70,8 +81,14 @@ def ocr_image(img: Image.Image, lang: str = "eng") -> tuple[str, float, int]:
         if word.strip():
             key = (data["block_num"][i], data["par_num"][i], data["line_num"][i])
             lines.setdefault(key, []).append(word)
-    text = "\n".join(" ".join(ws) for _, ws in sorted(lines.items()))
-    return text, round(mean(confs), 1) if confs else 0.0, sum(c < 60 for c in confs)
+    text = fix_ocr_units("\n".join(" ".join(ws) for _, ws in sorted(lines.items())))
+    low_tokens = [
+        fix_ocr_units(w.strip())
+        for w, c in zip(data["text"], data["conf"], strict=True)
+        if w.strip() and 0 <= float(c) < LOW_CONF
+    ]
+    mean_conf = round(mean(confs), 1) if confs else 0.0
+    return text, mean_conf, len(low_tokens), low_tokens
 
 
 def ingest_pdf(path: Path, dpi: int = 300, lang: str = "eng", clean: bool = True) -> Document:
@@ -86,7 +103,7 @@ def ingest_pdf(path: Path, dpi: int = 300, lang: str = "eng", clean: bool = True
             img = raster[i].render(scale=dpi / 72).to_pil().convert("L")
             if clean:
                 img = preprocess(img)
-            ocr_text, conf, low = ocr_image(img, lang)
+            ocr_text, conf, low, low_tokens = ocr_image(img, lang)
             pages.append(
                 Page(
                     page_no=i + 1,
@@ -94,6 +111,7 @@ def ingest_pdf(path: Path, dpi: int = 300, lang: str = "eng", clean: bool = True
                     method="ocr",
                     ocr_confidence=conf,
                     low_conf_words=low,
+                    low_conf_tokens=low_tokens,
                 )
             )
     raster.close()

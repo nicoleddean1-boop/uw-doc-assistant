@@ -1,0 +1,112 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "obstructive sleep apnoea (since 2010)",
+        "source_page": 1,
+        "name": "obstructive sleep apnoea",
+        "status": "current"
+      },
+      {
+        "evidence": "DM2, diagnosed 2020",
+        "source_page": 1,
+        "name": "type 2 diabetes mellitus",
+        "status": "current"
+      },
+      {
+        "evidence": "underactive thyroid (since 2022)",
+        "source_page": 1,
+        "name": "underactive thyroid",
+        "status": "current"
+      },
+      {
+        "evidence": "high blood pressure, diagnosed 2010",
+        "source_page": 1,
+        "name": "hypertension",
+        "status": "current"
+      },
+      {
+        "evidence": "DVT 2008, completed 6 months anticoagulation",
+        "source_page": 1,
+        "name": "deep vein thrombosis",
+        "status": "past"
+      },
+      {
+        "evidence": "community-acquired pneumonia 2012, resolved",
+        "source_page": 1,
+        "name": "community-acquired pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "metformin 500 mg BID",
+        "source_page": 2,
+        "name": "metformin",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "levothyroxine 50 mcg once daily",
+        "source_page": 2,
+        "name": "levothyroxine",
+        "dose": "50 mcg",
+        "frequency": "qd"
+      },
+      {
+        "evidence": "lisinopril 20 mg once daily",
+        "source_page": 2,
+        "name": "lisinopril",
+        "dose": "20 mg",
+        "frequency": "qd"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 33.1",
+      "source_page": 2,
+      "value": 33.1
+    },
+    "smoker_status": {
+      "evidence": "Non-smoker, never used tobacco",
+      "source_page": 2,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "blood pressure was 151/85 mmHg",
+      "source_page": 2,
+      "systolic": 151,
+      "diastolic": 85
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "last reviewed them in clinic on 08/28/2025",
+        "source_page": 1,
+        "value": "2025-08-28"
+      },
+      "report_date": {
+        "evidence": "Date: 09/02/2025",
+        "source_page": 1,
+        "value": "2025-09-02"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_06",
+    "prompt": "few_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2480,
+    "output_tokens": 672,
+    "latency_s": 7.45,
+    "cost_usd": 0.002067,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

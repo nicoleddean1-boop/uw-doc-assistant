@@ -22,8 +22,9 @@ summary that cites pages.
 ## Human in the loop
 - Every fact shows its quote and page, so it can be checked in one step; the app highlights the
   quote in the page text and shows the original page image.
-- Facts that fail the grounding check are marked "check"; missing key data (BMI, BP, smoking)
-  becomes an explicit "request evidence" flag instead of a guess.
+- Facts that fail the grounding check are marked "check"; facts whose quote contains a word OCR
+  read with low confidence are marked "OCR uncertain: check the page image"; missing key data (BMI,
+  BP, smoking) becomes an explicit "request evidence" flag instead of a guess.
 - Risk rules are transparent and versioned in code; flags cite the pages they rely on.
 - Suggested operating practice: underwriters confirm or correct each fact; corrections are logged
   and sampled for quality review; low OCR-confidence pages (confidence and error rate correlate,
@@ -48,8 +49,8 @@ summary that cites pages.
 ## Performance (synthetic, 15 reports; details in docs/evaluation.md)
 | | Best prompt (chain-of-thought) |
 |---|---|
-| Field-level F1 | 0.988 (95% CI 0.964-1.000) |
-| F1 on text PDFs / on scans | 1.000 / 0.962 |
+| Field-level F1 | 0.994 (95% CI 0.982-1.000) |
+| F1 on text PDFs / on scans | 1.000 / 0.981 |
 | Hallucination rate (ungrounded facts) | 0.0% (0 of 171) |
 | Run-to-run consistency | 14 of 15 reports identical over 3 runs |
 | Risk flags vs truth | 18 of 18 |
@@ -58,7 +59,7 @@ summary that cites pages.
 ## Known failure modes
 | Failure | Example seen | Mitigation |
 |---|---|---|
-| OCR turns a number into another plausible number | `100mcg` → `400meg`, extracted as is | denoising; OCR confidence routing; human check of quotes |
+| OCR turns a number into another plausible number | `100mcg` → `400mcg`, extracted as is | denoising; unit rule (meg → mcg); facts quoting a low-confidence OCR word are flagged "check the page image" (caught 1 of 1); human check |
 | Superseded or planned value taken as current | old pantoprazole dose listed (zero-shot) | rules in prompt; trap tests; chain-of-thought prompt |
 | Duplicates across visits | condition listed from both visits (few-shot) | duplicate detection in evaluation; prompt tuning |
 | Missed past condition | "PMH: pneumonia in 2006" | recall tracked per field; underwriter reads full report |

@@ -119,3 +119,19 @@ def trap_kind(fp: dict, distractors: list[dict]) -> str | None:
         if hit:
             return d["kind"]
     return None
+
+
+def mark_ocr_uncertain(grounding: list[dict], low_conf_tokens_per_page: list[list[str]]) -> None:
+    """Add `ocr_uncertain` to each grounding row: its quote contains a word that OCR read with low
+    confidence on the cited page (e.g. '400mcg' at confidence 23). Only words with a digit count:
+    a doubtful number matters, a doubtful quote mark does not. Such facts must be checked against
+    the page image by a person."""
+    for r in grounding:
+        p = r["source_page"]
+        toks = low_conf_tokens_per_page[p - 1] if 1 <= p <= len(low_conf_tokens_per_page) else []
+        words = set(re.findall(r"\S+", norm(r["evidence"])))
+        r["ocr_uncertain"] = any(
+            norm(t) in words or norm(t) in norm(r["evidence"])
+            for t in toks
+            if any(ch.isdigit() for ch in t)
+        )

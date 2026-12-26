@@ -2,9 +2,25 @@
 
 An LLM judge is itself an unverified model, so its verdicts are checked against the documents.
 The builder (Claude) checked them first; **Nicole: please confirm or correct the last column**
-of the v3 tables (the current summaries).
+of the v4 tables (the current summaries).
 
-## Current summaries (prompt v3): 72 supported, 3 partially supported, 0 unsupported
+## Current summaries (prompt v4): 74 supported, 1 partially supported, 0 unsupported
+| Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
+|---|---|---|---|---|
+| doc_15 #1 | GERD treated with pantoprazole 40 mg and omeprazole 20 mg | unclear if both are taken | **Judge wrong.** "Current meds" on page 2 lists both. (It made the same objection on v1 and v3.) | |
+
+5 random "supported" v4 bullets (seed 42), all checked as correct by the builder:
+| Doc | Bullet | Builder's check | Nicole |
+|---|---|---|---|
+| doc_03 #5 | Current smoker, 5 cigarettes/day as of 20 Feb 2026; good exercise tolerance | Supported | |
+| doc_01 #4 | Past pneumonia (2002); no history of hepatitis, cancer or stroke | Supported (negations correct) | |
+| doc_08 #1 | CAD (2020), depression (since 2010), appendectomy (2017) | Supported | |
+| doc_07 #2 | Buspirone 10 mg bid, apixaban 5 mg bid, metoprolol 25 mg bid, empagliflozin 10 mg qd; empagliflozin dose adjusted | Supported | |
+| doc_06 #4 | Latest BP 151/85 on 08/28/2025; 192 cm, 122 kg, BMI 33.1 | Supported (date page added automatically) | |
+
+## History
+
+### v3: 72 supported, 3 partially supported, 0 unsupported
 | Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
 |---|---|---|---|---|
 | doc_06 #5 | Labs HbA1c 7.6% … "all within or near reference ranges" | HbA1c 7.6% is above < 5.7% | **Judge right.** Overstated; the summary should not interpret the labs. | |
@@ -20,12 +36,12 @@ of the v3 tables (the current summaries).
 | doc_07 #4 | Current smoker, 1 pack per day for 14 years; good exercise tolerance | Supported | |
 | doc_07 #1 | GAD (2016), AF (since 2013), T2DM (since 2019) | Supported | |
 
-Across all three summary versions the judge's flags were often its own errors (v1: 3 of 5;
-v2: 1 of 3; v3: 2 of 3), and in v1 it missed most of the "after rest" and "no conflicts"
+Across the summary versions the judge's flags were often its own errors (v1: 3 of 5; v2: 1 of 3;
+v3: 2 of 3; v4: 1 of 1), and in v1 it missed most of the "after rest" and "no conflicts"
 problems that a simple rule-based check found (12 problem bullets). Use the judge to triage, never
 as the final word.
 
-## History: original summaries (prompt v1): 70 supported, 5 partially supported, 0 unsupported
+### Original summaries (prompt v1): 70 supported, 5 partially supported, 0 unsupported
 ### v1: the 5 bullets the judge marked "partially supported"
 | Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
 |---|---|---|---|---|

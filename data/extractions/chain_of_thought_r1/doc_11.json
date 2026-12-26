@@ -127,7 +127,7 @@
     "latency_s": 8.93,
     "cost_usd": 0.002128,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 182/96 on 03/16/2024 (routine review), 156/91 on 05/20/2025 (insurance medical review). The most recent reading is 156/91 on 05/20/2025, which is after rest (routine for insurance medical review). BMI: only one BMI stated, 24.1 on 05/20/2025. Medications: Current meds listed on page 3 (05/20/2025 visit) are Losartan 50mg qd, Lisinopril 10mg once daily, Buspirone 10 mg BID, Pantoprazole 40 mg once daily, Omeprazole 20mg once daily, Clopidogrel 75 mg qd, Aspirin 81 mg once daily. The note says lisinopril dose adjusted since last visit; list above is current. Diagnoses: hypertension (current, since 2021), generalised anxiety disorder (current, diagnosed 2014), gastroesophageal reflux disease (GERD) (current, since 2024), coronary artery disease (current, diagnosed 2019), distal radius fracture (past, 2004). Negations: no history of diabetes, cancer or kidney disease (excluded). Smoking: never smoker (page 2). Dates: exam_date is 2025-05-20 (most recent visit), report_date is 2025-05-30 (signed date)."
   }

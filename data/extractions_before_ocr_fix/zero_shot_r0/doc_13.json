@@ -1,0 +1,70 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "generalised anxiety disorder, diagnosed 2023",
+        "source_page": 1,
+        "name": "generalised anxiety disorder",
+        "status": "current"
+      },
+      {
+        "evidence": "hx Hodgkin lymphoma (2020)",
+        "source_page": 1,
+        "name": "hodgkin lymphoma",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Buspirone 10 mg b.i.d.",
+        "source_page": 2,
+        "name": "buspirone",
+        "dose": "10 mg",
+        "frequency": "bid"
+      }
+    ],
+    "bmi": {
+      "evidence": "BMI 22.6",
+      "source_page": 2,
+      "value": 22.6
+    },
+    "smoker_status": null,
+    "blood_pressure": {
+      "evidence": "124/98 mmHg",
+      "source_page": 2,
+      "systolic": 124,
+      "diastolic": 98
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "Most recent consultation: 09/19/2025",
+        "source_page": 1,
+        "value": "2025-09-19"
+      },
+      "report_date": {
+        "evidence": "Date of report: 09/27/2025",
+        "source_page": 3,
+        "value": "2025-09-27"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_13",
+    "prompt": "zero_shot",
+    "repeat": 0,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 1757,
+    "output_tokens": 227,
+    "latency_s": 2.85,
+    "cost_usd": 0.001066,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": null
+  }
+}

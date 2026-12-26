@@ -6,6 +6,7 @@
       "text": "<CLINIC>\n<STREET_ADDRESS> | Tel <PHONE_NUMBER>\nDate: 04/20/2026\nRe: <PERSON>, DOB <DATE_OF_BIRTH>, <MRN>, policy <POLICY_NUMBER>\nAddress: <STREET_ADDRESS>. Tel <PHONE_NUMBER>.\nDear Underwriting Team,\nThank you for your request for a medical report. I have known this patient since 02/22/2025 and last reviewed them in\nclinic on 04/18/2026.\nHer active problems are: MDD, diagnosed 2014; type 2 diabetes mellitus, diagnosed 2017; AFib (since 2024).\nShe has no history of seizures, COPD or cancer.\nCONFIDENTIAL - DOC_14 Page 1 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "CLINIC",
@@ -119,6 +120,7 @@
       "text": "Her current medications are: sertraline 100 mg OD, escitalopram 10 mg qd, Metformin 1000mg twice daily, Empagliflozin\n10 mg once daily, apixaban 5 mg twice daily, Metoprolol 25mg BID.\nOn examination her blood pressure was 137/78 mmHg, pulse 74 regular.\nHt 164 cm, Wt 61 kg (BMI 22.7).\nSocial history: Ex-smoker, quit 2024 (20 pack-years). Alcohol: none.\nFamily history: Sister: multiple sclerosis; Brother: type 1 diabetes.\nIn summary, the conditions above are reasonably controlled and I am not aware of any pending investigations or referrals.\nPlease contact me if you require further detail.\nYours sincerely,\nDr <PERSON>, General <PERSON>\nCONFIDENTIAL - DOC_14 Page 2 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": [
         {
           "entity": "PERSON",
@@ -141,6 +143,7 @@
       "text": "LABORATORY RESULTS\nCollected 04/15/2026. Fasting sample.\nTest Result Reference range\nHbA1c 7.6 % < 5.7 %\nTotal cholesterol 4.6 mmol/L < 5.0 mmol/L\nLDL cholesterol 2.4 mmol/L < 3.0 mmol/L\neGFR 88 mL/min/1.73m2 > 60\nALT 24 U/L 7-56 U/L\nTSH 1.8 mIU/L 0.4-4.0 mIU/L\nResults reviewed by the attending physician. No critical values.\nCONFIDENTIAL - DOC_14 Page 3 of 3",
       "method": "text",
       "ocr_confidence": null,
+      "low_conf_tokens": [],
       "spans": []
     }
   ]

@@ -96,7 +96,7 @@
     "latency_s": 7.29,
     "cost_usd": 0.001747,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: June 5, 2024: 133/108; February 20, 2025: 118/96 (most recent). Use 118/96 as blood pressure. BMI: no BMI mentioned. Medications: empagliflozin 20 mg qd on June 5, 2024; empagliflozin 10 mg OD (once daily) on February 28, 2025 (current). Buspirone 10 mg bid, Apixaban 5 mg BID, Metoprolol 25 mg twice daily all current as of February 28, 2025. Smoking: \"Tobacco: yes, 1 ppd x 14 yrs\" on February 20, 2025 indicates current smoker. Diagnoses: generalized anxiety disorder (GAD) current, atrial fibrillation (AFib) current, type 2 diabetes mellitus (T2DM) current. Pneumonia in 2006 is past. No negated conditions or family history to include. Dates: exam_date is February 20, 2025 (most recent visit), report_date is February 28, 2025 (signed date)."
   }

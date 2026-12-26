@@ -82,12 +82,12 @@
     "model_served": "gpt-4.1-mini-2025-04-14",
     "stop_reason": "stop",
     "error": null,
-    "input_tokens": 1827,
+    "input_tokens": 1814,
     "output_tokens": 349,
-    "latency_s": 6.44,
-    "cost_usd": 0.001289,
+    "latency_s": 4.04,
+    "cost_usd": 0.001284,
     "temperature_sent": 0,
-    "cached": true,
+    "cached": false,
     "invalid_pages": 0,
     "reasoning": null
   }

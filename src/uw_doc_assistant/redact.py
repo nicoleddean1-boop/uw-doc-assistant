@@ -211,6 +211,7 @@ class RedactedPage(BaseModel):
     text: str
     method: str
     ocr_confidence: float | None = None
+    low_conf_tokens: list[str] = []  # uncertain OCR words still present after redaction
     spans: list[RedactedSpan] = []  # what was removed (kept locally for audit; never sent out)
 
 
@@ -294,6 +295,9 @@ def redact_document(doc: Document, threshold: float = 0.5) -> RedactedDocument:
                 method=p.method,
                 ocr_confidence=p.ocr_confidence,
                 spans=spans,
+                low_conf_tokens=[
+                    t for t in p.low_conf_tokens if re.search(rf"(?<!\w){re.escape(t)}(?!\w)", text)
+                ],
             )
         )
     return RedactedDocument(doc_id=doc.doc_id, pages=pages)

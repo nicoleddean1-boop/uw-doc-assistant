@@ -74,7 +74,7 @@
     "latency_s": 5.01,
     "cost_usd": 0.001584,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 157/74 on 2025-10-10 (insurance medical review), no repeat reading after rest mentioned, so use this as most recent. BMI readings: 20.6 on 2024-06-08, 24.0 on 2025-10-10; use 24.0 as most recent. Medications: omeprazole 20 mg once daily and pantoprazole 40 mg qd are current as per note on page 2. Diagnoses: GERD (gastroesophageal reflux disease) current, diagnosed 2019; DVT (deep vein thrombosis) past, 2002 with completed treatment. Smoking: current smoker, 5 cigarettes/day as of 2025-10-10. Dates: exam_date 2025-10-10 (most recent visit), report_date 2025-10-27 (signed date). Negated conditions and family history excluded as per rules."
   }

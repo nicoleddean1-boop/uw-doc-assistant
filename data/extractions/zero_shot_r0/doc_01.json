@@ -37,33 +37,33 @@
         "evidence": "Omeprazole 20mg \"once daily",
         "source_page": 3,
         "name": "omeprazole",
-        "dose": "20mg",
+        "dose": "20 mg",
         "frequency": "qd"
       },
       {
         "evidence": "naproxen 500mg bid",
         "source_page": 3,
         "name": "naproxen",
-        "dose": "500mg",
+        "dose": "500 mg",
         "frequency": "bid"
       },
       {
-        "evidence": "Albuterol inhaler ~ 400meg as needed",
+        "evidence": "Albuterol inhaler ~ 400mcg as needed",
         "source_page": 3,
         "name": "albuterol",
-        "dose": "400meg",
+        "dose": "400 mcg",
         "frequency": "prn"
       },
       {
-        "evidence": "Fluticasone 110 meg \u201cbid",
+        "evidence": "Fluticasone 110 mcg \u201cbid",
         "source_page": 3,
         "name": "fluticasone",
-        "dose": "110 meg",
+        "dose": "110 mcg",
         "frequency": "bid"
       }
     ],
     "bmi": {
-      "evidence": "08/15/2025 Ht 192 cm, Wt 83 kg BMI 22.5",
+      "evidence": "BMI 22.5",
       "source_page": 3,
       "value": 22.5
     },
@@ -73,7 +73,7 @@
       "value": "never"
     },
     "blood_pressure": {
-      "evidence": "08/15/2025 Ht 192 cm, Wt 83 kg BMI 22.5 142/90 mmHg",
+      "evidence": "142/90 mmHg",
       "source_page": 3,
       "systolic": 142,
       "diastolic": 90
@@ -101,10 +101,10 @@
     "model_served": "gpt-4.1-mini-2025-04-14",
     "stop_reason": "stop",
     "error": null,
-    "input_tokens": 2031,
-    "output_tokens": 467,
-    "latency_s": 6.61,
-    "cost_usd": 0.00156,
+    "input_tokens": 2033,
+    "output_tokens": 431,
+    "latency_s": 6.85,
+    "cost_usd": 0.001503,
     "temperature_sent": 0,
     "cached": false,
     "invalid_pages": 0,

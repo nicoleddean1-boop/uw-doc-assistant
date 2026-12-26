@@ -1,0 +1,87 @@
+{
+  "extraction": {
+    "diagnoses": [
+      {
+        "evidence": "Her active problems are: OA (since 2019); migraine without aura (since 2019).",
+        "source_page": 2,
+        "name": "osteoarthritis",
+        "status": "current"
+      },
+      {
+        "evidence": "Her active problems are: OA (since 2019); migraine without aura (since 2019).",
+        "source_page": 2,
+        "name": "migraine without aura",
+        "status": "current"
+      },
+      {
+        "evidence": "In the past she has had pneumonia in 2001.",
+        "source_page": 2,
+        "name": "pneumonia",
+        "status": "past"
+      }
+    ],
+    "medications": [
+      {
+        "evidence": "Her current medications are: naproxen 500mg BID",
+        "source_page": 3,
+        "name": "naproxen",
+        "dose": "500 mg",
+        "frequency": "bid"
+      },
+      {
+        "evidence": "Her current medications are: ... Sumatriptan 50 mg PRN.",
+        "source_page": 3,
+        "name": "sumatriptan",
+        "dose": "50 mg",
+        "frequency": "prn"
+      }
+    ],
+    "bmi": {
+      "evidence": "Ht 172 cm, Wt 108 kg (BMI 36.5).",
+      "source_page": 3,
+      "value": 36.5
+    },
+    "smoker_status": {
+      "evidence": "Social history: Non-smoker, never used tobacco.",
+      "source_page": 3,
+      "value": "never"
+    },
+    "blood_pressure": {
+      "evidence": "On examination her blood pressure was 121/73 mmHg",
+      "source_page": 3,
+      "systolic": 121,
+      "diastolic": 73
+    },
+    "dates": {
+      "exam_date": {
+        "evidence": "last reviewed them in clinic on 03 Jun 2025.",
+        "source_page": 2,
+        "value": "2025-06-03"
+      },
+      "report_date": {
+        "evidence": "Date: 12 Jun 2025",
+        "source_page": 2,
+        "value": "2025-06-12"
+      }
+    }
+  },
+  "meta": {
+    "doc_id": "doc_10",
+    "prompt": "chain_of_thought",
+    "repeat": 2,
+    "prompt_version": "v1",
+    "provider": "openai",
+    "model_requested": "gpt-4.1-mini",
+    "model_served": "gpt-4.1-mini-2025-04-14",
+    "stop_reason": "stop",
+    "error": null,
+    "input_tokens": 2193,
+    "output_tokens": 515,
+    "latency_s": 5.57,
+    "cost_usd": 0.001701,
+    "temperature_sent": 0,
+    "cached": false,
+    "invalid_pages": 0,
+    "reasoning": "Blood pressure reading is 121/73 mmHg taken on 03 Jun 2025 (last visit). BMI is 36.5 from the same visit. Medications currently are naproxen 500 mg BID and sumatriptan 50 mg PRN; a planned dose increase for sumatriptan is mentioned but not current. Diagnoses current: osteoarthritis (OA) since 2019, migraine without aura since 2019; past pneumonia in 2001. Smoking status is never smoker. No kidney disease, cancer, or stroke (negated). Dates: exam_date 2025-06-03 (last review), report_date 2025-06-12 (date of report)."
+  }
+}

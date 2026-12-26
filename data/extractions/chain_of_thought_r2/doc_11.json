@@ -127,7 +127,7 @@
     "latency_s": 8.25,
     "cost_usd": 0.00215,
     "temperature_sent": 0,
-    "cached": false,
+    "cached": true,
     "invalid_pages": 0,
     "reasoning": "Blood pressure readings: 182/96 on 03/16/2024 (routine review), 156/91 on 05/20/2025 (insurance medical review). The most recent reading is 156/91 on 05/20/2025, so this will be reported. BMI: 24.1 on 05/20/2025. Medications listed on 05/20/2025 are current, including lisinopril 10 mg once daily (dose adjusted since last visit), losartan 50 mg qd, buspirone 10 mg BID, pantoprazole 40 mg once daily, omeprazole 20 mg once daily, clopidogrel 75 mg qd, aspirin 81 mg once daily. Smoking status: \"Never smoker\" on 05/20/2025, so 'never' will be reported. Diagnoses current: hypertension (high blood pressure since 2021), generalized anxiety disorder (diagnosed 2014), gastroesophageal reflux disease (GERD) since 2024, coronary artery disease (diagnosed 2019). Past diagnosis: distal radius fracture (2004). Negated conditions: no diabetes, no cancer, no kidney disease (excluded). Family history excluded. Dates: exam_date 2025-05-20 (most recent visit), report_date 2025-05-30 (signed date)."
   }
