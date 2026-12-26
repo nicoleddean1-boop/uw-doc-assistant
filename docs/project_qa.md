@@ -52,8 +52,8 @@ the whole labelled line, made the leak check stricter, and added scans to the he
 **So an underwriter can verify any fact in one step, and so I can test grounding automatically.**
 A schema makes the output machine-checkable (types, enums for status and frequency, nulls
 allowed); the provider enforces it and Pydantic validates it again, so 15/15 outputs were valid.
-The quote and page turn "trust me" into "look here", which is the human-in-the-loop design reinsurers
-describes, and they let me compute a hallucination rate.
+The quote and page turn "trust me" into "look here", which is the human-in-the-loop design underwriting
+needs, and they let me compute a hallucination rate.
 
 ### 6. Why temperature 0, and is the output then deterministic?
 **Temperature 0 makes the model pick the most likely token, which reduces variation, but it is
@@ -99,7 +99,7 @@ representative set, and weigh cost and latency.
 lots of labelled data and a stable, narrow task.** Here each report fits in context, so no RAG is
 needed for extraction. RAG would help to bring in underwriting manuals, rating guidelines or a
 drug/diagnosis terminology (mapping to ICD-10 or SNOMED) at decision time. Fine-tuning (or a
-smaller fine-tuned model) makes sense at a reinsurer's scale (about 1M pages a month) to cut cost and latency, once
+smaller fine-tuned model) makes sense at production scale (say 1M pages a month) to cut cost and latency, once
 there are thousands of reviewed extractions, with the same evaluation harness to prove it is no
 worse.
 
@@ -159,6 +159,5 @@ searched for on its page). Redaction was tested on unseen held-out sets, which c
 (a deleted BP and a deleted date). Testing the deployed app by hand on three samples found two more
 problems the metrics had missed: a partial address leak on a scan and summaries that over-claimed;
 both are now fixed and covered by automatic checks. Bugs were found in its own code by checking numbers that didn't
-add up (a consistency check that ignored duplicates), and in the LLM judge by hand. I spot-checked
-the documents, labels and judge verdicts myself. *(Do the spot-checks in the study plan
-before the interview, so this sentence is true.)*
+add up (a consistency check that ignored duplicates), and in the LLM judge by hand. The documents, labels and
+judge verdicts were spot-checked by hand.

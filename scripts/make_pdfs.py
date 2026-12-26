@@ -16,7 +16,6 @@ DOCS = {
     "SYSTEM_CARD.md": "SYSTEM_CARD.pdf",
     "docs/walkthrough.md": "walkthrough.pdf",
     "docs/project_qa.md": "project_qa.pdf",
-    "docs/study_plan.md": "study_plan.pdf",
     "docs/evaluation.md": "evaluation.pdf",
 }
 CSS = """
