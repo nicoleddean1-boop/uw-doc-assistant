@@ -14,18 +14,23 @@ from __future__ import annotations
 import html
 import json
 import re
+import sys
 import tempfile
 from pathlib import Path
 
-import pandas as pd
-import pypdfium2 as pdfium
-import streamlit as st
+# Always import the project code from this repository's src/ folder, never from an older copy
+# installed in the environment (Streamlit Cloud does not always reinstall it after a push).
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from uw_doc_assistant.config import ROOT, load_config
-from uw_doc_assistant.evaluation.grounding import ground_extraction, mark_ocr_uncertain
-from uw_doc_assistant.evaluation.metrics import score_document
-from uw_doc_assistant.labels import DocLabel
-from uw_doc_assistant.rules import evaluate_rules, flags_as_dicts
+import pandas as pd  # noqa: E402
+import pypdfium2 as pdfium  # noqa: E402
+import streamlit as st  # noqa: E402
+
+from uw_doc_assistant.config import ROOT, load_config  # noqa: E402
+from uw_doc_assistant.evaluation.grounding import ground_extraction, mark_ocr_uncertain  # noqa: E402
+from uw_doc_assistant.evaluation.metrics import score_document  # noqa: E402
+from uw_doc_assistant.labels import DocLabel  # noqa: E402
+from uw_doc_assistant.rules import evaluate_rules, flags_as_dicts  # noqa: E402
 
 st.set_page_config(page_title="Underwriting document assistant (synthetic)", layout="wide")
 CFG = load_config()
