@@ -1,16 +1,16 @@
 # LLM-as-judge: spot-check sheet
 
 An LLM judge is itself an unverified model, so its verdicts are checked against the documents.
-The builder (Claude) checked them first; **Nicole: please confirm or correct the last column**
+The builder (Claude) checked them first; a human reviewer confirms or corrects the last column
 of the v4 tables (the current summaries).
 
 ## Current summaries (prompt v4): 74 supported, 1 partially supported, 0 unsupported
-| Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
+| Doc | Bullet (short) | Judge's reason | Builder's check | Reviewer |
 |---|---|---|---|---|
 | doc_15 #1 | GERD treated with pantoprazole 40 mg and omeprazole 20 mg | unclear if both are taken | **Judge wrong.** "Current meds" on page 2 lists both. (It made the same objection on v1 and v3.) | |
 
 5 random "supported" v4 bullets (seed 42), all checked as correct by the builder:
-| Doc | Bullet | Builder's check | Nicole |
+| Doc | Bullet | Builder's check | Reviewer |
 |---|---|---|---|
 | doc_03 #5 | Current smoker, 5 cigarettes/day as of 20 Feb 2026; good exercise tolerance | Supported | |
 | doc_01 #4 | Past pneumonia (2002); no history of hepatitis, cancer or stroke | Supported (negations correct) | |
@@ -21,14 +21,14 @@ of the v4 tables (the current summaries).
 ## History
 
 ### v3: 72 supported, 3 partially supported, 0 unsupported
-| Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
+| Doc | Bullet (short) | Judge's reason | Builder's check | Reviewer |
 |---|---|---|---|---|
 | doc_06 #5 | Labs HbA1c 7.6% … "all within or near reference ranges" | HbA1c 7.6% is above < 5.7% | **Judge right.** Overstated; the summary should not interpret the labs. | |
 | doc_02 #5 | Never smoker; labs … "all within reference ranges" | its own explanation ends "so this is supported" | **Judge wrong** (inconsistent verdict). All values are inside the printed ranges. | |
 | doc_11 #5 | Labs … "all within reference ranges" | says the document only states "No critical values" | **Judge wrong.** The lab table prints each range and every value is inside it. | |
 
 5 random "supported" v3 bullets (seed 42), all checked as correct by the builder:
-| Doc | Bullet | Builder's check | Nicole |
+| Doc | Bullet | Builder's check | Reviewer |
 |---|---|---|---|
 | doc_04 #1 | GAD (2023), acid reflux (2022), hypothyroidism (2008), on buspirone, pantoprazole, levothyroxine | Supported | |
 | doc_01 #4 | 08/15/2025: 192 cm, 83 kg, BMI 22.5, BP 142/90; earlier 03/14/2024: 187 cm, 66 kg, BMI 18.9, BP 142/90 | Supported (scan; both table rows) | |
@@ -43,7 +43,7 @@ as the final word.
 
 ### Original summaries (prompt v1): 70 supported, 5 partially supported, 0 unsupported
 ### v1: the 5 bullets the judge marked "partially supported"
-| Doc | Bullet (short) | Judge's reason | Builder's check | Nicole |
+| Doc | Bullet (short) | Judge's reason | Builder's check | Reviewer |
 |---|---|---|---|---|
 | doc_05 #4 | "Latest BP … **after rest** is 160/92" | "after rest" is not in the document | **Judge right.** The APS table gives one reading with no rest mentioned; the summary added a detail. | |
 | doc_06 #5 | Non-smoker; lab values HbA1c 7.6% … TSH 3.1 | complains about BP "after rest" | **Judge wrong.** The bullet has no blood pressure; every value matches the lab page. | |
@@ -54,7 +54,7 @@ as the final word.
 Builder's tally: 1 right, 1 borderline, 3 judge errors.
 
 ### v1: 5 random "supported" bullets (seed 42)
-| Doc | Bullet | Builder's check | Nicole |
+| Doc | Bullet | Builder's check | Reviewer |
 |---|---|---|---|
 | doc_03 #5 | BP 133/90 on 4 May 2025 and 116/85 on 20 Feb 2026; rosuvastatin adjusted downward; no kidney disease, diabetes or seizures | Supported (20 mg → 10 mg; negations correct) | |
 | doc_01 #4 | 08/15/2025: 192 cm, 83 kg, BMI 22.5, BP 142/90; same BP on 03/14/2024 | Supported (scanned doc; both table rows) | |

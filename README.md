@@ -79,7 +79,7 @@ Deployment to Streamlit Community Cloud and Docker: [docs/deploy.md](docs/deploy
 | [docs/ocr.md](docs/ocr.md) · [docs/redaction.md](docs/redaction.md) | OCR study; PII and GDPR |
 | [docs/extraction.md](docs/extraction.md) · [docs/summary_rules.md](docs/summary_rules.md) | phases 4-5 |
 | [docs/evaluation.md](docs/evaluation.md) · [docs/judge_spotcheck.md](docs/judge_spotcheck.md) | phase 6 |
-| [docs/walkthrough.md](docs/walkthrough.md) · [docs/project_qa.md](docs/project_qa.md) | talk script; interview Q&A |
+| [docs/walkthrough.md](docs/walkthrough.md) · [docs/design_faq.md](docs/design_faq.md) | project walkthrough; design decisions and FAQ |
 | [docs/pdf/](docs/pdf/) | PDF versions of the main documents |
 
 ## Limits
@@ -99,4 +99,4 @@ Deployment to Streamlit Community Cloud and Docker: [docs/deploy.md](docs/deploy
   within minutes. Both are now covered by automatic checks.
 
 Built with Claude Code as the coding assistant; every number above comes from code that ran in this
-repository, and the checks used are described in [docs/project_qa.md](docs/project_qa.md) (Q18).
+repository, and the checks used are described in [docs/design_faq.md](docs/design_faq.md) (Q18).

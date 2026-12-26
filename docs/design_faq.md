@@ -1,11 +1,11 @@
-# Interview questions and model answers
+# Design decisions and FAQ
 
 All numbers come from code that ran in this repository (synthetic data, 15 reports, 171 true facts,
-`gpt-4.1-mini`, temperature 0). Say them in your own words; the bold line is the short version.
+`gpt-4.1-mini`, temperature 0). The bold line under each question is the short answer.
 
 ---
 
-### 1. Walk me through the project in three minutes.
+### 1. What is the project, in three minutes?
 **See [walkthrough.md](walkthrough.md).** Short version: synthetic reports with planted traps →
 OCR → Presidio redaction → schema-constrained extraction with quote and page per fact → rules for
 flags, cited summary → evaluation. Best prompt F1 0.994, 0% hallucinated facts, 14/15 reports
@@ -151,13 +151,13 @@ page, the flags with the pages they rely on, and the summary. They confirm or co
 missing data becomes a "request evidence" flag. Corrections are logged, which gives new labels
 for evaluation and later fine-tuning, and the decision is always theirs.
 
-### 18. Did you use AI tools to build it, and how did you check their output?
-**Yes: I used Claude Code as a coding assistant, and I checked everything with tests and data, not
-trust.** 84 automated tests (schema, grounding, metrics, redaction, rules, app), CI on every
+### 18. Were AI tools used to build it, and how was their output checked?
+**Yes: Claude Code was used as a coding assistant, and everything was checked with tests and data,
+not trust.** 88 automated tests (schema, grounding, metrics, redaction, rules, app), CI on every
 push, and tests that never call a real LLM. Labels are verified by construction (every quote
 searched for on its page). Redaction was tested on unseen held-out sets, which caught real bugs
 (a deleted BP and a deleted date). Testing the deployed app by hand on three samples found two more
 problems the metrics had missed: a partial address leak on a scan and summaries that over-claimed;
 both are now fixed and covered by automatic checks. Bugs were found in its own code by checking numbers that didn't
-add up (a consistency check that ignored duplicates), and in the LLM judge by hand. The documents, labels and
-judge verdicts were spot-checked by hand.
+add up (a consistency check that ignored duplicates). The LLM judge's verdicts were checked against
+the documents (`docs/judge_spotcheck.md`), which found several judge errors.

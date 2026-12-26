@@ -15,7 +15,7 @@ DOCS = {
     "README.md": "README.pdf",
     "SYSTEM_CARD.md": "SYSTEM_CARD.pdf",
     "docs/walkthrough.md": "walkthrough.pdf",
-    "docs/project_qa.md": "project_qa.pdf",
+    "docs/design_faq.md": "design_faq.pdf",
     "docs/evaluation.md": "evaluation.pdf",
 }
 CSS = """
