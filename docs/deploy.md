@@ -23,6 +23,8 @@ Local run: `uv run streamlit run app/streamlit_app.py`. For live mode locally, c
 `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` (git-ignored) and fill it in.
 
 ## Deploy on Streamlit Community Cloud (no installs needed)
+The app is deployed at **https://uw-doc-assistant.streamlit.app/**. To deploy your own copy:
+
 1. Go to **https://share.streamlit.io** and sign in with GitHub. Allow access to the
    `uw-doc-assistant` repository (private repositories work once you grant access).
 2. **Create app** → repository `nicoleddean1-boop/uw-doc-assistant`, branch `main`,
