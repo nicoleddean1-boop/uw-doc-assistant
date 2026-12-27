@@ -102,7 +102,7 @@ def fact_rows(extraction: dict, grounding: list[dict]) -> list[dict]:
         rows.append(
             {
                 "field": field.replace("_", " "),
-                "value": value,
+                "value": str(value),
                 "page": fact["source_page"],
                 "evidence (quote)": fact["evidence"],
                 "grounded": "✅" if r.get("grounded") else "⚠️ check",

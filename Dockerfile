@@ -1,7 +1,8 @@
 # uw-doc-assistant: Streamlit demo + CLI. All data is synthetic.
 # Build:  docker build -t uw-doc-assistant .
-# Run:    docker run -p 8501:8501 -e OPENAI_API_KEY=... -e APP_PASSWORD=... uw-doc-assistant
-#         (keys only as environment variables at run time, never baked into the image)
+# Run:    docker run --rm -p 8501:8501 uw-doc-assistant                    (demo mode)
+#         docker run --rm -p 8501:8501 --env-file .env uw-doc-assistant   (live mode)
+#         (.env: KEY=value lines, no quotes; secrets only at run time, never baked into the image)
 FROM python:3.12-slim
 
 RUN apt-get update \

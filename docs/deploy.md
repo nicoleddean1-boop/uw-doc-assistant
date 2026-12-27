@@ -50,13 +50,30 @@ Notes:
 ## Docker
 ```bash
 docker build -t uw-doc-assistant .
-docker run -p 8501:8501 -e OPENAI_API_KEY=sk-... -e APP_PASSWORD=... uw-doc-assistant
+
+# Demo mode (saved results, no API key needed)
+docker run --rm -p 8501:8501 uw-doc-assistant
 # open http://localhost:8501
+
+# Live mode: put the secrets in a local .env file, one per line, with no quotes:
+#   OPENAI_API_KEY=sk-...
+#   APP_PASSWORD=choose-a-password
+docker run --rm -p 8501:8501 --env-file .env uw-doc-assistant
 ```
+- `.env` is listed in `.dockerignore`, so secrets are never copied into the image; they are passed
+  only at run time. `--env-file` keeps the key out of the shell history (unlike `-e KEY=...`).
+- Docker does **not** strip quotes in an env file: `APP_PASSWORD="abc"` makes the password `"abc"`
+  with the quotes. Write values without quotes.
+- The app reads `APP_PASSWORD` and `OPENAI_API_KEY` from the environment first, then from Streamlit
+  secrets.
+- All locked dependencies have Linux arm64 wheels, so the image also builds on Apple-silicon Macs.
+
 Status: written but **not fully tested here.** The build in the cloud session got past base-image
 and setup steps but was blocked at `apt-get install tesseract-ocr` because that environment's
-network does not allow the Debian package server. It must be tested on a normal machine (e.g. a
-Mac with Docker Desktop).
+network does not allow the Debian package server. The same steps (minus apt) were checked in the
+cloud session: a clean copy with `data/raw` and `data/processed` removed, `uv sync --frozen --no-dev`,
+`uw-doc generate` (labels identical to the committed ones), then the app: doc_04 demo, page images,
+password box and Evaluation tab all correct.
 
 ## Continuous integration (`.github/workflows/ci.yml`)
 On every push and pull request: install Tesseract, `uv sync`, `ruff check`, `ruff format --check`,
