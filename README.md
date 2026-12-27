@@ -69,7 +69,7 @@ uv run uw-doc generate            # synthetic PDFs + labels (seed 42)
 uv run uw-doc run                 # OCR -> redact -> extract -> rules + summary (calls the LLM)
 uv run uw-doc evaluate            # scores the saved outputs, writes reports/
 uv run streamlit run app/streamlit_app.py
-uv run pytest                     # 84 tests; never calls a real LLM
+uv run pytest                     # 88 tests; never calls a real LLM
 ```
 API key: put `OPENAI_API_KEY` (or `ANTHROPIC_API_KEY` with `provider: anthropic` in
 `configs/config.yaml`) in `.env`, the environment or Streamlit secrets, never in code.
