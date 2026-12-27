@@ -68,12 +68,13 @@ docker run --rm -p 8501:8501 --env-file .env uw-doc-assistant
   secrets.
 - All locked dependencies have Linux arm64 wheels, so the image also builds on Apple-silicon Macs.
 
-Status: written but **not fully tested here.** The build in the cloud session got past base-image
-and setup steps but was blocked at `apt-get install tesseract-ocr` because that environment's
-network does not allow the Debian package server. The same steps (minus apt) were checked in the
-cloud session: a clean copy with `data/raw` and `data/processed` removed, `uv sync --frozen --no-dev`,
-`uw-doc generate` (labels identical to the committed ones), then the app: doc_04 demo, page images,
-password box and Evaluation tab all correct.
+Status: **built and run on macOS (Apple silicon, Docker Desktop)**: the image built and the app
+started at http://localhost:8501. The cloud development session could not build it (its network
+blocks the Debian package server needed for `apt-get install tesseract-ocr`), but the same steps
+minus apt were checked there: a clean copy with `data/raw` and `data/processed` removed,
+`uv sync --frozen --no-dev`, `uw-doc generate` (labels identical to the committed ones), then the
+app: doc_04 demo, page images, password box and Evaluation tab all correct. The public live demo
+runs on Streamlit Community Cloud, not Docker.
 
 ## Continuous integration (`.github/workflows/ci.yml`)
 On every push and pull request: install Tesseract, `uv sync`, `ruff check`, `ruff format --check`,

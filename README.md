@@ -97,7 +97,8 @@ Deployment to Streamlit Community Cloud and Docker: [docs/deploy.md](docs/deploy
 - **The grounding check** finds invented facts but not true-looking wrong ones (OCR errors, old
   values); those need the comparison with labels or a human.
 - **Thresholds in the rules** are illustrative, not an underwriting manual.
-- **The Dockerfile** was not fully built in the development environment (network limits).
+- **Docker:** built and run on macOS (Apple silicon, Docker Desktop). The public live demo runs on
+  Streamlit Community Cloud, not Docker.
 - **Lesson from the live demo:** metrics on saved outputs missed real problems (a partial address
   leak on a scan, over-claiming summaries) that a few manual tests of the deployed app found
   within minutes. Both are now covered by automatic checks.

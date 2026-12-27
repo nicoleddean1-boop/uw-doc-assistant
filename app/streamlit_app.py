@@ -168,7 +168,7 @@ def render_result(result: dict, pdf_path: Path | None, key: str, truth: dict | N
                 st.markdown(f"- {b['text']} *(p. {', '.join(map(str, b['source_pages']))})*")
         st.subheader("Extracted facts, each with its quote and page")
         df = pd.DataFrame(fact_rows(ex, result["grounding"]))
-        st.dataframe(df, hide_index=True, use_container_width=True)
+        st.dataframe(df, hide_index=True, width="stretch")
         if truth is not None:
             s = score_document(result["doc_id"], ex, truth).total()
             st.caption(
@@ -194,7 +194,7 @@ def render_result(result: dict, pdf_path: Path | None, key: str, truth: dict | N
             key=f"view_{key}",
         )
         if view.startswith("Original") and pdf_path and pdf_path.exists():
-            st.image(page_image(pdf_path, page), use_container_width=True)
+            st.image(page_image(pdf_path, page), width="stretch")
         else:
             quotes = [r["evidence"] for r in result["grounding"] if r["source_page"] == page]
             st.markdown(highlighted(info["redacted_text"], quotes), unsafe_allow_html=True)
@@ -291,7 +291,7 @@ with tab_eval:
         "cost_usd_per_doc",
         "latency_s_per_doc",
     ]
-    st.dataframe(res[cols], hide_index=True, use_container_width=True)
+    st.dataframe(res[cols], hide_index=True, width="stretch")
     c1, c2 = st.columns(2)
     c1.image(str(reports / "figures" / "f1_by_prompt.png"))
     c2.image(str(reports / "figures" / "errors_by_prompt.png"))
